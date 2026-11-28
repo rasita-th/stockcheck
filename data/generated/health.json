@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-11-28T11:54:30.349168+00:00",
+  "generated_at": "2026-11-28T20:02:02.455185+00:00",
   "market_session": {
     "timezone": "America/New_York",
     "phase": "weekend",
@@ -11,7 +11,7 @@
   "layers": {
     "quote": {
       "status": "latest-completed-session",
-      "age_minutes": 877.6,
+      "age_minutes": 1365.2,
       "stale_after_minutes": 30,
       "timestamp": "2026-11-27T21:16:52+00:00",
       "row_count": 406,
@@ -27,7 +27,7 @@
     },
     "technical": {
       "status": "ok",
-      "age_minutes": 877.4,
+      "age_minutes": 1364.9,
       "stale_after_minutes": 1440,
       "timestamp": "2026-11-27T21:17:08+00:00",
       "row_count": 405,
@@ -40,10 +40,10 @@
     },
     "attention": {
       "status": "partial",
-      "age_minutes": 1.7,
+      "age_minutes": 1.1,
       "stale_after_minutes": 90,
-      "timestamp": "2026-11-28T11:52:50+00:00",
-      "row_count": 2,
+      "timestamp": "2026-11-28T20:00:56+00:00",
+      "row_count": 3,
       "source": null,
       "coverage_status": "partial",
       "source_health": {
@@ -52,9 +52,9 @@
           "checked": 38,
           "applicable": 35,
           "not_applicable": 3,
-          "ok": 30,
+          "ok": 31,
           "partial": 0,
-          "errors": 5,
+          "errors": 4,
           "source": "SEC EDGAR",
           "identity": {
             "status": "complete",
@@ -63,8 +63,8 @@
           },
           "transport": {
             "status": "partial",
-            "ok": 30,
-            "errors": 5
+            "ok": 31,
+            "errors": 4
           }
         },
         "earnings": {
@@ -93,18 +93,18 @@
           "source": "SEC company_tickers.json"
         },
         "news": {
-          "status": "ok",
+          "status": "partial",
           "source": "Verified company IR discovery",
           "checked": 10,
-          "accepted_events": 7
+          "accepted_events": 0
         },
         "ir": {
-          "status": "ok",
+          "status": "partial",
           "source": "Company IR/RSS",
           "checked": 10,
-          "ok": 10,
+          "ok": 7,
           "partial": 0,
-          "errors": 0,
+          "errors": 3,
           "registry": {
             "applicable": 35,
             "configured": 35,
@@ -113,36 +113,36 @@
           }
         },
         "gdelt": {
-          "status": "optional_unavailable",
+          "status": "partial",
           "source": "GDELT DOC 2.0",
           "role": "discovery_only",
           "checked": 10,
-          "ok": 0,
-          "unavailable": 10,
+          "ok": 1,
+          "unavailable": 9,
           "note": "Optional secondary discovery does not downgrade verified-source coverage."
         },
         "regulators": {
-          "status": "partial",
+          "status": "ok",
           "source": "Official regulator pages",
           "checked": 4,
-          "ok": 3,
+          "ok": 4,
           "partial": 0,
-          "errors": 1,
+          "errors": 0,
           "accepted_events": 0
         }
       }
     },
     "events": {
       "status": "ok",
-      "age_minutes": 1.7,
+      "age_minutes": 1.1,
       "stale_after_minutes": 90,
-      "timestamp": "2026-11-28T11:52:50+00:00",
-      "row_count": 21,
+      "timestamp": "2026-11-28T20:00:56+00:00",
+      "row_count": 24,
       "source": null
     },
     "consensus": {
       "status": "ok",
-      "age_minutes": 209.1,
+      "age_minutes": 696.7,
       "stale_after_minutes": 1440,
       "timestamp": "2026-11-28T08:25:23+00:00",
       "row_count": null,
@@ -150,7 +150,7 @@
     },
     "fundamental": {
       "status": "ok",
-      "age_minutes": 204.6,
+      "age_minutes": 692.1,
       "stale_after_minutes": 50400,
       "timestamp": "2026-11-28 08:29:55 UTC",
       "row_count": 406,
@@ -158,7 +158,7 @@
     },
     "market_pulse": {
       "status": "ok",
-      "age_minutes": 197.3,
+      "age_minutes": 684.9,
       "stale_after_minutes": 780,
       "timestamp": "2026-11-28T08:37:11.399269+00:00",
       "row_count": null,
