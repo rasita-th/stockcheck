@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-11-28T20:00:56+00:00",
+  "updated_at": "2026-11-29T02:05:42+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 24,
+  "total_events": 21,
   "coverage_status": "partial",
   "summary": {
     "Critical": 3,
@@ -181,8 +181,8 @@
           "why_today": "The stock moved +17.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-11-28T19:58:53.350406+00:00",
-          "detected_at": "2026-11-28T19:58:53.350412+00:00",
+          "event_time": "2026-11-29T02:03:30.110759+00:00",
+          "detected_at": "2026-11-29T02:03:30.110764+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -226,7 +226,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.29,
@@ -241,178 +241,264 @@
       ]
     },
     {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies Inc.",
+      "ticker": "BEAM",
+      "name": "Beam Therapeutics Inc.",
       "portfolio_status": "holding",
-      "role": "Proptech",
+      "role": "Biotech",
       "priority": "Critical",
-      "priority_score": 100,
+      "priority_score": 97,
       "why_today": [
-        "A securities registration or prospectus filing may create capital-raise or dilution risk.",
-        "A current report was filed and requires item-level review."
+        "A earnings reported event was detected and requires source review.",
+        "A product event was detected and requires source review."
       ],
-      "event_type": "sec_filing",
-      "event_subtype": "capital_raise",
-      "event_time": "2026-11-27T15:39:05-05:00",
+      "event_type": "earnings",
+      "event_subtype": "earnings_reported",
+      "event_time": "2026-11-28T11:50:54+00:00",
       "verification_status": "confirmed",
       "source_status": "primary",
       "source": {
-        "type": "sec",
+        "type": "company_ir",
         "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-        "published_at": "2026-11-27T15:39:05-05:00",
-        "form": "424B5",
-        "items": "",
-        "accession_number": "0001140361-26-045884",
-        "report_date": "",
-        "discovered_via": "finnhub_sec_index"
+        "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+        "published_at": "2026-11-28T11:50:54+00:00",
+        "domain": "investors.beamtx.com"
       },
-      "price": 1.28,
-      "day_change_pct": 1.5873,
-      "relative_volume": 0.48,
+      "price": 24.09,
+      "day_change_pct": 1.0911,
+      "relative_volume": 0.41,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "sec:OPEN:0001140361-26-045884",
-          "ticker": "OPEN",
-          "event_type": "sec_filing",
-          "event_subtype": "capital_raise",
-          "headline": "424B5 capital-markets filing",
-          "summary": "A securities registration or prospectus filing may create capital-raise or dilution risk.",
-          "why_today": "A securities registration or prospectus filing may create capital-raise or dilution risk.",
+          "event_id": "company_ir:BEAM:83eb0154b4704816",
+          "ticker": "BEAM",
+          "event_type": "earnings",
+          "event_subtype": "earnings_reported",
+          "headline": "Beam Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Clinical Progress Across Base Editing Portfolio",
+          "summary": "A earnings reported event was detected and requires source review.",
+          "why_today": "A earnings reported event was detected and requires source review.",
           "materiality": "high",
+          "reported_materiality": "high",
           "urgency": "today",
-          "event_time": "2026-11-27T15:39:05-05:00",
-          "detected_at": "2026-11-28T19:58:53.310033+00:00",
+          "event_time": "2026-11-28T11:50:54+00:00",
+          "detected_at": "2026-11-28T11:50:54+00:00",
           "verification_status": "confirmed",
-          "source": {
-            "type": "sec",
-            "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-            "published_at": "2026-11-27T15:39:05-05:00",
-            "form": "424B5",
-            "items": "",
-            "accession_number": "0001140361-26-045884",
-            "report_date": "",
-            "discovered_via": "finnhub_sec_index"
-          },
-          "priority_score": 100,
-          "priority": "Critical",
-          "attention_policy_decision": "allow",
           "verification_level": "confirmed_primary",
           "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
+          "dedupe_key": "BEAM:earnings_reported:2026-11-28:3d851c30c3d6",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+            "published_at": "2026-11-28T11:50:54+00:00",
+            "domain": "investors.beamtx.com"
+          },
           "source_chain": [
             {
-              "type": "sec",
+              "type": "company_ir",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-              "published_at": "2026-11-27T15:39:05-05:00",
-              "form": "424B5",
-              "items": "",
-              "accession_number": "0001140361-26-045884",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
+              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "investors.beamtx.com"
             }
           ],
           "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
           "related_event_ids": [
-            "sec:OPEN:0001140361-26-045884"
+            "company_ir:BEAM:83eb0154b4704816"
           ],
-          "dedupe_key": "OPEN:capital_raise:47b34bee53a9c227"
+          "priority_score": 97,
+          "priority": "Critical"
         },
         {
-          "event_id": "sec:OPEN:0001140361-26-045877",
-          "ticker": "OPEN",
-          "event_type": "sec_filing",
-          "event_subtype": "current_report",
-          "headline": "New 8-K current report",
-          "summary": "A current report was filed and requires item-level review.",
-          "why_today": "A current report was filed and requires item-level review.",
+          "event_id": "company_ir:BEAM:20b1df2219014753",
+          "ticker": "BEAM",
+          "event_type": "corporate_event",
+          "event_subtype": "product",
+          "headline": "Beam Therapeutics Presents Updated Clinical Data from the Phase 1/2 Trial of BEAM-302 in Alpha-1 Antitrypsin Deficiency (AATD) at the European Respiratory Society (ERS) Congress 2026",
+          "summary": "A product event was detected and requires source review.",
+          "why_today": "A product event was detected and requires source review.",
           "materiality": "low",
+          "reported_materiality": "low",
           "urgency": "today",
-          "event_time": "2026-11-27T15:00:34-05:00",
-          "detected_at": "2026-11-28T19:58:53.310059+00:00",
+          "event_time": "2026-11-28T11:50:54+00:00",
+          "detected_at": "2026-11-28T11:50:54+00:00",
           "verification_status": "confirmed",
-          "source": {
-            "type": "sec",
-            "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045877/ef20086554_8-k.htm",
-            "published_at": "2026-11-27T15:00:34-05:00",
-            "form": "8-K",
-            "items": "",
-            "accession_number": "0001140361-26-045877",
-            "report_date": "",
-            "discovered_via": "finnhub_sec_index"
-          },
-          "priority_score": 64,
-          "priority": "Action",
-          "attention_policy_decision": "allow",
           "verification_level": "confirmed_primary",
           "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
+          "dedupe_key": "BEAM:product:2026-11-28:5c4d69fe1e5b",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-presents-updated-clinical-data-phase-12-trial",
+            "published_at": "2026-11-28T11:50:54+00:00",
+            "domain": "investors.beamtx.com"
+          },
           "source_chain": [
             {
-              "type": "sec",
+              "type": "company_ir",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045877/ef20086554_8-k.htm",
-              "published_at": "2026-11-27T15:00:34-05:00",
-              "form": "8-K",
-              "items": "",
-              "accession_number": "0001140361-26-045877",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
+              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-presents-updated-clinical-data-phase-12-trial",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "investors.beamtx.com"
             }
           ],
           "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
           "related_event_ids": [
-            "sec:OPEN:0001140361-26-045877"
+            "company_ir:BEAM:20b1df2219014753"
           ],
-          "dedupe_key": "OPEN:current_report:f135df2a0a636da8"
+          "priority_score": 64,
+          "priority": "Action"
+        },
+        {
+          "event_id": "event:BEAM:827ca589210aebd5",
+          "ticker": "BEAM",
+          "event_type": "corporate_event",
+          "event_subtype": "product",
+          "headline": "Beam Therapeutics Reports Initial Clinical Data from Phase 1/2 Trial of BEAM-301, Demonstrating Proof of Concept for Genetic Correction in Glycogen Storage Disease Type Ia (GSDIa) at ESGCT 33rd Annual Congress",
+          "summary": "A product event was detected and requires source review.",
+          "why_today": "A product event was detected and requires source review.",
+          "materiality": "low",
+          "reported_materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-11-28T11:50:54+00:00",
+          "detected_at": "2026-11-28T11:50:54+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "corroborated",
+          "verification_reason": "Matched a configured primary source and additional coverage.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
+          "dedupe_key": "BEAM:product:2026-11-28:24d6554da46e",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-initial-clinical-data-phase-12-trial",
+            "published_at": "2026-11-28T11:50:54+00:00",
+            "domain": "investors.beamtx.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-initial-clinical-data-phase-12-trial",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "investors.beamtx.com"
+            },
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-initial-data-phase-12-trial-beam-301",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "investors.beamtx.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "event:BEAM:827ca589210aebd5"
+          ],
+          "priority_score": 64,
+          "priority": "Action"
+        },
+        {
+          "event_id": "event:BEAM:df8b60f3c51a8b6c",
+          "ticker": "BEAM",
+          "event_type": "corporate_event",
+          "event_subtype": "product",
+          "headline": "Beam Therapeutics to Present Updated Clinical Data from BEACON Phase 1/2 Trial of Risto-cel in Sickle Cell Disease in an Oral Presentation at American Society of Hematology (ASH) Annual Meeting",
+          "summary": "A product event was detected and requires source review.",
+          "why_today": "A product event was detected and requires source review.",
+          "materiality": "low",
+          "reported_materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-11-28T11:50:54+00:00",
+          "detected_at": "2026-11-28T11:50:54+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "corroborated",
+          "verification_reason": "Matched a configured primary source and additional coverage.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
+          "dedupe_key": "BEAM:product:2026-11-28:24cd1ebec6eb",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
+            "published_at": "2026-11-28T11:50:54+00:00",
+            "domain": "investors.beamtx.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "investors.beamtx.com"
+            },
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-announces-positive-topline-pivotal-data-beacon",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "investors.beamtx.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "event:BEAM:df8b60f3c51a8b6c"
+          ],
+          "priority_score": 64,
+          "priority": "Action"
         }
       ],
       "actions": {
-        "primary_source": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-OPEN/",
+        "primary_source": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-BEAM/",
         "raw_data": "data/technical.json"
       },
       "severity": "high",
-      "primary_trigger": "capital_raise",
+      "primary_trigger": "earnings_reported",
       "signals": [
-        "A securities registration or prospectus filing may create capital-raise or dilution risk.",
-        "A current report was filed and requires item-level review."
+        "A earnings reported event was detected and requires source review.",
+        "A product event was detected and requires source review."
       ],
       "change": {
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-11-28T20:00:56+00:00",
+        "first_seen_at": "2026-11-29T02:05:42+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 1.28,
-        "current_price": 1.28,
+        "baseline_price": 24.09,
+        "current_price": 24.09,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 114,
+      "personal_priority_score": 113,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8",
-        "sec_filing +6"
+        "earnings +8"
       ]
     },
     {
-      "ticker": "TMC",
-      "name": "TMC the metals company Inc.",
+      "ticker": "RKLB",
+      "name": "Rocket Lab USA, Inc.",
       "portfolio_status": "holding",
-      "role": "Critical minerals",
+      "role": "Space growth",
       "priority": "Critical",
       "priority_score": 99,
       "why_today": [
-        "The stock moved +9.3% today.",
+        "The stock moved +8.4% today.",
         "An insider transaction was reported; transaction context still requires document review."
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-11-28T19:58:53.269533+00:00",
+      "event_time": "2026-11-29T02:03:29.741035+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -421,23 +507,23 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 2.12,
-      "day_change_pct": 9.2783,
-      "relative_volume": 0.89,
+      "price": 50.95,
+      "day_change_pct": 8.3581,
+      "relative_volume": 0.54,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:TMC:price-move:2026-11-28",
-          "ticker": "TMC",
+          "event_id": "technical:RKLB:price-move:2026-11-28",
+          "ticker": "RKLB",
           "event_type": "technical",
           "event_subtype": "price_move",
-          "headline": "Price +9.3%",
+          "headline": "Price +8.4%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +9.3% today.",
+          "why_today": "The stock moved +8.4% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-11-28T19:58:53.269533+00:00",
-          "detected_at": "2026-11-28T19:58:53.269535+00:00",
+          "event_time": "2026-11-29T02:03:29.741035+00:00",
+          "detected_at": "2026-11-29T02:03:29.741038+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -460,13 +546,13 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TMC:price-move:2026-11-28"
+            "technical:RKLB:price-move:2026-11-28"
           ],
-          "dedupe_key": "TMC:price_move:3062146206c9831c"
+          "dedupe_key": "RKLB:price_move:9fc51c97b6a29d9b"
         },
         {
-          "event_id": "sec:TMC:0001104659-26-132347",
-          "ticker": "TMC",
+          "event_id": "sec:RKLB:0002001011-26-000159",
+          "ticker": "RKLB",
           "event_type": "sec_filing",
           "event_subtype": "insider_activity",
           "headline": "New Form 4 insider filing",
@@ -474,17 +560,17 @@
           "why_today": "An insider transaction was reported; transaction context still requires document review.",
           "materiality": "low",
           "urgency": "today",
-          "event_time": "2026-11-27T09:04:25-05:00",
-          "detected_at": "2026-11-28T19:58:53.269505+00:00",
+          "event_time": "2026-11-27T19:03:07-05:00",
+          "detected_at": "2026-11-29T02:03:29.741003+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "sec",
             "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1798562/000110465926132347/tm2630754-1_4seq1.xml",
-            "published_at": "2026-11-27T09:04:25-05:00",
+            "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000159/edgardoc.xml",
+            "published_at": "2026-11-27T19:03:07-05:00",
             "form": "4",
             "items": "",
-            "accession_number": "0001104659-26-132347",
+            "accession_number": "0002001011-26-000159",
             "report_date": "",
             "discovered_via": "finnhub_sec_index"
           },
@@ -497,31 +583,32 @@
             {
               "type": "sec",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1798562/000110465926132347/tm2630754-1_4seq1.xml",
-              "published_at": "2026-11-27T09:04:25-05:00",
+              "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000159/edgardoc.xml",
+              "published_at": "2026-11-27T19:03:07-05:00",
               "form": "4",
               "items": "",
-              "accession_number": "0001104659-26-132347",
+              "accession_number": "0002001011-26-000159",
               "report_date": "",
               "discovered_via": "finnhub_sec_index"
             }
           ],
           "secondary_source_count": 0,
           "related_event_ids": [
-            "sec:TMC:0001104659-26-132347"
+            "sec:RKLB:0002001011-26-000159"
           ],
-          "dedupe_key": "TMC:insider_activity:fa0f6561a1c17891"
+          "dedupe_key": "RKLB:insider_activity:a2ccb1aab0ca50f4"
         }
       ],
       "actions": {
         "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TMC/",
+        "company_ir": "https://investors.rocketlabusa.com/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RKLB/",
         "raw_data": "data/technical.json"
       },
       "severity": "high",
       "primary_trigger": "price_move",
       "signals": [
-        "The stock moved +9.3% today.",
+        "The stock moved +8.4% today.",
         "An insider transaction was reported; transaction context still requires document review."
       ],
       "change": {
@@ -529,11 +616,11 @@
         "label_th": "มีข้อมูลใหม่เพิ่ม",
         "previous_priority": "Critical",
         "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
-        "baseline_price": 2.12,
-        "current_price": 2.12,
+        "baseline_price": 50.95,
+        "current_price": 50.95,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
@@ -551,17 +638,17 @@
     },
     {
       "source": "ir",
-      "ticker": "RKLB",
+      "ticker": "TEM",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "HOOD",
+      "ticker": "TMDX",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "TSLA",
+      "ticker": "EOSE",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -601,8 +688,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 26,
-      "accepted_events": 26,
+      "evaluated_events": 22,
+      "accepted_events": 22,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -639,7 +726,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-11-28T19:58:53.198265+00:00",
+      "event_time": "2026-11-29T02:03:29.943395+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -663,8 +750,8 @@
           "why_today": "The stock moved +8.7% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-11-28T19:58:53.198265+00:00",
-          "detected_at": "2026-11-28T19:58:53.198273+00:00",
+          "event_time": "2026-11-29T02:03:29.943395+00:00",
+          "detected_at": "2026-11-29T02:03:29.943399+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -714,112 +801,11 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.38,
         "current_price": 1.38,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "name": "Rocket Lab USA, Inc.",
-      "portfolio_status": "holding",
-      "role": "Space growth",
-      "priority": "Critical",
-      "priority_score": 99,
-      "why_today": [
-        "The stock moved +8.4% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_move",
-      "event_time": "2026-11-28T19:58:53.012665+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 50.95,
-      "day_change_pct": 8.3581,
-      "relative_volume": 0.54,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:RKLB:price-move:2026-11-28",
-          "ticker": "RKLB",
-          "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +8.4%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +8.4% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-11-28T19:58:53.012665+00:00",
-          "detected_at": "2026-11-28T19:58:53.012694+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
-          "priority": "Critical",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:RKLB:price-move:2026-11-28"
-          ],
-          "dedupe_key": "RKLB:price_move:9fc51c97b6a29d9b",
-          "technical_score": 33.0,
-          "rsi14": 45.17,
-          "pct_vs_ema20": -4.73,
-          "pct_vs_ema200": -29.07,
-          "volume_ratio20": 0.54,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "company_ir": "https://investors.rocketlabusa.com/",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RKLB/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_move",
-      "signals": [
-        "The stock moved +8.4% today."
-      ],
-      "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Critical",
-        "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 50.95,
-        "current_price": 50.95,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
@@ -840,7 +826,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-11-28T19:58:53.289617+00:00",
+      "event_time": "2026-11-29T02:03:30.044184+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -864,8 +850,8 @@
           "why_today": "The stock moved +11.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-11-28T19:58:53.289617+00:00",
-          "detected_at": "2026-11-28T19:58:53.289624+00:00",
+          "event_time": "2026-11-29T02:03:30.044184+00:00",
+          "detected_at": "2026-11-29T02:03:30.044188+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -915,11 +901,111 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 0.6556,
         "current_price": 0.6556,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
+    },
+    {
+      "ticker": "TMC",
+      "name": "TMC the metals company Inc.",
+      "portfolio_status": "holding",
+      "role": "Critical minerals",
+      "priority": "Critical",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved +9.3% today."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "event_time": "2026-11-29T02:03:30.021368+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 2.12,
+      "day_change_pct": 9.2783,
+      "relative_volume": 0.89,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:TMC:price-move:2026-11-28",
+          "ticker": "TMC",
+          "event_type": "technical",
+          "event_subtype": "price_move",
+          "headline": "Price +9.3%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved +9.3% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-11-29T02:03:30.021368+00:00",
+          "detected_at": "2026-11-29T02:03:30.021372+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Critical",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:TMC:price-move:2026-11-28"
+          ],
+          "dedupe_key": "TMC:price_move:3062146206c9831c",
+          "technical_score": 43.0,
+          "rsi14": 46.08,
+          "pct_vs_ema20": 0.47,
+          "pct_vs_ema200": -51.82,
+          "volume_ratio20": 0.89,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TMC/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_move",
+      "signals": [
+        "The stock moved +9.3% today."
+      ],
+      "change": {
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
+        "first_seen_at": "2026-11-28T11:52:50+00:00",
+        "active_days": 1
+      },
+      "impact": {
+        "baseline_price": 2.12,
+        "current_price": 2.12,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
@@ -940,7 +1026,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-11-28T19:58:53.218828+00:00",
+      "event_time": "2026-11-29T02:03:29.965809+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -964,8 +1050,8 @@
           "why_today": "The stock moved +8.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-11-28T19:58:53.218828+00:00",
-          "detected_at": "2026-11-28T19:58:53.218834+00:00",
+          "event_time": "2026-11-29T02:03:29.965809+00:00",
+          "detected_at": "2026-11-29T02:03:29.965813+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -1015,7 +1101,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 5.66,
@@ -1038,6 +1124,14 @@
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "sec:OPEN:0001140361-26-045884",
+      "ticker": "OPEN",
+      "event_subtype": "capital_raise",
+      "priority": "Critical",
+      "resolved_at": "2026-11-29T02:05:42+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "company_ir:BEAM:83eb0154b4704816",
       "ticker": "BEAM",
@@ -1107,14 +1201,6 @@
       "ticker": "ASTS",
       "event_subtype": "price_move",
       "priority": "Critical",
-      "resolved_at": "2026-11-27T21:14:53+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:IONQ:price-move:2026-11-27",
-      "ticker": "IONQ",
-      "event_subtype": "price_move",
-      "priority": "Risk",
       "resolved_at": "2026-11-27T21:14:53+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
