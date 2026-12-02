@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-01T05:49:04+00:00",
+  "updated_at": "2026-12-02T02:14:37+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 20,
+  "total_events": 21,
   "coverage_status": "partial",
   "summary": {
     "Critical": 2,
@@ -37,18 +37,18 @@
     },
     "earnings": {
       "status": "partial",
-      "rows": 280,
+      "rows": 282,
       "source": "Company/SEC-confirmed curated calendar",
       "note": "IR auto-discovery is scheduled for PR2; unconfirmed dates remain estimated.",
       "phase": "P5",
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "canonical_rows": 280,
+      "canonical_rows": 282,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 279,
+      "policy_reject_rows": 281,
       "allowed_rows": 1,
-      "rejected_rows": 279
+      "rejected_rows": 281
     },
     "market_data": {
       "status": "ok",
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 5,
+      "ok": 7,
       "partial": 0,
-      "errors": 5,
+      "errors": 3,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,174 +81,35 @@
       }
     },
     "gdelt": {
-      "status": "optional_unavailable",
+      "status": "partial",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 0,
-      "unavailable": 10,
+      "ok": 2,
+      "unavailable": 8,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
-      "status": "partial",
+      "status": "ok",
       "source": "Official regulator pages",
       "checked": 4,
-      "ok": 3,
+      "ok": 4,
       "partial": 0,
-      "errors": 1,
+      "errors": 0,
       "accepted_events": 0
     }
   },
   "items": [
-    {
-      "ticker": "TE",
-      "name": "T1 Energy Inc.",
-      "portfolio_status": "holding",
-      "role": "Energy technology",
-      "priority": "Critical",
-      "priority_score": 100,
-      "why_today": [
-        "A earnings reported event was detected and requires source review.",
-        "The stock moved +17.3% today."
-      ],
-      "event_type": "earnings",
-      "event_subtype": "earnings_reported",
-      "event_time": "2026-11-28T11:50:54+00:00",
-      "verification_status": "confirmed",
-      "source_status": "primary",
-      "source": {
-        "type": "company_ir",
-        "quality": "primary",
-        "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-        "published_at": "2026-11-28T11:50:54+00:00",
-        "domain": "ir.t1energy.com"
-      },
-      "price": 1.28,
-      "day_change_pct": -3.0303,
-      "relative_volume": 0.9,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "company_ir:TE:c3bf8851ea7f86dc",
-          "ticker": "TE",
-          "event_type": "earnings",
-          "event_subtype": "earnings_reported",
-          "headline": "T1 Energy Announces Third Quarter 2026 Earnings Release and Conference Call Schedule",
-          "summary": "A earnings reported event was detected and requires source review.",
-          "why_today": "A earnings reported event was detected and requires source review.",
-          "materiality": "high",
-          "reported_materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-11-28T11:50:54+00:00",
-          "detected_at": "2026-11-28T11:50:54+00:00",
-          "verification_status": "confirmed",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: T1 Energy",
-          "dedupe_key": "TE:earnings_reported:2026-11-28:f94f8c5f2819",
-          "source": {
-            "type": "company_ir",
-            "quality": "primary",
-            "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-            "published_at": "2026-11-28T11:50:54+00:00",
-            "domain": "ir.t1energy.com"
-          },
-          "source_chain": [
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "ir.t1energy.com"
-            }
-          ],
-          "secondary_source_count": 0,
-          "attention_policy_decision": "allow",
-          "related_event_ids": [
-            "company_ir:TE:c3bf8851ea7f86dc"
-          ],
-          "priority_score": 100,
-          "priority": "Critical"
-        },
-        {
-          "event_id": "technical:TE:price-move:2026-12-01",
-          "ticker": "TE",
-          "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +17.3%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +17.3% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-12-01T05:46:58.238149+00:00",
-          "detected_at": "2026-12-01T05:46:58.238154+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
-          "priority": "Critical",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:TE:price-move:2026-12-01"
-          ],
-          "dedupe_key": "TE:price_move:de462366a3e86d09"
-        }
-      ],
-      "actions": {
-        "primary_source": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-        "tradingview": "https://www.tradingview.com/symbols/NYSE-TE/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "earnings_reported",
-      "signals": [
-        "A earnings reported event was detected and requires source review.",
-        "The stock moved +17.3% today."
-      ],
-      "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Critical",
-        "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 3
-      },
-      "impact": {
-        "baseline_price": 1.29,
-        "current_price": 1.28,
-        "change_pct": -0.78,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 0.8%"
-      },
-      "personal_priority_score": 116,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8",
-        "earnings +8"
-      ]
-    },
     {
       "ticker": "BEAM",
       "name": "Beam Therapeutics Inc.",
       "portfolio_status": "holding",
       "role": "Biotech",
       "priority": "Critical",
-      "priority_score": 97,
+      "priority_score": 100,
       "why_today": [
         "A earnings reported event was detected and requires source review.",
+        "The stock moved +6.4% today.",
         "A product event was detected and requires source review."
       ],
       "event_type": "earnings",
@@ -308,8 +169,46 @@
           "related_event_ids": [
             "company_ir:BEAM:83eb0154b4704816"
           ],
-          "priority_score": 97,
+          "priority_score": 100,
           "priority": "Critical"
+        },
+        {
+          "event_id": "technical:BEAM:price-move:2026-12-01",
+          "ticker": "BEAM",
+          "event_type": "technical",
+          "event_subtype": "price_move",
+          "headline": "Price +6.4%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved +6.4% today.",
+          "materiality": "medium",
+          "urgency": "today",
+          "event_time": "2026-12-02T02:12:22.447900+00:00",
+          "detected_at": "2026-12-02T02:12:22.447904+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 75,
+          "priority": "Risk",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:BEAM:price-move:2026-12-01"
+          ],
+          "dedupe_key": "BEAM:price_move:7fb80476feb36c00"
         },
         {
           "event_id": "company_ir:BEAM:20b1df2219014753",
@@ -351,7 +250,7 @@
           "related_event_ids": [
             "company_ir:BEAM:20b1df2219014753"
           ],
-          "priority_score": 64,
+          "priority_score": 71,
           "priority": "Action"
         },
         {
@@ -399,10 +298,9 @@
           "secondary_source_count": 0,
           "attention_policy_decision": "allow",
           "related_event_ids": [
-            "company_ir:BEAM:81147c828d3b78b4",
-            "company_ir:BEAM:f4fb84c88d26c65d"
+            "event:BEAM:827ca589210aebd5"
           ],
-          "priority_score": 64,
+          "priority_score": 71,
           "priority": "Action"
         },
         {
@@ -450,10 +348,9 @@
           "secondary_source_count": 0,
           "attention_policy_decision": "allow",
           "related_event_ids": [
-            "company_ir:BEAM:1df1917d7877b5df",
-            "company_ir:BEAM:3ab2e816a2ab21b1"
+            "event:BEAM:df8b60f3c51a8b6c"
           ],
-          "priority_score": 64,
+          "priority_score": 71,
           "priority": "Action"
         }
       ],
@@ -466,20 +363,121 @@
       "primary_trigger": "earnings_reported",
       "signals": [
         "A earnings reported event was detected and requires source review.",
+        "The stock moved +6.4% today.",
         "A product event was detected and requires source review."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
+        "status": "updated",
+        "label_th": "มีข้อมูลใหม่เพิ่ม",
         "previous_priority": "Critical",
         "first_seen_at": "2026-11-29T02:05:42+00:00",
-        "active_days": 2
+        "active_days": 3
       },
       "impact": {
         "baseline_price": 24.09,
         "current_price": 25.58,
         "change_pct": 6.19,
         "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 6.2%"
+      },
+      "personal_priority_score": 116,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8",
+        "earnings +8"
+      ]
+    },
+    {
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "portfolio_status": "holding",
+      "role": "Energy technology",
+      "priority": "Critical",
+      "priority_score": 97,
+      "why_today": [
+        "A earnings reported event was detected and requires source review."
+      ],
+      "event_type": "earnings",
+      "event_subtype": "earnings_reported",
+      "event_time": "2026-11-28T11:50:54+00:00",
+      "verification_status": "confirmed",
+      "source_status": "primary",
+      "source": {
+        "type": "company_ir",
+        "quality": "primary",
+        "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
+        "published_at": "2026-11-28T11:50:54+00:00",
+        "domain": "ir.t1energy.com"
+      },
+      "price": 1.28,
+      "day_change_pct": -3.0303,
+      "relative_volume": 0.9,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "company_ir:TE:c3bf8851ea7f86dc",
+          "ticker": "TE",
+          "event_type": "earnings",
+          "event_subtype": "earnings_reported",
+          "headline": "T1 Energy Announces Third Quarter 2026 Earnings Release and Conference Call Schedule",
+          "summary": "A earnings reported event was detected and requires source review.",
+          "why_today": "A earnings reported event was detected and requires source review.",
+          "materiality": "high",
+          "reported_materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-11-28T11:50:54+00:00",
+          "detected_at": "2026-11-28T11:50:54+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: T1 Energy",
+          "dedupe_key": "TE:earnings_reported:2026-11-28:f94f8c5f2819",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
+            "published_at": "2026-11-28T11:50:54+00:00",
+            "domain": "ir.t1energy.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
+              "published_at": "2026-11-28T11:50:54+00:00",
+              "domain": "ir.t1energy.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "company_ir:TE:c3bf8851ea7f86dc"
+          ],
+          "priority_score": 97,
+          "priority": "Critical"
+        }
+      ],
+      "actions": {
+        "primary_source": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-TE/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "earnings_reported",
+      "signals": [
+        "A earnings reported event was detected and requires source review."
+      ],
+      "change": {
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
+        "first_seen_at": "2026-11-28T11:52:50+00:00",
+        "active_days": 4
+      },
+      "impact": {
+        "baseline_price": 1.29,
+        "current_price": 1.28,
+        "change_pct": -0.78,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 0.8%"
       },
       "personal_priority_score": 113,
       "personalization_reasons": [
@@ -496,33 +494,18 @@
     },
     {
       "source": "ir",
-      "ticker": "TMC",
+      "ticker": "RKLB",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "RR",
+      "ticker": "HOOD",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "OPEN",
+      "ticker": "TSLA",
       "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "BEAM",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "TE",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "regulator",
-      "ticker": "TEM,TMDX,RXRX,BEAM",
-      "message": "U.S. Food and Drug Administration source unavailable"
     }
   ],
   "data_quality": {
@@ -540,7 +523,7 @@
     "active_discovered_event_count": 8,
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
-    "technical_fill_count": 0,
+    "technical_fill_count": 1,
     "technical_metric_repair_count": 5,
     "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
     "technical_watch_minimum": 3,
@@ -550,12 +533,12 @@
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "rows": 280,
-      "canonical_rows": 280,
+      "rows": 282,
+      "canonical_rows": 282,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 279,
+      "policy_reject_rows": 281,
       "allowed_rows": 1,
-      "rejected_rows": 279
+      "rejected_rows": 281
     },
     "attention_policy_gate": {
       "phase": "P5",
@@ -573,7 +556,7 @@
     "official_regulator_sources": true,
     "discovered_event_retention": true,
     "technical_watch": true,
-    "technical_scan_fill": false,
+    "technical_scan_fill": true,
     "technical_metric_hydration": true,
     "thai_friendly_ui": true,
     "what_changed": true,
@@ -584,9 +567,109 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 3
+    "total": 5
   },
   "technical_watch": [
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Mining Inc.",
+      "portfolio_status": "holding",
+      "role": "Digital infrastructure",
+      "priority": "Critical",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved +11.3% today."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "event_time": "2026-12-02T02:12:22.379865+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 6.32,
+      "day_change_pct": 11.2676,
+      "relative_volume": 0.87,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:CIFR:price-move:2026-12-01",
+          "ticker": "CIFR",
+          "event_type": "technical",
+          "event_subtype": "price_move",
+          "headline": "Price +11.3%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved +11.3% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-02T02:12:22.379865+00:00",
+          "detected_at": "2026-12-02T02:12:22.379869+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Critical",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:CIFR:price-move:2026-12-01"
+          ],
+          "dedupe_key": "CIFR:price_move:5719d37d4ae98453",
+          "technical_score": 27.0,
+          "rsi14": 41.8,
+          "pct_vs_ema20": -6.65,
+          "pct_vs_ema200": -57.7,
+          "volume_ratio20": 0.87,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-CIFR/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_move",
+      "signals": [
+        "The stock moved +11.3% today."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-02T02:14:37+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 6.32,
+        "current_price": 6.32,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
+    },
     {
       "ticker": "EOSE",
       "name": "Eos Energy Enterprises, Inc.",
@@ -599,7 +682,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-01T05:46:58.122084+00:00",
+      "event_time": "2026-12-02T02:12:22.349286+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -623,8 +706,8 @@
           "why_today": "The stock moved +14.5% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-01T05:46:58.122084+00:00",
-          "detected_at": "2026-12-01T05:46:58.122089+00:00",
+          "event_time": "2026-12-02T02:12:22.349286+00:00",
+          "detected_at": "2026-12-02T02:12:22.349291+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -670,17 +753,117 @@
         "The stock moved +14.5% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
         "first_seen_at": "2026-12-01T05:49:04+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.38,
         "current_price": 1.58,
         "change_pct": 14.49,
         "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 14.5%"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN Limited",
+      "portfolio_status": "holding",
+      "role": "AI infrastructure",
+      "priority": "Critical",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved +9.4% today."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "event_time": "2026-12-02T02:12:22.237004+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 14.89,
+      "day_change_pct": 9.4049,
+      "relative_volume": 1.28,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:IREN:price-move:2026-12-01",
+          "ticker": "IREN",
+          "event_type": "technical",
+          "event_subtype": "price_move",
+          "headline": "Price +9.4%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved +9.4% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-02T02:12:22.237004+00:00",
+          "detected_at": "2026-12-02T02:12:22.237010+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Critical",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:IREN:price-move:2026-12-01"
+          ],
+          "dedupe_key": "IREN:price_move:8c4de086f4833dae",
+          "technical_score": 29.0,
+          "rsi14": 37.48,
+          "pct_vs_ema20": -16.07,
+          "pct_vs_ema200": -60.9,
+          "volume_ratio20": 1.28,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-IREN/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_move",
+      "signals": [
+        "The stock moved +9.4% today."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-02T02:14:37+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 14.89,
+        "current_price": 14.89,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 107,
       "personalization_reasons": [
@@ -699,7 +882,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-01T05:46:58.191475+00:00",
+      "event_time": "2026-12-02T02:12:22.417470+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -723,8 +906,8 @@
           "why_today": "The stock moved +9.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-01T05:46:58.191475+00:00",
-          "detected_at": "2026-12-01T05:46:58.191480+00:00",
+          "event_time": "2026-12-02T02:12:22.417470+00:00",
+          "detected_at": "2026-12-02T02:12:22.417474+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -770,11 +953,11 @@
         "The stock moved +9.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
         "first_seen_at": "2026-12-01T05:49:04+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 0.6556,
@@ -788,18 +971,18 @@
       ]
     },
     {
-      "ticker": "RKLB",
-      "name": "Rocket Lab USA, Inc.",
+      "ticker": "RXRX",
+      "name": "Recursion Pharmaceuticals, Inc.",
       "portfolio_status": "holding",
-      "role": "Space growth",
-      "priority": "Risk",
-      "priority_score": 75,
+      "role": "Biotech AI",
+      "priority": "Critical",
+      "priority_score": 99,
       "why_today": [
-        "The stock moved +6.6% today."
+        "The stock moved +12.4% today."
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-01T05:46:57.980753+00:00",
+      "event_time": "2026-12-02T02:12:22.387366+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -808,23 +991,23 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 54.23,
-      "day_change_pct": 6.5841,
-      "relative_volume": 0.89,
+      "price": 3.045,
+      "day_change_pct": 12.3616,
+      "relative_volume": 1.47,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:RKLB:price-move:2026-12-01",
-          "ticker": "RKLB",
+          "event_id": "technical:RXRX:price-move:2026-12-01",
+          "ticker": "RXRX",
           "event_type": "technical",
           "event_subtype": "price_move",
-          "headline": "Price +6.6%",
+          "headline": "Price +12.4%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +6.6% today.",
-          "materiality": "medium",
+          "why_today": "The stock moved +12.4% today.",
+          "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-01T05:46:57.980753+00:00",
-          "detected_at": "2026-12-01T05:46:57.980760+00:00",
+          "event_time": "2026-12-02T02:12:22.387366+00:00",
+          "detected_at": "2026-12-02T02:12:22.387370+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -832,8 +1015,8 @@
             "url": "data/technical.json",
             "published_at": ""
           },
-          "priority_score": 75,
-          "priority": "Risk",
+          "priority_score": 99,
+          "priority": "Critical",
           "attention_policy_decision": "allow_internal_only",
           "verification_level": "confirmed_internal",
           "verification_reason": "Derived directly from the repository's latest technical.json row.",
@@ -847,57 +1030,80 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:RKLB:price-move:2026-12-01"
+            "technical:RXRX:price-move:2026-12-01"
           ],
-          "dedupe_key": "RKLB:price_move:8a1f943ed2fd1c7f",
-          "technical_score": 43.0,
-          "rsi14": 49.4,
-          "pct_vs_ema20": 1.25,
-          "pct_vs_ema200": -24.48,
-          "volume_ratio20": 0.89,
+          "dedupe_key": "RXRX:price_move:1d9e7e9e5928c71b",
+          "technical_score": 40.0,
+          "rsi14": 46.44,
+          "pct_vs_ema20": -1.46,
+          "pct_vs_ema200": -15.42,
+          "volume_ratio20": 1.47,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
         }
       ],
       "actions": {
         "primary_source": "data/technical.json",
-        "company_ir": "https://investors.rocketlabusa.com/",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RKLB/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RXRX/",
         "raw_data": "data/technical.json"
       },
       "severity": "high",
       "primary_trigger": "price_move",
       "signals": [
-        "The stock moved +6.6% today."
+        "The stock moved +12.4% today."
       ],
       "change": {
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-01T05:49:04+00:00",
+        "first_seen_at": "2026-12-02T02:14:37+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 50.95,
-        "current_price": 54.23,
-        "change_pct": 6.44,
-        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 6.4%"
+        "baseline_price": 3.045,
+        "current_price": 3.045,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 83,
+      "personal_priority_score": 107,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
     }
   ],
   "changes_summary": {
-    "new": 5,
+    "new": 3,
     "escalated": 0,
-    "updated": 0,
-    "ongoing": 2,
+    "updated": 1,
+    "ongoing": 3,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "technical:RKLB:price-move:2026-12-01",
+      "ticker": "RKLB",
+      "event_subtype": "price_move",
+      "priority": "Critical",
+      "resolved_at": "2026-12-02T02:14:37+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TMC:price-move:2026-12-01",
+      "ticker": "TMC",
+      "event_subtype": "price_move",
+      "priority": "Critical",
+      "resolved_at": "2026-12-02T02:14:37+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:UUUU:price-move:2026-12-01",
+      "ticker": "UUUU",
+      "event_subtype": "price_move",
+      "priority": "Critical",
+      "resolved_at": "2026-12-02T02:14:37+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:EOSE:price-move:2026-11-30",
       "ticker": "EOSE",
@@ -949,30 +1155,6 @@
     {
       "history_key": "technical:RKLB:price-move:2026-11-29",
       "ticker": "RKLB",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-11-30T13:32:03+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:RR:price-move:2026-11-29",
-      "ticker": "RR",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-11-30T13:32:03+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TMC:price-move:2026-11-29",
-      "ticker": "TMC",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-11-30T13:32:03+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:UUUU:price-move:2026-11-29",
-      "ticker": "UUUU",
       "event_subtype": "price_move",
       "priority": "Critical",
       "resolved_at": "2026-11-30T13:32:03+00:00",
