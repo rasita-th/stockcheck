@@ -247,6 +247,7 @@
       "RXRX": "endpoints/basic_financials/RXRX.json",
       "SAIC": "endpoints/basic_financials/SAIC.json",
       "SATL": "endpoints/basic_financials/SATL.json",
+      "SATS": "endpoints/basic_financials/SATS.json",
       "SBUX": "endpoints/basic_financials/SBUX.json",
       "SDGR": "endpoints/basic_financials/SDGR.json",
       "SE": "endpoints/basic_financials/SE.json",
@@ -862,6 +863,7 @@
       "RXRX": "endpoints/company_profile/RXRX.json",
       "SAIC": "endpoints/company_profile/SAIC.json",
       "SATL": "endpoints/company_profile/SATL.json",
+      "SATS": "endpoints/company_profile/SATS.json",
       "SBUX": "endpoints/company_profile/SBUX.json",
       "SDGR": "endpoints/company_profile/SDGR.json",
       "SE": "endpoints/company_profile/SE.json",
@@ -1169,6 +1171,7 @@
       "RXRX": "endpoints/recommendation_trends/RXRX.json",
       "SAIC": "endpoints/recommendation_trends/SAIC.json",
       "SATL": "endpoints/recommendation_trends/SATL.json",
+      "SATS": "endpoints/recommendation_trends/SATS.json",
       "SBUX": "endpoints/recommendation_trends/SBUX.json",
       "SDGR": "endpoints/recommendation_trends/SDGR.json",
       "SE": "endpoints/recommendation_trends/SE.json",
@@ -1278,69 +1281,6 @@
     }
   },
   "runs": [
-    {
-      "calendar": {
-        "calls_used": 1,
-        "row_count": 671,
-        "status": "ok"
-      },
-      "completed_at": "2026-11-27T21:12:43+00:00",
-      "events": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "company_earnings",
-          "sec_filings"
-        ],
-        "errors": [],
-        "missing_key": false,
-        "refreshed": {
-          "company_earnings": [
-            "MTLS",
-            "MU",
-            "NASA",
-            "NBIS",
-            "NFLX",
-            "NICE",
-            "NNDM",
-            "NOC",
-            "NOW",
-            "NTLA",
-            "NTRA",
-            "NU",
-            "NVDA",
-            "NVTS",
-            "NXPI",
-            "ODFL",
-            "OKLO",
-            "ONDS",
-            "OPEN",
-            "ORCL"
-          ],
-          "sec_filings": [
-            "GOOGL",
-            "BMNR",
-            "NBIS",
-            "TEM",
-            "MP",
-            "IONQ",
-            "AMD",
-            "ORCL",
-            "EQT",
-            "TMDX",
-            "EOSE",
-            "PLTR",
-            "UUUU",
-            "PSIX",
-            "CIFR",
-            "RXRX"
-          ]
-        },
-        "role": "events"
-      },
-      "mode": "events",
-      "started_at": "2026-11-27T21:11:54+00:00",
-      "universe_count": 305
-    },
     {
       "analyst": {
         "calls_used": 36,
@@ -2521,9 +2461,70 @@
       "mode": "events",
       "started_at": "2026-12-03T02:04:46+00:00",
       "universe_count": 306
+    },
+    {
+      "analyst": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "recommendation_trends",
+          "company_profile",
+          "basic_financials"
+        ],
+        "errors": [],
+        "missing_key": false,
+        "refreshed": {
+          "basic_financials": [
+            "SATS",
+            "NVTS",
+            "NXPI",
+            "ODFL",
+            "OKLO",
+            "ONDS",
+            "OPEN",
+            "ORCL"
+          ],
+          "company_profile": [
+            "SATS",
+            "GOOG",
+            "GOOGL",
+            "GRMN"
+          ],
+          "recommendation_trends": [
+            "SATS",
+            "UNH",
+            "UUUU",
+            "VCYT",
+            "VICR",
+            "VRSK",
+            "VRT",
+            "VRTX",
+            "VSAT",
+            "VST",
+            "WBD",
+            "WDAY",
+            "WDC",
+            "WIX",
+            "WM",
+            "WMT",
+            "WYFI",
+            "XEL",
+            "XYZ",
+            "Z",
+            "ZETA",
+            "ZS",
+            "AAOI",
+            "AAPL"
+          ]
+        },
+        "role": "analyst"
+      },
+      "completed_at": "2026-12-03T08:12:34+00:00",
+      "mode": "analyst",
+      "started_at": "2026-12-03T08:11:44+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-03T02:05:35+00:00"
+  "updated_at": "2026-12-03T08:12:36+00:00"
 }
