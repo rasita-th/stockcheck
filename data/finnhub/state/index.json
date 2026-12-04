@@ -1282,67 +1282,6 @@
   },
   "runs": [
     {
-      "analyst": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "recommendation_trends",
-          "company_profile",
-          "basic_financials"
-        ],
-        "errors": [],
-        "missing_key": false,
-        "refreshed": {
-          "basic_financials": [
-            "HIMS",
-            "HON",
-            "HOOD",
-            "HUT",
-            "HWM",
-            "IDXX",
-            "ILMN",
-            "INDI"
-          ],
-          "company_profile": [
-            "DKNG",
-            "DLO",
-            "DNA",
-            "DOCN"
-          ],
-          "recommendation_trends": [
-            "DKNG",
-            "DLO",
-            "DNA",
-            "DOCN",
-            "DRS",
-            "DXCM",
-            "EA",
-            "EADSY",
-            "EDIT",
-            "EH",
-            "ENPH",
-            "EOSE",
-            "EQT",
-            "ETN",
-            "EVTL",
-            "EXC",
-            "FANG",
-            "FAST",
-            "FATE",
-            "FER",
-            "FICO",
-            "FPS",
-            "FROG",
-            "FTNT"
-          ]
-        },
-        "role": "analyst"
-      },
-      "completed_at": "2026-11-27T21:38:46+00:00",
-      "mode": "analyst",
-      "started_at": "2026-11-27T21:37:58+00:00",
-      "universe_count": 305
-    },
-    {
       "calendar": {
         "calls_used": 1,
         "row_count": 634,
@@ -2522,9 +2461,72 @@
       "mode": "analyst",
       "started_at": "2026-12-03T08:11:44+00:00",
       "universe_count": 306
+    },
+    {
+      "calendar": {
+        "calls_used": 1,
+        "row_count": 595,
+        "status": "ok"
+      },
+      "completed_at": "2026-12-04T04:10:51+00:00",
+      "events": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "company_earnings",
+          "sec_filings"
+        ],
+        "errors": [],
+        "missing_key": false,
+        "refreshed": {
+          "company_earnings": [
+            "FROG",
+            "FTNT",
+            "FUTU",
+            "GD",
+            "GEHC",
+            "GEV",
+            "GH",
+            "GILD",
+            "GILT",
+            "GLXY",
+            "GOOG",
+            "GOOGL",
+            "GRMN",
+            "GSAT",
+            "HEI",
+            "HIMS",
+            "HON",
+            "HOOD",
+            "HUT",
+            "HWM"
+          ],
+          "sec_filings": [
+            "NBIS",
+            "TEM",
+            "MP",
+            "IONQ",
+            "AMD",
+            "ORCL",
+            "EQT",
+            "TMDX",
+            "EOSE",
+            "PLTR",
+            "UUUU",
+            "PSIX",
+            "CIFR",
+            "RXRX",
+            "JEPQ",
+            "SYM"
+          ]
+        },
+        "role": "events"
+      },
+      "mode": "events",
+      "started_at": "2026-12-04T04:10:03+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-03T08:12:36+00:00"
+  "updated_at": "2026-12-04T04:10:52+00:00"
 }
