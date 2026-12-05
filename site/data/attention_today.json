@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-05T07:40:50+00:00",
+  "updated_at": "2026-12-05T17:59:09+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 29,
+  "total_events": 28,
   "coverage_status": "partial",
   "summary": {
-    "Critical": 2,
+    "Critical": 1,
     "Risk": 0,
     "Action": 0,
     "Watch": 0,
@@ -20,9 +20,9 @@
       "checked": 38,
       "applicable": 35,
       "not_applicable": 3,
-      "ok": 32,
+      "ok": 33,
       "partial": 0,
-      "errors": 3,
+      "errors": 2,
       "source": "SEC EDGAR",
       "identity": {
         "status": "complete",
@@ -31,8 +31,8 @@
       },
       "transport": {
         "status": "partial",
-        "ok": 32,
-        "errors": 3
+        "ok": 33,
+        "errors": 2
       }
     },
     "earnings": {
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 3,
+      "ok": 6,
       "partial": 0,
-      "errors": 7,
+      "errors": 4,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,12 +81,12 @@
       }
     },
     "gdelt": {
-      "status": "partial",
+      "status": "optional_unavailable",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 3,
-      "unavailable": 7,
+      "ok": 0,
+      "unavailable": 10,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
@@ -101,88 +101,98 @@
   },
   "items": [
     {
-      "ticker": "TE",
-      "name": "T1 Energy Inc.",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
       "portfolio_status": "holding",
-      "role": "Energy technology",
+      "role": "Core AI",
       "priority": "Critical",
       "priority_score": 100,
       "why_today": [
-        "A earnings reported event was detected and requires source review.",
-        "The stock moved -9.3% today."
+        "The company notified the SEC that its periodic report will be filed late.",
+        "The stock moved -7.9% today.",
+        "An insider transaction was reported; transaction context still requires document review."
       ],
-      "event_type": "earnings",
-      "event_subtype": "earnings_reported",
-      "event_time": "2026-11-28T11:50:54+00:00",
+      "event_type": "sec_filing",
+      "event_subtype": "late_filing",
+      "event_time": "2026-12-04T16:45:13-05:00",
       "verification_status": "confirmed",
       "source_status": "primary",
       "source": {
-        "type": "company_ir",
+        "type": "sec",
         "quality": "primary",
-        "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-        "published_at": "2026-11-28T11:50:54+00:00",
-        "domain": "ir.t1energy.com"
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published_at": "2026-12-04T16:45:13-05:00",
+        "form": "NT 10-Q",
+        "items": "",
+        "accession_number": "0001045810-26-000095",
+        "report_date": "",
+        "discovered_via": "finnhub_sec_index"
       },
-      "price": 1.36,
-      "day_change_pct": -9.3333,
-      "relative_volume": 0.71,
+      "price": 138.63,
+      "day_change_pct": -7.9299,
+      "relative_volume": 0.9,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "company_ir:TE:c3bf8851ea7f86dc",
-          "ticker": "TE",
-          "event_type": "earnings",
-          "event_subtype": "earnings_reported",
-          "headline": "T1 Energy Announces Third Quarter 2026 Earnings Release and Conference Call Schedule",
-          "summary": "A earnings reported event was detected and requires source review.",
-          "why_today": "A earnings reported event was detected and requires source review.",
-          "materiality": "high",
-          "reported_materiality": "high",
+          "event_id": "sec:NVDA:0001045810-26-000095",
+          "ticker": "NVDA",
+          "event_type": "sec_filing",
+          "event_subtype": "late_filing",
+          "headline": "NT 10-Q late-filing notice",
+          "summary": "The company notified the SEC that its periodic report will be filed late.",
+          "why_today": "The company notified the SEC that its periodic report will be filed late.",
+          "materiality": "critical",
           "urgency": "today",
-          "event_time": "2026-11-28T11:50:54+00:00",
-          "detected_at": "2026-11-28T11:50:54+00:00",
+          "event_time": "2026-12-04T16:45:13-05:00",
+          "detected_at": "2026-12-05T17:57:32.557890+00:00",
           "verification_status": "confirmed",
+          "source": {
+            "type": "sec",
+            "quality": "primary",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+            "published_at": "2026-12-04T16:45:13-05:00",
+            "form": "NT 10-Q",
+            "items": "",
+            "accession_number": "0001045810-26-000095",
+            "report_date": "",
+            "discovered_via": "finnhub_sec_index"
+          },
+          "priority_score": 100,
+          "priority": "Critical",
+          "attention_policy_decision": "allow",
           "verification_level": "confirmed_primary",
           "verification_reason": "Matched a configured primary source.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: T1 Energy",
-          "dedupe_key": "TE:earnings_reported:2026-11-28:f94f8c5f2819",
-          "source": {
-            "type": "company_ir",
-            "quality": "primary",
-            "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-            "published_at": "2026-11-28T11:50:54+00:00",
-            "domain": "ir.t1energy.com"
-          },
           "source_chain": [
             {
-              "type": "company_ir",
+              "type": "sec",
               "quality": "primary",
-              "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "ir.t1energy.com"
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+              "published_at": "2026-12-04T16:45:13-05:00",
+              "form": "NT 10-Q",
+              "items": "",
+              "accession_number": "0001045810-26-000095",
+              "report_date": "",
+              "discovered_via": "finnhub_sec_index"
             }
           ],
           "secondary_source_count": 0,
-          "attention_policy_decision": "allow",
           "related_event_ids": [
-            "company_ir:TE:c3bf8851ea7f86dc"
+            "sec:NVDA:0001045810-26-000095"
           ],
-          "priority_score": 100,
-          "priority": "Critical"
+          "dedupe_key": "NVDA:late_filing:c46d350afdea67bc"
         },
         {
-          "event_id": "technical:TE:price-drop:2026-12-05",
-          "ticker": "TE",
+          "event_id": "technical:NVDA:price-drop:2026-12-05",
+          "ticker": "NVDA",
           "event_type": "technical",
           "event_subtype": "price_drop",
-          "headline": "Price -9.3%",
+          "headline": "Price -7.9%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -9.3% today.",
-          "materiality": "high",
+          "why_today": "The stock moved -7.9% today.",
+          "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-05T07:38:44.353144+00:00",
-          "detected_at": "2026-12-05T07:38:44.353152+00:00",
+          "event_time": "2026-12-05T17:57:32.557928+00:00",
+          "detected_at": "2026-12-05T17:57:32.557929+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -190,7 +200,7 @@
             "url": "data/technical.json",
             "published_at": ""
           },
-          "priority_score": 99,
+          "priority_score": 75,
           "priority": "Risk",
           "attention_policy_decision": "allow_internal_only",
           "verification_level": "confirmed_internal",
@@ -205,284 +215,89 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TE:price-drop:2026-12-05"
+            "technical:NVDA:price-drop:2026-12-05"
           ],
-          "dedupe_key": "TE:price_drop:e1b97371df620271"
+          "dedupe_key": "NVDA:price_drop:7c29e1abd7529939"
+        },
+        {
+          "event_id": "sec:NVDA:0001197647-26-000015",
+          "ticker": "NVDA",
+          "event_type": "sec_filing",
+          "event_subtype": "insider_activity",
+          "headline": "New Form 4 insider filing",
+          "summary": "An insider transaction was reported; transaction context still requires document review.",
+          "why_today": "An insider transaction was reported; transaction context still requires document review.",
+          "materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-12-04T16:32:58-05:00",
+          "detected_at": "2026-12-05T17:57:32.557908+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "sec",
+            "quality": "primary",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml",
+            "published_at": "2026-12-04T16:32:58-05:00",
+            "form": "4",
+            "items": "",
+            "accession_number": "0001197647-26-000015",
+            "report_date": "",
+            "discovered_via": "finnhub_sec_index"
+          },
+          "priority_score": 71,
+          "priority": "Action",
+          "attention_policy_decision": "allow",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "source_chain": [
+            {
+              "type": "sec",
+              "quality": "primary",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml",
+              "published_at": "2026-12-04T16:32:58-05:00",
+              "form": "4",
+              "items": "",
+              "accession_number": "0001197647-26-000015",
+              "report_date": "",
+              "discovered_via": "finnhub_sec_index"
+            }
+          ],
+          "secondary_source_count": 0,
+          "related_event_ids": [
+            "sec:NVDA:0001197647-26-000015"
+          ],
+          "dedupe_key": "NVDA:insider_activity:4ec2b47f041a71a4"
         }
       ],
       "actions": {
-        "primary_source": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-third-quarter-2026-earnings-release-and",
-        "tradingview": "https://www.tradingview.com/symbols/NYSE-TE/",
+        "primary_source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "company_ir": "https://investor.nvidia.com/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-NVDA/",
         "raw_data": "data/technical.json"
       },
       "severity": "high",
-      "primary_trigger": "earnings_reported",
+      "primary_trigger": "late_filing",
       "signals": [
-        "A earnings reported event was detected and requires source review.",
-        "The stock moved -9.3% today."
+        "The company notified the SEC that its periodic report will be filed late.",
+        "The stock moved -7.9% today.",
+        "An insider transaction was reported; transaction context still requires document review."
       ],
       "change": {
-        "status": "updated",
-        "label_th": "มีข้อมูลใหม่เพิ่ม",
-        "previous_priority": "Critical",
-        "first_seen_at": "2026-11-28T11:52:50+00:00",
-        "active_days": 7
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-05T17:59:09+00:00",
+        "active_days": 0
       },
       "impact": {
-        "baseline_price": 1.29,
-        "current_price": 1.36,
-        "change_pct": 5.43,
-        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 5.4%"
+        "baseline_price": 138.63,
+        "current_price": 138.63,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 116,
+      "personal_priority_score": 114,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8",
-        "earnings +8"
-      ]
-    },
-    {
-      "ticker": "BEAM",
-      "name": "Beam Therapeutics Inc.",
-      "portfolio_status": "holding",
-      "role": "Biotech",
-      "priority": "Critical",
-      "priority_score": 97,
-      "why_today": [
-        "A earnings reported event was detected and requires source review.",
-        "A product event was detected and requires source review."
-      ],
-      "event_type": "earnings",
-      "event_subtype": "earnings_reported",
-      "event_time": "2026-11-28T11:50:54+00:00",
-      "verification_status": "confirmed",
-      "source_status": "primary",
-      "source": {
-        "type": "company_ir",
-        "quality": "primary",
-        "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
-        "published_at": "2026-11-28T11:50:54+00:00",
-        "domain": "investors.beamtx.com"
-      },
-      "price": 27.77,
-      "day_change_pct": -2.5956,
-      "relative_volume": 0.69,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "company_ir:BEAM:83eb0154b4704816",
-          "ticker": "BEAM",
-          "event_type": "earnings",
-          "event_subtype": "earnings_reported",
-          "headline": "Beam Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Clinical Progress Across Base Editing Portfolio",
-          "summary": "A earnings reported event was detected and requires source review.",
-          "why_today": "A earnings reported event was detected and requires source review.",
-          "materiality": "high",
-          "reported_materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-11-28T11:50:54+00:00",
-          "detected_at": "2026-11-28T11:50:54+00:00",
-          "verification_status": "confirmed",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
-          "dedupe_key": "BEAM:earnings_reported:2026-11-28:3d851c30c3d6",
-          "source": {
-            "type": "company_ir",
-            "quality": "primary",
-            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
-            "published_at": "2026-11-28T11:50:54+00:00",
-            "domain": "investors.beamtx.com"
-          },
-          "source_chain": [
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "investors.beamtx.com"
-            }
-          ],
-          "secondary_source_count": 0,
-          "attention_policy_decision": "allow",
-          "related_event_ids": [
-            "company_ir:BEAM:83eb0154b4704816"
-          ],
-          "priority_score": 97,
-          "priority": "Critical"
-        },
-        {
-          "event_id": "company_ir:BEAM:20b1df2219014753",
-          "ticker": "BEAM",
-          "event_type": "corporate_event",
-          "event_subtype": "product",
-          "headline": "Beam Therapeutics Presents Updated Clinical Data from the Phase 1/2 Trial of BEAM-302 in Alpha-1 Antitrypsin Deficiency (AATD) at the European Respiratory Society (ERS) Congress 2026",
-          "summary": "A product event was detected and requires source review.",
-          "why_today": "A product event was detected and requires source review.",
-          "materiality": "low",
-          "reported_materiality": "low",
-          "urgency": "today",
-          "event_time": "2026-11-28T11:50:54+00:00",
-          "detected_at": "2026-11-28T11:50:54+00:00",
-          "verification_status": "confirmed",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
-          "dedupe_key": "BEAM:product:2026-11-28:5c4d69fe1e5b",
-          "source": {
-            "type": "company_ir",
-            "quality": "primary",
-            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-presents-updated-clinical-data-phase-12-trial",
-            "published_at": "2026-11-28T11:50:54+00:00",
-            "domain": "investors.beamtx.com"
-          },
-          "source_chain": [
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-presents-updated-clinical-data-phase-12-trial",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "investors.beamtx.com"
-            }
-          ],
-          "secondary_source_count": 0,
-          "attention_policy_decision": "allow",
-          "related_event_ids": [
-            "company_ir:BEAM:20b1df2219014753"
-          ],
-          "priority_score": 64,
-          "priority": "Action"
-        },
-        {
-          "event_id": "event:BEAM:827ca589210aebd5",
-          "ticker": "BEAM",
-          "event_type": "corporate_event",
-          "event_subtype": "product",
-          "headline": "Beam Therapeutics Reports Initial Clinical Data from Phase 1/2 Trial of BEAM-301, Demonstrating Proof of Concept for Genetic Correction in Glycogen Storage Disease Type Ia (GSDIa) at ESGCT 33rd Annual Congress",
-          "summary": "A product event was detected and requires source review.",
-          "why_today": "A product event was detected and requires source review.",
-          "materiality": "low",
-          "reported_materiality": "low",
-          "urgency": "today",
-          "event_time": "2026-11-28T11:50:54+00:00",
-          "detected_at": "2026-11-28T11:50:54+00:00",
-          "verification_status": "confirmed",
-          "verification_level": "corroborated",
-          "verification_reason": "Matched a configured primary source and additional coverage.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
-          "dedupe_key": "BEAM:product:2026-11-28:24d6554da46e",
-          "source": {
-            "type": "company_ir",
-            "quality": "primary",
-            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-initial-clinical-data-phase-12-trial",
-            "published_at": "2026-11-28T11:50:54+00:00",
-            "domain": "investors.beamtx.com"
-          },
-          "source_chain": [
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-initial-clinical-data-phase-12-trial",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "investors.beamtx.com"
-            },
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-initial-data-phase-12-trial-beam-301",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "investors.beamtx.com"
-            }
-          ],
-          "secondary_source_count": 0,
-          "attention_policy_decision": "allow",
-          "related_event_ids": [
-            "event:BEAM:827ca589210aebd5"
-          ],
-          "priority_score": 64,
-          "priority": "Action"
-        },
-        {
-          "event_id": "event:BEAM:df8b60f3c51a8b6c",
-          "ticker": "BEAM",
-          "event_type": "corporate_event",
-          "event_subtype": "product",
-          "headline": "Beam Therapeutics to Present Updated Clinical Data from BEACON Phase 1/2 Trial of Risto-cel in Sickle Cell Disease in an Oral Presentation at American Society of Hematology (ASH) Annual Meeting",
-          "summary": "A product event was detected and requires source review.",
-          "why_today": "A product event was detected and requires source review.",
-          "materiality": "low",
-          "reported_materiality": "low",
-          "urgency": "today",
-          "event_time": "2026-11-28T11:50:54+00:00",
-          "detected_at": "2026-11-28T11:50:54+00:00",
-          "verification_status": "confirmed",
-          "verification_level": "corroborated",
-          "verification_reason": "Matched a configured primary source and additional coverage.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: Beam Therapeutics",
-          "dedupe_key": "BEAM:product:2026-11-28:24cd1ebec6eb",
-          "source": {
-            "type": "company_ir",
-            "quality": "primary",
-            "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
-            "published_at": "2026-11-28T11:50:54+00:00",
-            "domain": "investors.beamtx.com"
-          },
-          "source_chain": [
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-present-updated-clinical-data-beacon-phase-12",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "investors.beamtx.com"
-            },
-            {
-              "type": "company_ir",
-              "quality": "primary",
-              "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-announces-positive-topline-pivotal-data-beacon",
-              "published_at": "2026-11-28T11:50:54+00:00",
-              "domain": "investors.beamtx.com"
-            }
-          ],
-          "secondary_source_count": 0,
-          "attention_policy_decision": "allow",
-          "related_event_ids": [
-            "event:BEAM:df8b60f3c51a8b6c"
-          ],
-          "priority_score": 64,
-          "priority": "Action"
-        }
-      ],
-      "actions": {
-        "primary_source": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-BEAM/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "earnings_reported",
-      "signals": [
-        "A earnings reported event was detected and requires source review.",
-        "A product event was detected and requires source review."
-      ],
-      "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Critical",
-        "first_seen_at": "2026-11-29T02:05:42+00:00",
-        "active_days": 6
-      },
-      "impact": {
-        "baseline_price": 24.09,
-        "current_price": 27.77,
-        "change_pct": 15.28,
-        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 15.3%"
-      },
-      "personal_priority_score": 113,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8",
-        "earnings +8"
+        "sec_filing +6"
       ]
     }
   ],
@@ -490,41 +305,26 @@
     {
       "source": "sec",
       "ticker": "*",
-      "message": "SEC transport unavailable for 3 applicable tickers"
+      "message": "SEC transport unavailable for 2 applicable tickers"
     },
     {
       "source": "ir",
-      "ticker": "TMDX",
+      "ticker": "RR",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "EOSE",
+      "ticker": "OPEN",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "UUUU",
+      "ticker": "BEAM",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "PSIX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "CIFR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RXRX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "SYM",
+      "ticker": "TE",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -540,11 +340,11 @@
     "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
     "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
     "newly_discovered_event_count": 0,
-    "active_discovered_event_count": 8,
+    "active_discovered_event_count": 1,
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
     "technical_fill_count": 1,
-    "technical_metric_repair_count": 5,
+    "technical_metric_repair_count": 6,
     "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
     "technical_watch_minimum": 3,
     "technical_max_age_days": 3,
@@ -564,8 +364,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 30,
-      "accepted_events": 30,
+      "evaluated_events": 27,
+      "accepted_events": 27,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -587,7 +387,7 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 5
+    "total": 6
   },
   "technical_watch": [
     {
@@ -602,7 +402,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T07:38:44.195523+00:00",
+      "event_time": "2026-12-05T17:57:32.655224+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -626,8 +426,8 @@
           "why_today": "The stock moved -8.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T07:38:44.195523+00:00",
-          "detected_at": "2026-12-05T07:38:44.195528+00:00",
+          "event_time": "2026-12-05T17:57:32.655224+00:00",
+          "detected_at": "2026-12-05T17:57:32.655230+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -674,9 +474,9 @@
         "The stock moved -8.1% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
         "active_days": 0
       },
@@ -703,7 +503,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T07:38:44.121740+00:00",
+      "event_time": "2026-12-05T17:57:32.575387+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -727,8 +527,8 @@
           "why_today": "The stock moved -8.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T07:38:44.121740+00:00",
-          "detected_at": "2026-12-05T07:38:44.121747+00:00",
+          "event_time": "2026-12-05T17:57:32.575387+00:00",
+          "detected_at": "2026-12-05T17:57:32.575391+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -774,9 +574,9 @@
         "The stock moved -8.1% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
         "active_days": 0
       },
@@ -803,7 +603,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T07:38:44.361667+00:00",
+      "event_time": "2026-12-05T17:57:32.831708+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -827,8 +627,8 @@
           "why_today": "The stock moved -12.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T07:38:44.361667+00:00",
-          "detected_at": "2026-12-05T07:38:44.361673+00:00",
+          "event_time": "2026-12-05T17:57:32.831708+00:00",
+          "detected_at": "2026-12-05T17:57:32.831712+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -874,9 +674,9 @@
         "The stock moved -12.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
         "active_days": 0
       },
@@ -903,7 +703,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T07:38:44.187615+00:00",
+      "event_time": "2026-12-05T17:57:32.646347+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -927,8 +727,8 @@
           "why_today": "The stock moved -10.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T07:38:44.187615+00:00",
-          "detected_at": "2026-12-05T07:38:44.187622+00:00",
+          "event_time": "2026-12-05T17:57:32.646347+00:00",
+          "detected_at": "2026-12-05T17:57:32.646351+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -974,9 +774,9 @@
         "The stock moved -10.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
         "active_days": 0
       },
@@ -1003,7 +803,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T07:38:44.113414+00:00",
+      "event_time": "2026-12-05T17:57:32.566918+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -1027,8 +827,8 @@
           "why_today": "The stock moved -11.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T07:38:44.113414+00:00",
-          "detected_at": "2026-12-05T07:38:44.113420+00:00",
+          "event_time": "2026-12-05T17:57:32.566918+00:00",
+          "detected_at": "2026-12-05T17:57:32.566923+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -1074,9 +874,9 @@
         "The stock moved -11.2% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
         "active_days": 0
       },
@@ -1090,17 +890,133 @@
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "portfolio_status": "holding",
+      "role": "AI infrastructure",
+      "priority": "Risk",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved -11.4% today."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_drop",
+      "event_time": "2026-12-05T17:57:32.621017+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 101.72,
+      "day_change_pct": -11.4323,
+      "relative_volume": 0.83,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:NBIS:price-drop:2026-12-05",
+          "ticker": "NBIS",
+          "event_type": "technical",
+          "event_subtype": "price_drop",
+          "headline": "Price -11.4%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved -11.4% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-05T17:57:32.621017+00:00",
+          "detected_at": "2026-12-05T17:57:32.621022+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Risk",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:NBIS:price-drop:2026-12-05"
+          ],
+          "dedupe_key": "NBIS:price_drop:e96d890bd3379606",
+          "technical_score": 27.0,
+          "rsi14": 42.32,
+          "pct_vs_ema20": -9.33,
+          "pct_vs_ema200": -35.96,
+          "volume_ratio20": 0.83,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-NBIS/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_drop",
+      "signals": [
+        "The stock moved -11.4% today."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-05T17:59:09+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 101.72,
+        "current_price": 101.72,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
     }
   ],
   "changes_summary": {
-    "new": 5,
+    "new": 2,
     "escalated": 0,
-    "updated": 1,
-    "ongoing": 1,
+    "updated": 0,
+    "ongoing": 5,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "company_ir:TE:c3bf8851ea7f86dc",
+      "ticker": "TE",
+      "event_subtype": "earnings_reported",
+      "priority": "Critical",
+      "resolved_at": "2026-12-05T17:59:09+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "company_ir:BEAM:83eb0154b4704816",
+      "ticker": "BEAM",
+      "event_subtype": "earnings_reported",
+      "priority": "Critical",
+      "resolved_at": "2026-12-05T17:59:09+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:NBIS:price-move:2026-12-04",
       "ticker": "NBIS",
@@ -1160,22 +1076,6 @@
     {
       "history_key": "technical:AMZN:technical_setup:2026-12-02",
       "ticker": "AMZN",
-      "event_subtype": "technical_setup",
-      "priority": "Watch",
-      "resolved_at": "2026-12-04T14:47:45+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:COST:technical_setup:2026-12-02",
-      "ticker": "COST",
-      "event_subtype": "technical_setup",
-      "priority": "Watch",
-      "resolved_at": "2026-12-04T14:47:45+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:ZETA:technical_setup:2026-12-02",
-      "ticker": "ZETA",
       "event_subtype": "technical_setup",
       "priority": "Watch",
       "resolved_at": "2026-12-04T14:47:45+00:00",
