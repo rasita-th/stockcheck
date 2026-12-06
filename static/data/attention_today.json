@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-05T17:59:09+00:00",
+  "updated_at": "2026-12-06T00:04:18+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 28,
+  "total_events": 25,
   "coverage_status": "partial",
   "summary": {
-    "Critical": 1,
+    "Critical": 0,
     "Risk": 0,
     "Action": 0,
     "Watch": 0,
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 6,
+      "ok": 7,
       "partial": 0,
-      "errors": 4,
+      "errors": 3,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -99,208 +99,7 @@
       "accepted_events": 0
     }
   },
-  "items": [
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "portfolio_status": "holding",
-      "role": "Core AI",
-      "priority": "Critical",
-      "priority_score": 100,
-      "why_today": [
-        "The company notified the SEC that its periodic report will be filed late.",
-        "The stock moved -7.9% today.",
-        "An insider transaction was reported; transaction context still requires document review."
-      ],
-      "event_type": "sec_filing",
-      "event_subtype": "late_filing",
-      "event_time": "2026-12-04T16:45:13-05:00",
-      "verification_status": "confirmed",
-      "source_status": "primary",
-      "source": {
-        "type": "sec",
-        "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-        "published_at": "2026-12-04T16:45:13-05:00",
-        "form": "NT 10-Q",
-        "items": "",
-        "accession_number": "0001045810-26-000095",
-        "report_date": "",
-        "discovered_via": "finnhub_sec_index"
-      },
-      "price": 138.63,
-      "day_change_pct": -7.9299,
-      "relative_volume": 0.9,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "sec:NVDA:0001045810-26-000095",
-          "ticker": "NVDA",
-          "event_type": "sec_filing",
-          "event_subtype": "late_filing",
-          "headline": "NT 10-Q late-filing notice",
-          "summary": "The company notified the SEC that its periodic report will be filed late.",
-          "why_today": "The company notified the SEC that its periodic report will be filed late.",
-          "materiality": "critical",
-          "urgency": "today",
-          "event_time": "2026-12-04T16:45:13-05:00",
-          "detected_at": "2026-12-05T17:57:32.557890+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "sec",
-            "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-            "published_at": "2026-12-04T16:45:13-05:00",
-            "form": "NT 10-Q",
-            "items": "",
-            "accession_number": "0001045810-26-000095",
-            "report_date": "",
-            "discovered_via": "finnhub_sec_index"
-          },
-          "priority_score": 100,
-          "priority": "Critical",
-          "attention_policy_decision": "allow",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "source_chain": [
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-              "published_at": "2026-12-04T16:45:13-05:00",
-              "form": "NT 10-Q",
-              "items": "",
-              "accession_number": "0001045810-26-000095",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            }
-          ],
-          "secondary_source_count": 0,
-          "related_event_ids": [
-            "sec:NVDA:0001045810-26-000095"
-          ],
-          "dedupe_key": "NVDA:late_filing:c46d350afdea67bc"
-        },
-        {
-          "event_id": "technical:NVDA:price-drop:2026-12-05",
-          "ticker": "NVDA",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -7.9%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -7.9% today.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.557928+00:00",
-          "detected_at": "2026-12-05T17:57:32.557929+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 75,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:NVDA:price-drop:2026-12-05"
-          ],
-          "dedupe_key": "NVDA:price_drop:7c29e1abd7529939"
-        },
-        {
-          "event_id": "sec:NVDA:0001197647-26-000015",
-          "ticker": "NVDA",
-          "event_type": "sec_filing",
-          "event_subtype": "insider_activity",
-          "headline": "New Form 4 insider filing",
-          "summary": "An insider transaction was reported; transaction context still requires document review.",
-          "why_today": "An insider transaction was reported; transaction context still requires document review.",
-          "materiality": "low",
-          "urgency": "today",
-          "event_time": "2026-12-04T16:32:58-05:00",
-          "detected_at": "2026-12-05T17:57:32.557908+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "sec",
-            "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml",
-            "published_at": "2026-12-04T16:32:58-05:00",
-            "form": "4",
-            "items": "",
-            "accession_number": "0001197647-26-000015",
-            "report_date": "",
-            "discovered_via": "finnhub_sec_index"
-          },
-          "priority_score": 71,
-          "priority": "Action",
-          "attention_policy_decision": "allow",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "source_chain": [
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml",
-              "published_at": "2026-12-04T16:32:58-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001197647-26-000015",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            }
-          ],
-          "secondary_source_count": 0,
-          "related_event_ids": [
-            "sec:NVDA:0001197647-26-000015"
-          ],
-          "dedupe_key": "NVDA:insider_activity:4ec2b47f041a71a4"
-        }
-      ],
-      "actions": {
-        "primary_source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-        "company_ir": "https://investor.nvidia.com/",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-NVDA/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "late_filing",
-      "signals": [
-        "The company notified the SEC that its periodic report will be filed late.",
-        "The stock moved -7.9% today.",
-        "An insider transaction was reported; transaction context still requires document review."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-05T17:59:09+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 138.63,
-        "current_price": 138.63,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 114,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8",
-        "sec_filing +6"
-      ]
-    }
-  ],
+  "items": [],
   "errors": [
     {
       "source": "sec",
@@ -309,22 +108,17 @@
     },
     {
       "source": "ir",
-      "ticker": "RR",
+      "ticker": "RKLB",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "OPEN",
+      "ticker": "HOOD",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "BEAM",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "TE",
+      "ticker": "TSLA",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -344,7 +138,7 @@
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
     "technical_fill_count": 1,
-    "technical_metric_repair_count": 6,
+    "technical_metric_repair_count": 7,
     "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
     "technical_watch_minimum": 3,
     "technical_max_age_days": 3,
@@ -387,7 +181,7 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 6
+    "total": 7
   },
   "technical_watch": [
     {
@@ -402,7 +196,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T17:57:32.655224+00:00",
+      "event_time": "2026-12-06T00:01:51.382730+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -426,8 +220,8 @@
           "why_today": "The stock moved -8.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.655224+00:00",
-          "detected_at": "2026-12-05T17:57:32.655230+00:00",
+          "event_time": "2026-12-06T00:01:51.382730+00:00",
+          "detected_at": "2026-12-06T00:01:51.382734+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -478,7 +272,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 450.63,
@@ -503,7 +297,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T17:57:32.575387+00:00",
+      "event_time": "2026-12-06T00:01:51.281334+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -527,8 +321,8 @@
           "why_today": "The stock moved -8.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.575387+00:00",
-          "detected_at": "2026-12-05T17:57:32.575391+00:00",
+          "event_time": "2026-12-06T00:01:51.281334+00:00",
+          "detected_at": "2026-12-06T00:01:51.281338+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -578,7 +372,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 27.935,
@@ -603,7 +397,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T17:57:32.831708+00:00",
+      "event_time": "2026-12-06T00:01:51.605489+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -627,8 +421,8 @@
           "why_today": "The stock moved -12.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.831708+00:00",
-          "detected_at": "2026-12-05T17:57:32.831712+00:00",
+          "event_time": "2026-12-06T00:01:51.605489+00:00",
+          "detected_at": "2026-12-06T00:01:51.605494+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -678,7 +472,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.625,
@@ -703,7 +497,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T17:57:32.646347+00:00",
+      "event_time": "2026-12-06T00:01:51.371696+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -727,8 +521,8 @@
           "why_today": "The stock moved -10.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.646347+00:00",
-          "detected_at": "2026-12-05T17:57:32.646351+00:00",
+          "event_time": "2026-12-06T00:01:51.371696+00:00",
+          "detected_at": "2026-12-06T00:01:51.371701+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -778,7 +572,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 30.96,
@@ -803,7 +597,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T17:57:32.566918+00:00",
+      "event_time": "2026-12-06T00:01:51.270330+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -827,8 +621,8 @@
           "why_today": "The stock moved -11.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.566918+00:00",
-          "detected_at": "2026-12-05T17:57:32.566923+00:00",
+          "event_time": "2026-12-06T00:01:51.270330+00:00",
+          "detected_at": "2026-12-06T00:01:51.270335+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -878,7 +672,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T07:40:50+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 14.475,
@@ -903,7 +697,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-05T17:57:32.621017+00:00",
+      "event_time": "2026-12-06T00:01:51.338399+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -927,8 +721,8 @@
           "why_today": "The stock moved -11.4% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-05T17:57:32.621017+00:00",
-          "detected_at": "2026-12-05T17:57:32.621022+00:00",
+          "event_time": "2026-12-06T00:01:51.338399+00:00",
+          "detected_at": "2026-12-06T00:01:51.338404+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -974,11 +768,11 @@
         "The stock moved -11.4% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-05T17:59:09+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 101.72,
@@ -990,17 +784,125 @@
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
+    },
+    {
+      "ticker": "OKLO",
+      "name": "Oklo Inc.",
+      "portfolio_status": "holding",
+      "role": "Advanced nuclear",
+      "priority": "Risk",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved -13.1% today."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_drop",
+      "event_time": "2026-12-06T00:01:51.292676+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 19.75,
+      "day_change_pct": -13.0722,
+      "relative_volume": 0.95,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:OKLO:price-drop:2026-12-05",
+          "ticker": "OKLO",
+          "event_type": "technical",
+          "event_subtype": "price_drop",
+          "headline": "Price -13.1%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved -13.1% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-06T00:01:51.292676+00:00",
+          "detected_at": "2026-12-06T00:01:51.292680+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Risk",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:OKLO:price-drop:2026-12-05"
+          ],
+          "dedupe_key": "OKLO:price_drop:0e999ee2928e3188",
+          "technical_score": 12.0,
+          "rsi14": 38.0,
+          "pct_vs_ema20": -12.14,
+          "pct_vs_ema200": -58.51,
+          "volume_ratio20": 0.95,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-OKLO/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_drop",
+      "signals": [
+        "The stock moved -13.1% today."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-06T00:04:18+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 19.75,
+        "current_price": 19.75,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
     }
   ],
   "changes_summary": {
-    "new": 2,
+    "new": 1,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 5,
+    "ongoing": 6,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "sec:NVDA:0001045810-26-000095",
+      "ticker": "NVDA",
+      "event_subtype": "late_filing",
+      "priority": "Critical",
+      "resolved_at": "2026-12-06T00:04:18+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "company_ir:TE:c3bf8851ea7f86dc",
       "ticker": "TE",
@@ -1070,14 +972,6 @@
       "ticker": "TEM",
       "event_subtype": "current_report",
       "priority": "Action",
-      "resolved_at": "2026-12-04T14:47:45+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:AMZN:technical_setup:2026-12-02",
-      "ticker": "AMZN",
-      "event_subtype": "technical_setup",
-      "priority": "Watch",
       "resolved_at": "2026-12-04T14:47:45+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
