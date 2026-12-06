@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-06T07:27:59+00:00",
+  "updated_at": "2026-12-06T17:53:57+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 7,
+      "ok": 3,
       "partial": 0,
-      "errors": 3,
+      "errors": 7,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,12 +81,12 @@
       }
     },
     "gdelt": {
-      "status": "partial",
+      "status": "optional_unavailable",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 1,
-      "unavailable": 9,
+      "ok": 0,
+      "unavailable": 10,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
@@ -108,17 +108,37 @@
     },
     {
       "source": "ir",
-      "ticker": "TEM",
+      "ticker": "UUUU",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "TMDX",
+      "ticker": "PSIX",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "EOSE",
+      "ticker": "CIFR",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "RXRX",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "SYM",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "RR",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "OPEN",
       "message": "Configured IR sources were unavailable"
     },
     {
@@ -201,7 +221,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.562525+00:00",
+      "event_time": "2026-12-06T17:51:46.632968+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -225,8 +245,8 @@
           "why_today": "The stock moved -8.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.562525+00:00",
-          "detected_at": "2026-12-06T07:26:08.562529+00:00",
+          "event_time": "2026-12-06T17:51:46.632968+00:00",
+          "detected_at": "2026-12-06T17:51:46.632972+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -273,9 +293,9 @@
         "The stock moved -8.1% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -302,7 +322,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.491766+00:00",
+      "event_time": "2026-12-06T17:51:46.562311+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -326,8 +346,8 @@
           "why_today": "The stock moved -8.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.491766+00:00",
-          "detected_at": "2026-12-06T07:26:08.491771+00:00",
+          "event_time": "2026-12-06T17:51:46.562311+00:00",
+          "detected_at": "2026-12-06T17:51:46.562315+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -373,9 +393,9 @@
         "The stock moved -8.1% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -402,7 +422,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.721441+00:00",
+      "event_time": "2026-12-06T17:51:46.787930+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -426,8 +446,8 @@
           "why_today": "The stock moved -12.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.721441+00:00",
-          "detected_at": "2026-12-06T07:26:08.721445+00:00",
+          "event_time": "2026-12-06T17:51:46.787930+00:00",
+          "detected_at": "2026-12-06T17:51:46.787934+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -473,9 +493,9 @@
         "The stock moved -12.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -502,7 +522,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.554959+00:00",
+      "event_time": "2026-12-06T17:51:46.625441+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -526,8 +546,8 @@
           "why_today": "The stock moved -10.6% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.554959+00:00",
-          "detected_at": "2026-12-06T07:26:08.554963+00:00",
+          "event_time": "2026-12-06T17:51:46.625441+00:00",
+          "detected_at": "2026-12-06T17:51:46.625445+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -573,9 +593,9 @@
         "The stock moved -10.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -602,7 +622,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.484051+00:00",
+      "event_time": "2026-12-06T17:51:46.554627+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -626,8 +646,8 @@
           "why_today": "The stock moved -11.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.484051+00:00",
-          "detected_at": "2026-12-06T07:26:08.484055+00:00",
+          "event_time": "2026-12-06T17:51:46.554627+00:00",
+          "detected_at": "2026-12-06T17:51:46.554632+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -673,9 +693,9 @@
         "The stock moved -11.2% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -702,7 +722,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.531898+00:00",
+      "event_time": "2026-12-06T17:51:46.602441+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -726,8 +746,8 @@
           "why_today": "The stock moved -11.4% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.531898+00:00",
-          "detected_at": "2026-12-06T07:26:08.531902+00:00",
+          "event_time": "2026-12-06T17:51:46.602441+00:00",
+          "detected_at": "2026-12-06T17:51:46.602446+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -773,9 +793,9 @@
         "The stock moved -11.4% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -802,7 +822,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-06T07:26:08.499473+00:00",
+      "event_time": "2026-12-06T17:51:46.570211+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -826,8 +846,8 @@
           "why_today": "The stock moved -13.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-06T07:26:08.499473+00:00",
-          "detected_at": "2026-12-06T07:26:08.499477+00:00",
+          "event_time": "2026-12-06T17:51:46.570211+00:00",
+          "detected_at": "2026-12-06T17:51:46.570215+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -873,9 +893,9 @@
         "The stock moved -13.1% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-06T07:27:59+00:00",
         "active_days": 0
       },
@@ -892,10 +912,10 @@
     }
   ],
   "changes_summary": {
-    "new": 7,
+    "new": 0,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 0,
+    "ongoing": 7,
     "eased": 0,
     "resolved": 20
   },
