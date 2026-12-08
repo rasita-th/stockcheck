@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-07T22:51:59+00:00",
+  "updated_at": "2026-12-08T10:56:24+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 13,
+  "total_events": 18,
   "coverage_status": "partial",
   "summary": {
     "Critical": 0,
-    "Risk": 0,
+    "Risk": 1,
     "Action": 0,
     "Watch": 0,
     "Developing": 0
@@ -20,9 +20,9 @@
       "checked": 38,
       "applicable": 35,
       "not_applicable": 3,
-      "ok": 33,
+      "ok": 32,
       "partial": 0,
-      "errors": 2,
+      "errors": 3,
       "source": "SEC EDGAR",
       "identity": {
         "status": "complete",
@@ -31,8 +31,8 @@
       },
       "transport": {
         "status": "partial",
-        "ok": 33,
-        "errors": 2
+        "ok": 32,
+        "errors": 3
       }
     },
     "earnings": {
@@ -52,7 +52,7 @@
     },
     "market_data": {
       "status": "ok",
-      "rows": 405,
+      "rows": 406,
       "source": "technical.json"
     },
     "sec_ticker_map": {
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 3,
+      "ok": 6,
       "partial": 0,
-      "errors": 7,
+      "errors": 4,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -90,56 +90,191 @@
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
-      "status": "ok",
+      "status": "partial",
       "source": "Official regulator pages",
       "checked": 4,
-      "ok": 4,
+      "ok": 3,
       "partial": 0,
-      "errors": 0,
+      "errors": 1,
       "accepted_events": 0
     }
   },
-  "items": [],
+  "items": [
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "portfolio_status": "holding",
+      "role": "Growth platform",
+      "priority": "Risk",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved -10.4% today.",
+        "A current report was filed and requires item-level review."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_drop",
+      "event_time": "2026-12-08T10:54:31.007186+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 368.08,
+      "day_change_pct": -10.3665,
+      "relative_volume": 2.17,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:TSLA:price-drop:2026-12-08",
+          "ticker": "TSLA",
+          "event_type": "technical",
+          "event_subtype": "price_drop",
+          "headline": "Price -10.4%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved -10.4% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-08T10:54:31.007186+00:00",
+          "detected_at": "2026-12-08T10:54:31.007187+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Risk",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:TSLA:price-drop:2026-12-08"
+          ],
+          "dedupe_key": "TSLA:price_drop:f03e2f19228cf515"
+        },
+        {
+          "event_id": "sec:TSLA:0001628280-26-077532",
+          "ticker": "TSLA",
+          "event_type": "sec_filing",
+          "event_subtype": "current_report",
+          "headline": "New 8-K current report",
+          "summary": "A current report was filed and requires item-level review.",
+          "why_today": "A current report was filed and requires item-level review.",
+          "materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-12-07T06:45:20-05:00",
+          "detected_at": "2026-12-08T10:54:31.007165+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "sec",
+            "quality": "primary",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+            "published_at": "2026-12-07T06:45:20-05:00",
+            "form": "8-K",
+            "items": "",
+            "accession_number": "0001628280-26-077532",
+            "report_date": "",
+            "discovered_via": "finnhub_sec_index"
+          },
+          "priority_score": 78,
+          "priority": "Risk",
+          "attention_policy_decision": "allow",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "source_chain": [
+            {
+              "type": "sec",
+              "quality": "primary",
+              "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+              "published_at": "2026-12-07T06:45:20-05:00",
+              "form": "8-K",
+              "items": "",
+              "accession_number": "0001628280-26-077532",
+              "report_date": "",
+              "discovered_via": "finnhub_sec_index"
+            }
+          ],
+          "secondary_source_count": 0,
+          "related_event_ids": [
+            "sec:TSLA:0001628280-26-077532"
+          ],
+          "dedupe_key": "TSLA:current_report:cffcdd2300a92039"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "company_ir": "https://ir.tesla.com/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TSLA/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_drop",
+      "signals": [
+        "The stock moved -10.4% today.",
+        "A current report was filed and requires item-level review."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 368.08,
+        "current_price": 368.08,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
+    }
+  ],
   "errors": [
     {
       "source": "sec",
       "ticker": "*",
-      "message": "SEC transport unavailable for 2 applicable tickers"
+      "message": "SEC transport unavailable for 3 applicable tickers"
     },
     {
       "source": "ir",
-      "ticker": "TMDX",
+      "ticker": "RR",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "EOSE",
+      "ticker": "OPEN",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "UUUU",
+      "ticker": "BEAM",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "PSIX",
+      "ticker": "TE",
       "message": "Configured IR sources were unavailable"
     },
     {
-      "source": "ir",
-      "ticker": "CIFR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RXRX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "SYM",
-      "message": "Configured IR sources were unavailable"
+      "source": "regulator",
+      "ticker": "TEM,TMDX,RXRX,BEAM",
+      "message": "U.S. Food and Drug Administration source unavailable"
     }
   ],
   "data_quality": {
@@ -158,7 +293,7 @@
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
     "technical_fill_count": 1,
-    "technical_metric_repair_count": 7,
+    "technical_metric_repair_count": 6,
     "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
     "technical_watch_minimum": 3,
     "technical_max_age_days": 3,
@@ -178,8 +313,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 12,
-      "accepted_events": 12,
+      "evaluated_events": 17,
+      "accepted_events": 17,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -201,7 +336,7 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 7
+    "total": 6
   },
   "technical_watch": [
     {
@@ -216,7 +351,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.145574+00:00",
+      "event_time": "2026-12-08T10:54:30.981761+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -231,7 +366,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:IREN:price-drop:2026-12-07",
+          "event_id": "technical:IREN:price-drop:2026-12-08",
           "ticker": "IREN",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -240,8 +375,8 @@
           "why_today": "The stock moved -8.4% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.145574+00:00",
-          "detected_at": "2026-12-07T22:49:55.145580+00:00",
+          "event_time": "2026-12-08T10:54:30.981761+00:00",
+          "detected_at": "2026-12-08T10:54:30.981766+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -264,9 +399,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:IREN:price-drop:2026-12-07"
+            "technical:IREN:price-drop:2026-12-08"
           ],
-          "dedupe_key": "IREN:price_drop:91b0a13085cbcdff",
+          "dedupe_key": "IREN:price_drop:bd782fa14946f606",
           "technical_score": 12.0,
           "rsi14": 35.25,
           "pct_vs_ema20": -20.52,
@@ -287,17 +422,17 @@
         "The stock moved -8.4% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-07T08:03:17+00:00",
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 14.475,
+        "baseline_price": 13.265,
         "current_price": 13.265,
-        "change_pct": -8.36,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 8.4%"
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 107,
       "personalization_reasons": [
@@ -316,7 +451,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.392418+00:00",
+      "event_time": "2026-12-08T10:54:31.163539+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -331,7 +466,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:RR:price-drop:2026-12-07",
+          "event_id": "technical:RR:price-drop:2026-12-08",
           "ticker": "RR",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -340,8 +475,8 @@
           "why_today": "The stock moved -9.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.392418+00:00",
-          "detected_at": "2026-12-07T22:49:55.392424+00:00",
+          "event_time": "2026-12-08T10:54:31.163539+00:00",
+          "detected_at": "2026-12-08T10:54:31.163544+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -364,9 +499,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:RR:price-drop:2026-12-07"
+            "technical:RR:price-drop:2026-12-08"
           ],
-          "dedupe_key": "RR:price_drop:4fd5727144f7846e",
+          "dedupe_key": "RR:price_drop:dbd5c83e0432d734",
           "technical_score": 19.0,
           "rsi14": 36.46,
           "pct_vs_ema20": -15.24,
@@ -390,113 +525,12 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-07T22:51:59+00:00",
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
         "active_days": 0
       },
       "impact": {
         "baseline_price": 0.6357,
         "current_price": 0.6357,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "portfolio_status": "holding",
-      "role": "Growth platform",
-      "priority": "Risk",
-      "priority_score": 99,
-      "why_today": [
-        "The stock moved -10.4% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.178367+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 368.08,
-      "day_change_pct": -10.3665,
-      "relative_volume": 2.17,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:TSLA:price-drop:2026-12-07",
-          "ticker": "TSLA",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -10.4%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -10.4% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.178367+00:00",
-          "detected_at": "2026-12-07T22:49:55.178373+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:TSLA:price-drop:2026-12-07"
-          ],
-          "dedupe_key": "TSLA:price_drop:15a4e3390d8dbb5e",
-          "technical_score": 44.0,
-          "rsi14": 43.07,
-          "pct_vs_ema20": -6.53,
-          "pct_vs_ema200": -5.86,
-          "volume_ratio20": 2.17,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "company_ir": "https://ir.tesla.com/",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TSLA/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_drop",
-      "signals": [
-        "The stock moved -10.4% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-07T22:51:59+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 368.075,
-        "current_price": 368.08,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
@@ -517,7 +551,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.302992+00:00",
+      "event_time": "2026-12-08T10:54:31.093485+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -532,7 +566,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:EOSE:price-drop:2026-12-07",
+          "event_id": "technical:EOSE:price-drop:2026-12-08",
           "ticker": "EOSE",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -541,8 +575,8 @@
           "why_today": "The stock moved -6.2% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.302992+00:00",
-          "detected_at": "2026-12-07T22:49:55.302998+00:00",
+          "event_time": "2026-12-08T10:54:31.093485+00:00",
+          "detected_at": "2026-12-08T10:54:31.093490+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -565,9 +599,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:EOSE:price-drop:2026-12-07"
+            "technical:EOSE:price-drop:2026-12-08"
           ],
-          "dedupe_key": "EOSE:price_drop:cb5d66d373cc8aa4",
+          "dedupe_key": "EOSE:price_drop:3a384eb22c124ff6",
           "technical_score": 23.0,
           "rsi14": 45.48,
           "pct_vs_ema20": -3.94,
@@ -591,7 +625,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-07T22:51:59+00:00",
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
         "active_days": 0
       },
       "impact": {
@@ -617,7 +651,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.242445+00:00",
+      "event_time": "2026-12-08T10:54:31.046175+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -632,7 +666,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:MP:price-drop:2026-12-07",
+          "event_id": "technical:MP:price-drop:2026-12-08",
           "ticker": "MP",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -641,8 +675,8 @@
           "why_today": "The stock moved -5.4% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.242445+00:00",
-          "detected_at": "2026-12-07T22:49:55.242451+00:00",
+          "event_time": "2026-12-08T10:54:31.046175+00:00",
+          "detected_at": "2026-12-08T10:54:31.046180+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -665,9 +699,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:MP:price-drop:2026-12-07"
+            "technical:MP:price-drop:2026-12-08"
           ],
-          "dedupe_key": "MP:price_drop:29cc3412d74514d0",
+          "dedupe_key": "MP:price_drop:a5382be6d87d315d",
           "technical_score": 33.0,
           "rsi14": 47.83,
           "pct_vs_ema20": -1.26,
@@ -691,7 +725,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-07T22:51:59+00:00",
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
         "active_days": 0
       },
       "impact": {
@@ -717,7 +751,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.221874+00:00",
+      "event_time": "2026-12-08T10:54:31.030618+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -732,7 +766,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:NBIS:price-drop:2026-12-07",
+          "event_id": "technical:NBIS:price-drop:2026-12-08",
           "ticker": "NBIS",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -741,8 +775,8 @@
           "why_today": "The stock moved -7.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.221874+00:00",
-          "detected_at": "2026-12-07T22:49:55.221880+00:00",
+          "event_time": "2026-12-08T10:54:31.030618+00:00",
+          "detected_at": "2026-12-08T10:54:31.030623+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -765,9 +799,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:NBIS:price-drop:2026-12-07"
+            "technical:NBIS:price-drop:2026-12-08"
           ],
-          "dedupe_key": "NBIS:price_drop:c09e6a3495932722",
+          "dedupe_key": "NBIS:price_drop:3866a2b1a875752a",
           "technical_score": 22.0,
           "rsi14": 39.8,
           "pct_vs_ema20": -15.12,
@@ -788,17 +822,17 @@
         "The stock moved -7.8% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-07T08:03:17+00:00",
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 101.72,
+        "baseline_price": 93.73,
         "current_price": 93.73,
-        "change_pct": -7.85,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 7.8%"
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 83,
       "personalization_reasons": [
@@ -817,7 +851,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-07T22:49:55.135397+00:00",
+      "event_time": "2026-12-08T10:54:30.973966+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -832,7 +866,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:NVDA:price-drop:2026-12-07",
+          "event_id": "technical:NVDA:price-drop:2026-12-08",
           "ticker": "NVDA",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -841,8 +875,8 @@
           "why_today": "The stock moved -5.7% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-07T22:49:55.135397+00:00",
-          "detected_at": "2026-12-07T22:49:55.135403+00:00",
+          "event_time": "2026-12-08T10:54:30.973966+00:00",
+          "detected_at": "2026-12-08T10:54:30.973971+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -865,9 +899,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:NVDA:price-drop:2026-12-07"
+            "technical:NVDA:price-drop:2026-12-08"
           ],
-          "dedupe_key": "NVDA:price_drop:7079517f8d8aebbc",
+          "dedupe_key": "NVDA:price_drop:d511cd1a8be075a8",
           "technical_score": 9.0,
           "rsi14": 31.81,
           "pct_vs_ema20": -17.05,
@@ -892,13 +926,13 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-07T22:51:59+00:00",
+        "first_seen_at": "2026-12-08T10:56:24+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 130.82,
+        "baseline_price": 130.83,
         "current_price": 130.83,
-        "change_pct": 0.01,
+        "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 83,
@@ -908,14 +942,70 @@
     }
   ],
   "changes_summary": {
-    "new": 5,
+    "new": 7,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 2,
+    "ongoing": 0,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "technical:IREN:price-drop:2026-12-07",
+      "ticker": "IREN",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:RR:price-drop:2026-12-07",
+      "ticker": "RR",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TSLA:price-drop:2026-12-07",
+      "ticker": "TSLA",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:EOSE:price-drop:2026-12-07",
+      "ticker": "EOSE",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:MP:price-drop:2026-12-07",
+      "ticker": "MP",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:NBIS:price-drop:2026-12-07",
+      "ticker": "NBIS",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:NVDA:price-drop:2026-12-07",
+      "ticker": "NVDA",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-08T10:56:24+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:AMD:price-drop:2026-12-07",
       "ticker": "AMD",
@@ -938,62 +1028,6 @@
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-07T22:51:59+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:IONQ:price-drop:2026-12-07",
-      "ticker": "IONQ",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T22:51:59+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:OKLO:price-drop:2026-12-07",
-      "ticker": "OKLO",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T22:51:59+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:AMD:price-drop:2026-12-06",
-      "ticker": "AMD",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T08:03:17+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:ASTS:price-drop:2026-12-06",
-      "ticker": "ASTS",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T08:03:17+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:INDI:price-drop:2026-12-06",
-      "ticker": "INDI",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T08:03:17+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:IONQ:price-drop:2026-12-06",
-      "ticker": "IONQ",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T08:03:17+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:IREN:price-drop:2026-12-06",
-      "ticker": "IREN",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-07T08:03:17+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
   ],
