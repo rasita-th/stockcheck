@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-08T23:34:32+00:00",
+  "updated_at": "2026-12-09T11:15:04+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
@@ -20,9 +20,9 @@
       "checked": 38,
       "applicable": 35,
       "not_applicable": 3,
-      "ok": 31,
+      "ok": 30,
       "partial": 0,
-      "errors": 4,
+      "errors": 5,
       "source": "SEC EDGAR",
       "identity": {
         "status": "complete",
@@ -31,24 +31,24 @@
       },
       "transport": {
         "status": "partial",
-        "ok": 31,
-        "errors": 4
+        "ok": 30,
+        "errors": 5
       }
     },
     "earnings": {
       "status": "partial",
-      "rows": 283,
+      "rows": 285,
       "source": "Company/SEC-confirmed curated calendar",
       "note": "IR auto-discovery is scheduled for PR2; unconfirmed dates remain estimated.",
       "phase": "P5",
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "canonical_rows": 283,
+      "canonical_rows": 285,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 282,
+      "policy_reject_rows": 284,
       "allowed_rows": 1,
-      "rejected_rows": 282
+      "rejected_rows": 284
     },
     "market_data": {
       "status": "ok",
@@ -64,7 +64,7 @@
       "status": "partial",
       "source": "Verified company IR discovery",
       "checked": 10,
-      "accepted_events": 1
+      "accepted_events": 0
     },
     "ir": {
       "status": "partial",
@@ -85,8 +85,8 @@
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 3,
-      "unavailable": 7,
+      "ok": 1,
+      "unavailable": 9,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
@@ -101,10 +101,10 @@
   },
   "items": [
     {
-      "ticker": "PSIX",
-      "name": "Power Solutions International, Inc.",
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
       "portfolio_status": "holding",
-      "role": "Industrial power",
+      "role": "Marketing technology",
       "priority": "Action",
       "priority_score": 64,
       "why_today": [
@@ -112,28 +112,28 @@
       ],
       "event_type": "sec_filing",
       "event_subtype": "current_report",
-      "event_time": "2026-12-07T12:49:48-05:00",
+      "event_time": "2026-12-08T16:05:16-05:00",
       "verification_status": "confirmed",
       "source_status": "primary",
       "source": {
         "type": "sec",
         "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526489271/d165199d8k.htm",
-        "published_at": "2026-12-07T12:49:48-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526491004/zeta-20261208.htm",
+        "published_at": "2026-12-08T16:05:16-05:00",
         "form": "8-K",
         "items": "",
-        "accession_number": "0001193125-26-489271",
+        "accession_number": "0001193125-26-491004",
         "report_date": "",
         "discovered_via": "finnhub_sec_index"
       },
-      "price": 36.43,
-      "day_change_pct": 2.0162,
-      "relative_volume": 0.44,
+      "price": 35.135,
+      "day_change_pct": 4.7555,
+      "relative_volume": 0.89,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "sec:PSIX:0001193125-26-489271",
-          "ticker": "PSIX",
+          "event_id": "sec:ZETA:0001193125-26-491004",
+          "ticker": "ZETA",
           "event_type": "sec_filing",
           "event_subtype": "current_report",
           "headline": "New 8-K current report",
@@ -141,17 +141,17 @@
           "why_today": "A current report was filed and requires item-level review.",
           "materiality": "low",
           "urgency": "today",
-          "event_time": "2026-12-07T12:49:48-05:00",
-          "detected_at": "2026-12-08T23:32:13.125394+00:00",
+          "event_time": "2026-12-08T16:05:16-05:00",
+          "detected_at": "2026-12-09T11:13:02.800404+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "sec",
             "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526489271/d165199d8k.htm",
-            "published_at": "2026-12-07T12:49:48-05:00",
+            "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526491004/zeta-20261208.htm",
+            "published_at": "2026-12-08T16:05:16-05:00",
             "form": "8-K",
             "items": "",
-            "accession_number": "0001193125-26-489271",
+            "accession_number": "0001193125-26-491004",
             "report_date": "",
             "discovered_via": "finnhub_sec_index"
           },
@@ -164,25 +164,25 @@
             {
               "type": "sec",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526489271/d165199d8k.htm",
-              "published_at": "2026-12-07T12:49:48-05:00",
+              "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526491004/zeta-20261208.htm",
+              "published_at": "2026-12-08T16:05:16-05:00",
               "form": "8-K",
               "items": "",
-              "accession_number": "0001193125-26-489271",
+              "accession_number": "0001193125-26-491004",
               "report_date": "",
               "discovered_via": "finnhub_sec_index"
             }
           ],
           "secondary_source_count": 0,
           "related_event_ids": [
-            "sec:PSIX:0001193125-26-489271"
+            "sec:ZETA:0001193125-26-491004"
           ],
-          "dedupe_key": "PSIX:current_report:1c39279d2fe5829b"
+          "dedupe_key": "ZETA:current_report:4663f75be4cf2057"
         }
       ],
       "actions": {
-        "primary_source": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526489271/d165199d8k.htm",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-PSIX/",
+        "primary_source": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526491004/zeta-20261208.htm",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-ZETA/",
         "raw_data": "data/technical.json"
       },
       "severity": "medium",
@@ -194,12 +194,12 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-08T23:34:32+00:00",
+        "first_seen_at": "2026-12-09T11:15:04+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 36.43,
-        "current_price": 36.43,
+        "baseline_price": 35.135,
+        "current_price": 35.135,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
@@ -291,11 +291,11 @@
         "A potentially material public-news report was detected. Primary-source verification is pending."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Watch",
         "first_seen_at": "2026-12-08T23:34:32+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 27.18,
@@ -314,21 +314,21 @@
     {
       "source": "sec",
       "ticker": "*",
-      "message": "SEC transport unavailable for 4 applicable tickers"
+      "message": "SEC transport unavailable for 5 applicable tickers"
     },
     {
       "source": "ir",
-      "ticker": "RKLB",
+      "ticker": "TEM",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "HOOD",
+      "ticker": "TMDX",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "TSLA",
+      "ticker": "EOSE",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -343,7 +343,7 @@
     "news_policy": "GDELT is discovery-only; unverified reports are capped at Watch",
     "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
     "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
-    "newly_discovered_event_count": 1,
+    "newly_discovered_event_count": 0,
     "active_discovered_event_count": 1,
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
@@ -357,12 +357,12 @@
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "rows": 283,
-      "canonical_rows": 283,
+      "rows": 285,
+      "canonical_rows": 285,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 282,
+      "policy_reject_rows": 284,
       "allowed_rows": 1,
-      "rejected_rows": 282
+      "rejected_rows": 284
     },
     "attention_policy_gate": {
       "phase": "P5",
@@ -406,7 +406,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-08T23:32:13.170684+00:00",
+      "event_time": "2026-12-09T11:13:02.767406+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -421,7 +421,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:TMC:price-move:2026-12-08",
+          "event_id": "technical:TMC:price-move:2026-12-09",
           "ticker": "TMC",
           "event_type": "technical",
           "event_subtype": "price_move",
@@ -430,8 +430,8 @@
           "why_today": "The stock moved +5.6% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-08T23:32:13.170684+00:00",
-          "detected_at": "2026-12-08T23:32:13.170689+00:00",
+          "event_time": "2026-12-09T11:13:02.767406+00:00",
+          "detected_at": "2026-12-09T11:13:02.767411+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -454,9 +454,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TMC:price-move:2026-12-08"
+            "technical:TMC:price-move:2026-12-09"
           ],
-          "dedupe_key": "TMC:price_move:9033942544cb6a0c",
+          "dedupe_key": "TMC:price_move:a58b68250773ce7d",
           "technical_score": 48.0,
           "rsi14": 49.4,
           "pct_vs_ema20": 2.74,
@@ -480,7 +480,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-08T23:34:32+00:00",
+        "first_seen_at": "2026-12-09T11:15:04+00:00",
         "active_days": 0
       },
       "impact": {
@@ -499,10 +499,10 @@
       "name": "Amazon.com, Inc.",
       "portfolio_status": "holding",
       "role": "Core growth",
-      "priority": "Action",
-      "priority_score": 68,
+      "priority": "Watch",
+      "priority_score": 48,
       "why_today": [
-        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 52.2, +0.7% vs EMA20, +5.0% vs EMA200, volume 0.50x 20-day average."
+        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 51.8, +0.7% vs EMA20, +4.9% vs EMA200, volume 0.71x 20-day average."
       ],
       "event_type": "technical",
       "event_subtype": "technical_setup",
@@ -527,11 +527,11 @@
           "event_subtype": "technical_setup",
           "headline": "Latest technical scan · 93/100",
           "summary": "Technical context from the latest market scan; this is not a recommendation.",
-          "why_today": "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 52.2, +0.7% vs EMA20, +5.0% vs EMA200, volume 0.50x 20-day average.",
+          "why_today": "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 51.8, +0.7% vs EMA20, +4.9% vs EMA200, volume 0.71x 20-day average.",
           "materiality": "medium",
-          "urgency": "today",
+          "urgency": "developing",
           "event_time": "2026-12-08",
-          "detected_at": "2026-12-08T23:34:32+00:00",
+          "detected_at": "2026-12-09T11:15:04+00:00",
           "verification_status": "confirmed",
           "verification_level": "confirmed_internal",
           "verification_reason": "Derived directly from the repository's latest technical.json row.",
@@ -551,7 +551,7 @@
           ],
           "technical_score": 93.0,
           "technical_signal": "BUY ZONE / Trend Confirmed",
-          "scan_age_days": 0,
+          "scan_age_days": 1,
           "rsi14": 51.79,
           "pct_vs_ema20": 0.73,
           "pct_vs_ema200": 4.94,
@@ -561,9 +561,8 @@
             "technical:AMZN:technical_setup:2026-12-08"
           ],
           "dedupe_key": "AMZN:technical_setup:a82feec08fc994f5",
-          "priority_score": 68,
-          "priority": "Action",
-          "technical_metrics_source": "canonical_technical_snapshot"
+          "priority_score": 48,
+          "priority": "Watch"
         }
       ],
       "actions": {
@@ -575,14 +574,14 @@
       "severity": "medium",
       "primary_trigger": "technical_setup",
       "signals": [
-        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 52.2, +0.7% vs EMA20, +5.0% vs EMA200, volume 0.50x 20-day average."
+        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 51.8, +0.7% vs EMA20, +4.9% vs EMA200, volume 0.71x 20-day average."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "eased",
+        "label_th": "ความเร่งด่วนลดลง",
+        "previous_priority": "Action",
         "first_seen_at": "2026-12-08T23:34:32+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 259.21,
@@ -590,7 +589,7 @@
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 76,
+      "personal_priority_score": 56,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
@@ -600,10 +599,10 @@
       "name": "Palantir Technologies Inc.",
       "portfolio_status": "holding",
       "role": "AI software",
-      "priority": "Action",
-      "priority_score": 68,
+      "priority": "Watch",
+      "priority_score": 48,
       "why_today": [
-        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 58.4, +6.2% vs EMA20, +12.8% vs EMA200, volume 0.64x 20-day average."
+        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 58.2, +6.2% vs EMA20, +12.9% vs EMA200, volume 0.84x 20-day average."
       ],
       "event_type": "technical",
       "event_subtype": "technical_setup",
@@ -628,11 +627,11 @@
           "event_subtype": "technical_setup",
           "headline": "Latest technical scan · 93/100",
           "summary": "Technical context from the latest market scan; this is not a recommendation.",
-          "why_today": "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 58.4, +6.2% vs EMA20, +12.8% vs EMA200, volume 0.64x 20-day average.",
+          "why_today": "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 58.2, +6.2% vs EMA20, +12.9% vs EMA200, volume 0.84x 20-day average.",
           "materiality": "medium",
-          "urgency": "today",
+          "urgency": "developing",
           "event_time": "2026-12-08",
-          "detected_at": "2026-12-08T23:34:32+00:00",
+          "detected_at": "2026-12-09T11:15:04+00:00",
           "verification_status": "confirmed",
           "verification_level": "confirmed_internal",
           "verification_reason": "Derived directly from the repository's latest technical.json row.",
@@ -652,7 +651,7 @@
           ],
           "technical_score": 93.0,
           "technical_signal": "BUY ZONE / Trend Confirmed",
-          "scan_age_days": 0,
+          "scan_age_days": 1,
           "rsi14": 58.18,
           "pct_vs_ema20": 6.25,
           "pct_vs_ema200": 12.95,
@@ -662,9 +661,8 @@
             "technical:PLTR:technical_setup:2026-12-08"
           ],
           "dedupe_key": "PLTR:technical_setup:2bbb207f7a9fdeda",
-          "priority_score": 68,
-          "priority": "Action",
-          "technical_metrics_source": "canonical_technical_snapshot"
+          "priority_score": 48,
+          "priority": "Watch"
         }
       ],
       "actions": {
@@ -676,14 +674,14 @@
       "severity": "medium",
       "primary_trigger": "technical_setup",
       "signals": [
-        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 58.4, +6.2% vs EMA20, +12.8% vs EMA200, volume 0.64x 20-day average."
+        "Latest technical scan dated 2026-12-08: score 93/100, BUY ZONE / Trend Confirmed, RSI 58.2, +6.2% vs EMA20, +12.9% vs EMA200, volume 0.84x 20-day average."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "eased",
+        "label_th": "ความเร่งด่วนลดลง",
+        "previous_priority": "Action",
         "first_seen_at": "2026-12-08T23:34:32+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 184.34,
@@ -691,21 +689,37 @@
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 76,
+      "personal_priority_score": 56,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
     }
   ],
   "changes_summary": {
-    "new": 5,
+    "new": 2,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 0,
-    "eased": 0,
+    "ongoing": 1,
+    "eased": 2,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "sec:PSIX:0001193125-26-489271",
+      "ticker": "PSIX",
+      "event_subtype": "current_report",
+      "priority": "Action",
+      "resolved_at": "2026-12-09T11:15:04+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TMC:price-move:2026-12-08",
+      "ticker": "TMC",
+      "event_subtype": "price_move",
+      "priority": "Risk",
+      "resolved_at": "2026-12-09T11:15:04+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:TSLA:price-drop:2026-12-08",
       "ticker": "TSLA",
@@ -765,22 +779,6 @@
     {
       "history_key": "technical:IREN:price-drop:2026-12-07",
       "ticker": "IREN",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-08T10:56:24+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:RR:price-drop:2026-12-07",
-      "ticker": "RR",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-08T10:56:24+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TSLA:price-drop:2026-12-07",
-      "ticker": "TSLA",
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-08T10:56:24+00:00",
