@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-12T18:04:27+00:00",
+  "updated_at": "2026-12-13T07:34:20+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 11,
+  "total_events": 9,
   "coverage_status": "partial",
   "summary": {
     "Critical": 0,
@@ -20,9 +20,9 @@
       "checked": 38,
       "applicable": 35,
       "not_applicable": 3,
-      "ok": 32,
+      "ok": 33,
       "partial": 0,
-      "errors": 3,
+      "errors": 2,
       "source": "SEC EDGAR",
       "identity": {
         "status": "complete",
@@ -31,8 +31,8 @@
       },
       "transport": {
         "status": "partial",
-        "ok": 32,
-        "errors": 3
+        "ok": 33,
+        "errors": 2
       }
     },
     "earnings": {
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 6,
+      "ok": 7,
       "partial": 0,
-      "errors": 4,
+      "errors": 3,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,30 +81,30 @@
       }
     },
     "gdelt": {
-      "status": "partial",
+      "status": "optional_unavailable",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 1,
-      "unavailable": 9,
+      "ok": 0,
+      "unavailable": 10,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
-      "status": "partial",
+      "status": "ok",
       "source": "Official regulator pages",
       "checked": 4,
-      "ok": 3,
+      "ok": 4,
       "partial": 0,
-      "errors": 1,
+      "errors": 0,
       "accepted_events": 0
     }
   },
   "items": [
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
+      "ticker": "PSIX",
+      "name": "Power Solutions International, Inc.",
       "portfolio_status": "holding",
-      "role": "Core AI",
+      "role": "Industrial power",
       "priority": "Action",
       "priority_score": 64,
       "why_today": [
@@ -112,28 +112,28 @@
       ],
       "event_type": "sec_filing",
       "event_subtype": "insider_activity",
-      "event_time": "2026-12-10T17:08:39-05:00",
+      "event_time": "2026-12-11T11:45:42-05:00",
       "verification_status": "confirmed",
       "source_status": "primary",
       "source": {
         "type": "sec",
         "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/wk-form4_1797026742.xml",
-        "published_at": "2026-12-11T17:05:44-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
+        "published_at": "2026-12-11T11:52:40-05:00",
         "form": "4",
         "items": "",
-        "accession_number": "0001243821-26-000011",
+        "accession_number": "0001193125-26-494087",
         "report_date": "",
         "discovered_via": "finnhub_sec_index"
       },
-      "price": 127.44,
-      "day_change_pct": 1.4892,
-      "relative_volume": 0.8,
+      "price": 32.45,
+      "day_change_pct": 2.0761,
+      "relative_volume": 0.96,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "event:NVDA:32fbe9b538b127a8",
-          "ticker": "NVDA",
+          "event_id": "event:PSIX:298bcfe8d6353791",
+          "ticker": "PSIX",
           "event_type": "sec_filing",
           "event_subtype": "insider_activity",
           "headline": "New Form 4 insider filing",
@@ -141,17 +141,17 @@
           "why_today": "An insider transaction was reported; transaction context still requires document review.",
           "materiality": "low",
           "urgency": "today",
-          "event_time": "2026-12-10T17:08:39-05:00",
-          "detected_at": "2026-12-12T18:02:18.216102+00:00",
+          "event_time": "2026-12-11T11:45:42-05:00",
+          "detected_at": "2026-12-13T07:32:20.880165+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "sec",
             "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/wk-form4_1797026742.xml",
-            "published_at": "2026-12-11T17:05:44-05:00",
+            "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
+            "published_at": "2026-12-11T11:52:40-05:00",
             "form": "4",
             "items": "",
-            "accession_number": "0001243821-26-000011",
+            "accession_number": "0001193125-26-494087",
             "report_date": "",
             "discovered_via": "finnhub_sec_index"
           },
@@ -164,125 +164,47 @@
             {
               "type": "sec",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/wk-form4_1797026742.xml",
-              "published_at": "2026-12-11T17:05:44-05:00",
+              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
+              "published_at": "2026-12-11T11:52:40-05:00",
               "form": "4",
               "items": "",
-              "accession_number": "0001243821-26-000011",
+              "accession_number": "0001193125-26-494087",
               "report_date": "",
               "discovered_via": "finnhub_sec_index"
             },
             {
               "type": "sec",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml",
-              "published_at": "2026-12-11T17:04:47-05:00",
+              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494082/ownership.xml",
+              "published_at": "2026-12-11T11:49:31-05:00",
               "form": "4",
               "items": "",
-              "accession_number": "0001588670-26-000018",
+              "accession_number": "0001193125-26-494082",
               "report_date": "",
               "discovered_via": "finnhub_sec_index"
             },
             {
               "type": "sec",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/wk-form4_1797026626.xml",
-              "published_at": "2026-12-11T17:03:48-05:00",
+              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494078/ownership.xml",
+              "published_at": "2026-12-11T11:45:42-05:00",
               "form": "4",
               "items": "",
-              "accession_number": "0002152188-26-000012",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/wk-form4_1797026567.xml",
-              "published_at": "2026-12-11T17:02:49-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001283854-26-000014",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/wk-form4_1797026527.xml",
-              "published_at": "2026-12-11T17:02:10-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001696841-26-000020",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/wk-form4_1796940724.xml",
-              "published_at": "2026-12-10T17:12:07-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001243821-26-000009",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/wk-form4_1796940679.xml",
-              "published_at": "2026-12-10T17:11:21-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001696841-26-000018",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/wk-form4_1796940636.xml",
-              "published_at": "2026-12-10T17:10:39-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001283854-26-000012",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/wk-form4_1796940574.xml",
-              "published_at": "2026-12-10T17:09:37-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0002152188-26-000009",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/wk-form4_1796940517.xml",
-              "published_at": "2026-12-10T17:08:39-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001588670-26-000016",
+              "accession_number": "0001193125-26-494078",
               "report_date": "",
               "discovered_via": "finnhub_sec_index"
             }
           ],
           "secondary_source_count": 0,
           "related_event_ids": [
-            "event:NVDA:32fbe9b538b127a8"
+            "event:PSIX:298bcfe8d6353791"
           ],
-          "dedupe_key": "NVDA:insider_activity:2c4b7834ae43beb3"
+          "dedupe_key": "PSIX:insider_activity:699868fb1a5aee1f"
         }
       ],
       "actions": {
-        "primary_source": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/wk-form4_1797026742.xml",
-        "company_ir": "https://investor.nvidia.com/",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-NVDA/",
+        "primary_source": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-PSIX/",
         "raw_data": "data/technical.json"
       },
       "severity": "medium",
@@ -294,12 +216,12 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 127.44,
-        "current_price": 127.44,
+        "baseline_price": 32.45,
+        "current_price": 32.45,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
@@ -314,32 +236,22 @@
     {
       "source": "sec",
       "ticker": "*",
-      "message": "SEC transport unavailable for 3 applicable tickers"
+      "message": "SEC transport unavailable for 2 applicable tickers"
     },
     {
       "source": "ir",
-      "ticker": "RR",
+      "ticker": "RKLB",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "OPEN",
+      "ticker": "HOOD",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "BEAM",
+      "ticker": "TSLA",
       "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "TE",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "regulator",
-      "ticker": "TEM,TMDX,RXRX,BEAM",
-      "message": "U.S. Food and Drug Administration source unavailable"
     }
   ],
   "data_quality": {
@@ -378,8 +290,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 19,
-      "accepted_events": 19,
+      "evaluated_events": 10,
+      "accepted_events": 10,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -416,7 +328,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-12T18:02:18.366664+00:00",
+      "event_time": "2026-12-13T07:32:20.887384+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -431,7 +343,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:CIFR:price-drop:2026-12-12",
+          "event_id": "technical:CIFR:price-drop:2026-12-13",
           "ticker": "CIFR",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -440,8 +352,8 @@
           "why_today": "The stock moved -10.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-12T18:02:18.366664+00:00",
-          "detected_at": "2026-12-12T18:02:18.366668+00:00",
+          "event_time": "2026-12-13T07:32:20.887384+00:00",
+          "detected_at": "2026-12-13T07:32:20.887386+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -464,9 +376,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:CIFR:price-drop:2026-12-12"
+            "technical:CIFR:price-drop:2026-12-13"
           ],
-          "dedupe_key": "CIFR:price_drop:b84f7759533e6435",
+          "dedupe_key": "CIFR:price_drop:4112e161909f9445",
           "technical_score": 37.0,
           "rsi14": 45.14,
           "pct_vs_ema20": -4.34,
@@ -490,7 +402,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
@@ -516,7 +428,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-12T18:02:18.223957+00:00",
+      "event_time": "2026-12-13T07:32:20.755642+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -531,7 +443,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:IREN:price-drop:2026-12-12",
+          "event_id": "technical:IREN:price-drop:2026-12-13",
           "ticker": "IREN",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -540,8 +452,8 @@
           "why_today": "The stock moved -12.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-12T18:02:18.223957+00:00",
-          "detected_at": "2026-12-12T18:02:18.223962+00:00",
+          "event_time": "2026-12-13T07:32:20.755642+00:00",
+          "detected_at": "2026-12-13T07:32:20.755645+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -564,9 +476,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:IREN:price-drop:2026-12-12"
+            "technical:IREN:price-drop:2026-12-13"
           ],
-          "dedupe_key": "IREN:price_drop:387641df80e4e6ab",
+          "dedupe_key": "IREN:price_drop:879da9ff98783194",
           "technical_score": 13.0,
           "rsi14": 34.03,
           "pct_vs_ema20": -22.58,
@@ -590,7 +502,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
@@ -616,7 +528,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-12T18:02:18.335495+00:00",
+      "event_time": "2026-12-13T07:32:20.858309+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -631,7 +543,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:EOSE:price-drop:2026-12-12",
+          "event_id": "technical:EOSE:price-drop:2026-12-13",
           "ticker": "EOSE",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -640,8 +552,8 @@
           "why_today": "The stock moved -6.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-12T18:02:18.335495+00:00",
-          "detected_at": "2026-12-12T18:02:18.335500+00:00",
+          "event_time": "2026-12-13T07:32:20.858309+00:00",
+          "detected_at": "2026-12-13T07:32:20.858312+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -664,9 +576,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:EOSE:price-drop:2026-12-12"
+            "technical:EOSE:price-drop:2026-12-13"
           ],
-          "dedupe_key": "EOSE:price_drop:5c90582622cb5a34",
+          "dedupe_key": "EOSE:price_drop:165b70ded51e514f",
           "technical_score": 16.0,
           "rsi14": 38.32,
           "pct_vs_ema20": -17.09,
@@ -690,7 +602,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
@@ -716,7 +628,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-12T18:02:18.272731+00:00",
+      "event_time": "2026-12-13T07:32:20.800438+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -731,7 +643,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:NBIS:price-drop:2026-12-12",
+          "event_id": "technical:NBIS:price-drop:2026-12-13",
           "ticker": "NBIS",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -740,8 +652,8 @@
           "why_today": "The stock moved -6.6% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-12T18:02:18.272731+00:00",
-          "detected_at": "2026-12-12T18:02:18.272737+00:00",
+          "event_time": "2026-12-13T07:32:20.800438+00:00",
+          "detected_at": "2026-12-13T07:32:20.800441+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -764,9 +676,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:NBIS:price-drop:2026-12-12"
+            "technical:NBIS:price-drop:2026-12-13"
           ],
-          "dedupe_key": "NBIS:price_drop:137dbb9b39f5d400",
+          "dedupe_key": "NBIS:price_drop:af458a9d0d97c9ff",
           "technical_score": 22.0,
           "rsi14": 37.78,
           "pct_vs_ema20": -19.09,
@@ -790,7 +702,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
@@ -816,7 +728,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-12T18:02:18.452117+00:00",
+      "event_time": "2026-12-13T07:32:20.967550+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -831,7 +743,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:TE:price-drop:2026-12-12",
+          "event_id": "technical:TE:price-drop:2026-12-13",
           "ticker": "TE",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -840,8 +752,8 @@
           "why_today": "The stock moved -6.2% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-12T18:02:18.452117+00:00",
-          "detected_at": "2026-12-12T18:02:18.452122+00:00",
+          "event_time": "2026-12-13T07:32:20.967550+00:00",
+          "detected_at": "2026-12-13T07:32:20.967552+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -864,9 +776,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TE:price-drop:2026-12-12"
+            "technical:TE:price-drop:2026-12-13"
           ],
-          "dedupe_key": "TE:price_drop:a80acb3b9c9e442b",
+          "dedupe_key": "TE:price_drop:a25d1dfaea35bd1d",
           "technical_score": 9.0,
           "rsi14": 31.43,
           "pct_vs_ema20": -27.08,
@@ -890,7 +802,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
@@ -916,7 +828,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-12T18:02:18.327567+00:00",
+      "event_time": "2026-12-13T07:32:20.850889+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -931,7 +843,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:TMDX:price-move:2026-12-12",
+          "event_id": "technical:TMDX:price-move:2026-12-13",
           "ticker": "TMDX",
           "event_type": "technical",
           "event_subtype": "price_move",
@@ -940,8 +852,8 @@
           "why_today": "The stock moved +5.3% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-12T18:02:18.327567+00:00",
-          "detected_at": "2026-12-12T18:02:18.327620+00:00",
+          "event_time": "2026-12-13T07:32:20.850889+00:00",
+          "detected_at": "2026-12-13T07:32:20.850891+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -964,9 +876,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TMDX:price-move:2026-12-12"
+            "technical:TMDX:price-move:2026-12-13"
           ],
-          "dedupe_key": "TMDX:price_move:ca6089d686bdcbb9",
+          "dedupe_key": "TMDX:price_move:fc915fa605fa0759",
           "technical_score": 42.0,
           "rsi14": 50.29,
           "pct_vs_ema20": -1.15,
@@ -990,7 +902,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-12T18:04:27+00:00",
+        "first_seen_at": "2026-12-13T07:34:20+00:00",
         "active_days": 0
       },
       "impact": {
@@ -1015,6 +927,62 @@
   },
   "recently_resolved": [
     {
+      "history_key": "event:NVDA:32fbe9b538b127a8",
+      "ticker": "NVDA",
+      "event_subtype": "insider_activity",
+      "priority": "Action",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:CIFR:price-drop:2026-12-12",
+      "ticker": "CIFR",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:IREN:price-drop:2026-12-12",
+      "ticker": "IREN",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:EOSE:price-drop:2026-12-12",
+      "ticker": "EOSE",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:NBIS:price-drop:2026-12-12",
+      "ticker": "NBIS",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TE:price-drop:2026-12-12",
+      "ticker": "TE",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TMDX:price-move:2026-12-12",
+      "ticker": "TMDX",
+      "event_subtype": "price_move",
+      "priority": "Risk",
+      "resolved_at": "2026-12-13T07:34:20+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
       "history_key": "technical:CIFR:price-drop:2026-12-11",
       "ticker": "CIFR",
       "event_subtype": "price_drop",
@@ -1036,62 +1004,6 @@
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-12T18:04:27+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:NBIS:price-drop:2026-12-11",
-      "ticker": "NBIS",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-12T18:04:27+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TE:price-drop:2026-12-11",
-      "ticker": "TE",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-12T18:04:27+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TMDX:price-move:2026-12-11",
-      "ticker": "TMDX",
-      "event_subtype": "price_move",
-      "priority": "Risk",
-      "resolved_at": "2026-12-12T18:04:27+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:RR:technical_risk:2026-12-11",
-      "ticker": "RR",
-      "event_subtype": "technical_risk",
-      "priority": "Action",
-      "resolved_at": "2026-12-12T18:04:27+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "sec:NVDA:0001045810-26-000101",
-      "ticker": "NVDA",
-      "event_subtype": "periodic_report",
-      "priority": "Critical",
-      "resolved_at": "2026-12-12T02:28:23+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:OPEN:price-drop:2026-12-11",
-      "ticker": "OPEN",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-12T02:28:23+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:PSIX:price-drop:2026-12-11",
-      "ticker": "PSIX",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-12T02:28:23+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
   ],
