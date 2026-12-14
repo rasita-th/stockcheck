@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-13T07:34:20+00:00",
+  "updated_at": "2026-12-14T00:53:15+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
@@ -8,9 +8,9 @@
   "total_events": 9,
   "coverage_status": "partial",
   "summary": {
-    "Critical": 0,
+    "Critical": 1,
     "Risk": 0,
-    "Action": 1,
+    "Action": 0,
     "Watch": 0,
     "Developing": 0
   },
@@ -37,18 +37,18 @@
     },
     "earnings": {
       "status": "partial",
-      "rows": 286,
+      "rows": 287,
       "source": "Company/SEC-confirmed curated calendar",
       "note": "IR auto-discovery is scheduled for PR2; unconfirmed dates remain estimated.",
       "phase": "P5",
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "canonical_rows": 286,
+      "canonical_rows": 287,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 285,
+      "policy_reject_rows": 286,
       "allowed_rows": 1,
-      "rejected_rows": 285
+      "rejected_rows": 286
     },
     "market_data": {
       "status": "ok",
@@ -101,131 +101,109 @@
   },
   "items": [
     {
-      "ticker": "PSIX",
-      "name": "Power Solutions International, Inc.",
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
       "portfolio_status": "holding",
-      "role": "Industrial power",
-      "priority": "Action",
-      "priority_score": 64,
+      "role": "Marketing technology",
+      "priority": "Critical",
+      "priority_score": 100,
       "why_today": [
-        "An insider transaction was reported; transaction context still requires document review."
+        "A securities registration or prospectus filing may create capital-raise or dilution risk."
       ],
       "event_type": "sec_filing",
-      "event_subtype": "insider_activity",
-      "event_time": "2026-12-11T11:45:42-05:00",
+      "event_subtype": "capital_raise",
+      "event_time": "2026-12-11T16:55:21-05:00",
       "verification_status": "confirmed",
       "source_status": "primary",
       "source": {
         "type": "sec",
         "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
-        "published_at": "2026-12-11T11:52:40-05:00",
-        "form": "4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494562/zeta-20261211.htm",
+        "published_at": "2026-12-11T16:55:21-05:00",
+        "form": "424B7",
         "items": "",
-        "accession_number": "0001193125-26-494087",
+        "accession_number": "0001193125-26-494562",
         "report_date": "",
         "discovered_via": "finnhub_sec_index"
       },
-      "price": 32.45,
-      "day_change_pct": 2.0761,
-      "relative_volume": 0.96,
+      "price": 34.215,
+      "day_change_pct": 0.3667,
+      "relative_volume": 1.08,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "event:PSIX:298bcfe8d6353791",
-          "ticker": "PSIX",
+          "event_id": "sec:ZETA:0001193125-26-494562",
+          "ticker": "ZETA",
           "event_type": "sec_filing",
-          "event_subtype": "insider_activity",
-          "headline": "New Form 4 insider filing",
-          "summary": "An insider transaction was reported; transaction context still requires document review.",
-          "why_today": "An insider transaction was reported; transaction context still requires document review.",
-          "materiality": "low",
+          "event_subtype": "capital_raise",
+          "headline": "424B7 capital-markets filing",
+          "summary": "A securities registration or prospectus filing may create capital-raise or dilution risk.",
+          "why_today": "A securities registration or prospectus filing may create capital-raise or dilution risk.",
+          "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-11T11:45:42-05:00",
-          "detected_at": "2026-12-13T07:32:20.880165+00:00",
+          "event_time": "2026-12-11T16:55:21-05:00",
+          "detected_at": "2026-12-14T00:51:05.226937+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "sec",
             "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
-            "published_at": "2026-12-11T11:52:40-05:00",
-            "form": "4",
+            "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494562/zeta-20261211.htm",
+            "published_at": "2026-12-11T16:55:21-05:00",
+            "form": "424B7",
             "items": "",
-            "accession_number": "0001193125-26-494087",
+            "accession_number": "0001193125-26-494562",
             "report_date": "",
             "discovered_via": "finnhub_sec_index"
           },
-          "priority_score": 64,
-          "priority": "Action",
+          "priority_score": 100,
+          "priority": "Critical",
           "attention_policy_decision": "allow",
-          "verification_level": "corroborated",
-          "verification_reason": "Matched a configured primary source and additional coverage.",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
           "source_chain": [
             {
               "type": "sec",
               "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
-              "published_at": "2026-12-11T11:52:40-05:00",
-              "form": "4",
+              "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494562/zeta-20261211.htm",
+              "published_at": "2026-12-11T16:55:21-05:00",
+              "form": "424B7",
               "items": "",
-              "accession_number": "0001193125-26-494087",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494082/ownership.xml",
-              "published_at": "2026-12-11T11:49:31-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001193125-26-494082",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            },
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494078/ownership.xml",
-              "published_at": "2026-12-11T11:45:42-05:00",
-              "form": "4",
-              "items": "",
-              "accession_number": "0001193125-26-494078",
+              "accession_number": "0001193125-26-494562",
               "report_date": "",
               "discovered_via": "finnhub_sec_index"
             }
           ],
           "secondary_source_count": 0,
           "related_event_ids": [
-            "event:PSIX:298bcfe8d6353791"
+            "sec:ZETA:0001193125-26-494562"
           ],
-          "dedupe_key": "PSIX:insider_activity:699868fb1a5aee1f"
+          "dedupe_key": "ZETA:capital_raise:3115e73927cc9833"
         }
       ],
       "actions": {
-        "primary_source": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526494087/ownership.xml",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-PSIX/",
+        "primary_source": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494562/zeta-20261211.htm",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-ZETA/",
         "raw_data": "data/technical.json"
       },
-      "severity": "medium",
-      "primary_trigger": "insider_activity",
+      "severity": "high",
+      "primary_trigger": "capital_raise",
       "signals": [
-        "An insider transaction was reported; transaction context still requires document review."
+        "A securities registration or prospectus filing may create capital-raise or dilution risk."
       ],
       "change": {
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-13T07:34:20+00:00",
+        "first_seen_at": "2026-12-14T00:53:15+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 32.45,
-        "current_price": 32.45,
+        "baseline_price": 34.215,
+        "current_price": 34.215,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 78,
+      "personal_priority_score": 114,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8",
         "sec_filing +6"
@@ -240,17 +218,17 @@
     },
     {
       "source": "ir",
-      "ticker": "RKLB",
+      "ticker": "TEM",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "HOOD",
+      "ticker": "TMDX",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "TSLA",
+      "ticker": "EOSE",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -279,19 +257,19 @@
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "rows": 286,
-      "canonical_rows": 286,
+      "rows": 287,
+      "canonical_rows": 287,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 285,
+      "policy_reject_rows": 286,
       "allowed_rows": 1,
-      "rejected_rows": 285
+      "rejected_rows": 286
     },
     "attention_policy_gate": {
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 10,
-      "accepted_events": 10,
+      "evaluated_events": 8,
+      "accepted_events": 8,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -328,7 +306,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-13T07:32:20.887384+00:00",
+      "event_time": "2026-12-14T00:51:05.159919+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -352,8 +330,8 @@
           "why_today": "The stock moved -10.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-13T07:32:20.887384+00:00",
-          "detected_at": "2026-12-13T07:32:20.887386+00:00",
+          "event_time": "2026-12-14T00:51:05.159919+00:00",
+          "detected_at": "2026-12-14T00:51:05.159924+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -399,11 +377,11 @@
         "The stock moved -10.3% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-13T07:34:20+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 6.62,
@@ -428,7 +406,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-13T07:32:20.755642+00:00",
+      "event_time": "2026-12-14T00:51:04.956402+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -452,8 +430,8 @@
           "why_today": "The stock moved -12.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-13T07:32:20.755642+00:00",
-          "detected_at": "2026-12-13T07:32:20.755645+00:00",
+          "event_time": "2026-12-14T00:51:04.956402+00:00",
+          "detected_at": "2026-12-14T00:51:04.956407+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -499,11 +477,11 @@
         "The stock moved -12.3% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-13T07:34:20+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 12.055,
@@ -528,7 +506,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-13T07:32:20.858309+00:00",
+      "event_time": "2026-12-14T00:51:05.115183+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -552,8 +530,8 @@
           "why_today": "The stock moved -6.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-13T07:32:20.858309+00:00",
-          "detected_at": "2026-12-13T07:32:20.858312+00:00",
+          "event_time": "2026-12-14T00:51:05.115183+00:00",
+          "detected_at": "2026-12-14T00:51:05.115190+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -599,11 +577,11 @@
         "The stock moved -6.8% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-13T07:34:20+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.3099,
@@ -628,7 +606,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-13T07:32:20.800438+00:00",
+      "event_time": "2026-12-14T00:51:05.025563+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -652,8 +630,8 @@
           "why_today": "The stock moved -6.6% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-13T07:32:20.800438+00:00",
-          "detected_at": "2026-12-13T07:32:20.800441+00:00",
+          "event_time": "2026-12-14T00:51:05.025563+00:00",
+          "detected_at": "2026-12-14T00:51:05.025569+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -699,11 +677,11 @@
         "The stock moved -6.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-13T07:34:20+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 84.26,
@@ -728,7 +706,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-13T07:32:20.967550+00:00",
+      "event_time": "2026-12-14T00:51:05.282756+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -752,8 +730,8 @@
           "why_today": "The stock moved -6.2% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-13T07:32:20.967550+00:00",
-          "detected_at": "2026-12-13T07:32:20.967552+00:00",
+          "event_time": "2026-12-14T00:51:05.282756+00:00",
+          "detected_at": "2026-12-14T00:51:05.282761+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -799,11 +777,11 @@
         "The stock moved -6.2% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-13T07:34:20+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.05,
@@ -828,7 +806,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-13T07:32:20.850889+00:00",
+      "event_time": "2026-12-14T00:51:05.103839+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -852,8 +830,8 @@
           "why_today": "The stock moved +5.3% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-13T07:32:20.850889+00:00",
-          "detected_at": "2026-12-13T07:32:20.850891+00:00",
+          "event_time": "2026-12-14T00:51:05.103839+00:00",
+          "detected_at": "2026-12-14T00:51:05.103844+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -899,11 +877,11 @@
         "The stock moved +5.3% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-13T07:34:20+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 90.26,
@@ -918,14 +896,22 @@
     }
   ],
   "changes_summary": {
-    "new": 7,
+    "new": 1,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 0,
+    "ongoing": 6,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "event:PSIX:298bcfe8d6353791",
+      "ticker": "PSIX",
+      "event_subtype": "insider_activity",
+      "priority": "Action",
+      "resolved_at": "2026-12-14T00:53:15+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "event:NVDA:32fbe9b538b127a8",
       "ticker": "NVDA",
@@ -993,14 +979,6 @@
     {
       "history_key": "technical:IREN:price-drop:2026-12-11",
       "ticker": "IREN",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-12T18:04:27+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:EOSE:price-drop:2026-12-11",
-      "ticker": "EOSE",
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-12T18:04:27+00:00",
