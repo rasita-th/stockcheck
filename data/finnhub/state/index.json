@@ -1282,67 +1282,6 @@
   },
   "runs": [
     {
-      "analyst": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "recommendation_trends",
-          "company_profile",
-          "basic_financials"
-        ],
-        "errors": [],
-        "missing_key": false,
-        "refreshed": {
-          "basic_financials": [
-            "TER",
-            "TGT",
-            "TMC",
-            "TMDX",
-            "TMUS",
-            "TOST",
-            "TRI",
-            "TRMB"
-          ],
-          "company_profile": [
-            "LITE",
-            "LLY",
-            "LMT",
-            "LRCX"
-          ],
-          "recommendation_trends": [
-            "NXPI",
-            "ODFL",
-            "OKLO",
-            "ONDS",
-            "OPEN",
-            "ORCL",
-            "ORLY",
-            "OSCR",
-            "OSS",
-            "PACB",
-            "PANW",
-            "PATH",
-            "PAYX",
-            "PCAR",
-            "PDD",
-            "PEP",
-            "PERI",
-            "PINS",
-            "PL",
-            "PLTR",
-            "PRCT",
-            "PRME",
-            "PRNT",
-            "PSIX"
-          ]
-        },
-        "role": "analyst"
-      },
-      "completed_at": "2026-12-08T19:02:55+00:00",
-      "mode": "analyst",
-      "started_at": "2026-12-08T19:02:09+00:00",
-      "universe_count": 306
-    },
-    {
       "calendar": {
         "calls_used": 1,
         "row_count": 590,
@@ -2520,9 +2459,72 @@
       "mode": "analyst",
       "started_at": "2026-12-15T14:24:12+00:00",
       "universe_count": 306
+    },
+    {
+      "calendar": {
+        "calls_used": 1,
+        "row_count": 498,
+        "status": "ok"
+      },
+      "completed_at": "2026-12-15T15:24:38+00:00",
+      "events": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "company_earnings",
+          "sec_filings"
+        ],
+        "errors": [],
+        "missing_key": false,
+        "refreshed": {
+          "company_earnings": [
+            "SNDK",
+            "SNOW",
+            "SNPS",
+            "SOFI",
+            "SOXX",
+            "SPCE",
+            "SPGI",
+            "SPIR",
+            "SSYS",
+            "STX",
+            "SYM",
+            "SYNA",
+            "TDG",
+            "TDOC",
+            "TE",
+            "TEM",
+            "TER",
+            "TGT",
+            "TMC",
+            "TMDX"
+          ],
+          "sec_filings": [
+            "UUUU",
+            "PSIX",
+            "CIFR",
+            "RXRX",
+            "JEPQ",
+            "SYM",
+            "TMC",
+            "OSCR",
+            "COPX",
+            "RR",
+            "ZETA",
+            "OPEN",
+            "COST",
+            "BEAM",
+            "NOW",
+            "TE"
+          ]
+        },
+        "role": "events"
+      },
+      "mode": "events",
+      "started_at": "2026-12-15T15:23:51+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-15T14:25:01+00:00"
+  "updated_at": "2026-12-15T15:24:39+00:00"
 }

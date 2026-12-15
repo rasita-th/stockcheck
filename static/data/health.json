@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-15T15:20:02.067947+00:00",
+  "generated_at": "2026-12-15T15:28:44.680008+00:00",
   "market_session": {
     "timezone": "America/New_York",
     "phase": "market-open",
@@ -11,7 +11,7 @@
   "layers": {
     "quote": {
       "status": "fresh",
-      "age_minutes": 2.1,
+      "age_minutes": 10.8,
       "stale_after_minutes": 30,
       "timestamp": "2026-12-15T15:17:59+00:00",
       "row_count": 406,
@@ -27,7 +27,7 @@
     },
     "technical": {
       "status": "ok",
-      "age_minutes": 1.9,
+      "age_minutes": 10.6,
       "stale_after_minutes": 1440,
       "timestamp": "2026-12-15T15:18:08+00:00",
       "row_count": 406,
@@ -39,10 +39,10 @@
       "stale_after_minutes": 30
     },
     "attention": {
-      "status": "stale",
-      "age_minutes": 1215.1,
+      "status": "partial",
+      "age_minutes": 2.0,
       "stale_after_minutes": 90,
-      "timestamp": "2026-12-14T19:04:58+00:00",
+      "timestamp": "2026-12-15T15:26:45+00:00",
       "row_count": 1,
       "source": null,
       "coverage_status": "partial",
@@ -52,9 +52,9 @@
           "checked": 38,
           "applicable": 35,
           "not_applicable": 3,
-          "ok": 33,
+          "ok": 32,
           "partial": 0,
-          "errors": 2,
+          "errors": 3,
           "source": "SEC EDGAR",
           "identity": {
             "status": "complete",
@@ -63,24 +63,24 @@
           },
           "transport": {
             "status": "partial",
-            "ok": 33,
-            "errors": 2
+            "ok": 32,
+            "errors": 3
           }
         },
         "earnings": {
           "status": "partial",
-          "rows": 287,
+          "rows": 289,
           "source": "Company/SEC-confirmed curated calendar",
           "note": "IR auto-discovery is scheduled for PR2; unconfirmed dates remain estimated.",
           "phase": "P5",
           "read_order": "canonical_only",
           "policy_enforced": true,
           "legacy_fallback_retired": true,
-          "canonical_rows": 287,
+          "canonical_rows": 289,
           "legacy_fallback_rows": 0,
-          "policy_reject_rows": 286,
+          "policy_reject_rows": 288,
           "allowed_rows": 1,
-          "rejected_rows": 286
+          "rejected_rows": 288
         },
         "market_data": {
           "status": "ok",
@@ -102,9 +102,9 @@
           "status": "partial",
           "source": "Company IR/RSS",
           "checked": 10,
-          "ok": 3,
+          "ok": 6,
           "partial": 0,
-          "errors": 7,
+          "errors": 4,
           "registry": {
             "applicable": 35,
             "configured": 35,
@@ -133,16 +133,16 @@
       }
     },
     "events": {
-      "status": "stale",
-      "age_minutes": 1215.1,
+      "status": "ok",
+      "age_minutes": 2.0,
       "stale_after_minutes": 90,
-      "timestamp": "2026-12-14T19:04:58+00:00",
-      "row_count": 6,
+      "timestamp": "2026-12-15T15:26:45+00:00",
+      "row_count": 9,
       "source": null
     },
     "consensus": {
       "status": "ok",
-      "age_minutes": 55.0,
+      "age_minutes": 63.7,
       "stale_after_minutes": 1440,
       "timestamp": "2026-12-15T14:25:01+00:00",
       "row_count": null,
@@ -150,7 +150,7 @@
     },
     "fundamental": {
       "status": "ok",
-      "age_minutes": 49.3,
+      "age_minutes": 58.0,
       "stale_after_minutes": 50400,
       "timestamp": "2026-12-15 14:30:43 UTC",
       "row_count": 406,
@@ -158,12 +158,12 @@
     },
     "market_pulse": {
       "status": "ok",
-      "age_minutes": 291.9,
+      "age_minutes": 300.6,
       "stale_after_minutes": 780,
       "timestamp": "2026-12-15T10:28:05.683815+00:00",
       "row_count": null,
       "source": "Yahoo Finance via yfinance; indices and ETF proxies"
     }
   },
-  "status": "stale"
+  "status": "partial"
 }
