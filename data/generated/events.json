@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
   "contract_version": "1.3-pr3",
-  "generated_at": "2026-12-17T09:46:03+00:00",
-  "row_count": 9,
+  "generated_at": "2026-12-17T17:57:32+00:00",
+  "row_count": 26,
   "events": [
     {
-      "event_id": "technical:TE:price-move:2026-12-17",
-      "ticker": "TE",
+      "event_id": "technical:INDI:price-move:2026-12-17",
+      "ticker": "INDI",
       "event_type": "technical",
       "event_subtype": "price_move",
-      "headline": "Price +7.0%",
+      "headline": "Price +6.6%",
       "summary": "A large daily price move requires context from filings, earnings or other company events.",
-      "why_today": "The stock moved +7.0% today.",
+      "why_today": "The stock moved +6.6% today.",
       "materiality": "medium",
       "urgency": "today",
-      "event_time": "2026-12-17T09:43:31.633175+00:00",
-      "detected_at": "2026-12-17T09:43:31.633179+00:00",
+      "event_time": "2026-12-17T17:55:28.638358+00:00",
+      "detected_at": "2026-12-17T17:55:28.638364+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -38,29 +38,295 @@
       ],
       "secondary_source_count": 1,
       "related_event_ids": [
-        "technical:TE:price-move:2026-12-17"
+        "technical:INDI:price-move:2026-12-17"
       ],
-      "dedupe_key": "TE:price_move:abc3d823f8cc1301",
-      "technical_score": 9.0,
-      "rsi14": 30.15,
-      "pct_vs_ema20": -21.32,
-      "pct_vs_ema200": -77.23,
-      "volume_ratio20": 0.69,
+      "dedupe_key": "INDI:price_move:917ebdeeffe6b314"
+    },
+    {
+      "event_id": "technical:TE:price-drop:2026-12-17",
+      "ticker": "TE",
+      "event_type": "technical",
+      "event_subtype": "price_drop",
+      "headline": "Price -28.4%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved -28.4% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.630268+00:00",
+      "detected_at": "2026-12-17T17:55:28.630273+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Risk",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:TE:price-drop:2026-12-17"
+      ],
+      "dedupe_key": "TE:price_drop:3ddfaa6ccdb5f865"
+    },
+    {
+      "event_id": "technical:BEAM:price-move:2026-12-17",
+      "ticker": "BEAM",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +6.3%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +6.3% today.",
+      "materiality": "medium",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.614751+00:00",
+      "detected_at": "2026-12-17T17:55:28.614756+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 75,
+      "priority": "Risk",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:BEAM:price-move:2026-12-17"
+      ],
+      "dedupe_key": "BEAM:price_move:9a1adeef26e2e254"
+    },
+    {
+      "event_id": "technical:OPEN:price-move:2026-12-17",
+      "ticker": "OPEN",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +9.8%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +9.8% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.599237+00:00",
+      "detected_at": "2026-12-17T17:55:28.599241+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:OPEN:price-move:2026-12-17"
+      ],
+      "dedupe_key": "OPEN:price_move:ebab858eb5a8ce53"
+    },
+    {
+      "event_id": "technical:ZETA:price-move:2026-12-17",
+      "ticker": "ZETA",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +7.7%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +7.7% today.",
+      "materiality": "medium",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.591603+00:00",
+      "detected_at": "2026-12-17T17:55:28.591609+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 75,
+      "priority": "Risk",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:ZETA:price-move:2026-12-17"
+      ],
+      "dedupe_key": "ZETA:price_move:2866634a536fae21"
+    },
+    {
+      "event_id": "technical:RR:price-move:2026-12-17",
+      "ticker": "RR",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +14.6%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +14.6% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.583429+00:00",
+      "detected_at": "2026-12-17T17:55:28.583435+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:RR:price-move:2026-12-17"
+      ],
+      "dedupe_key": "RR:price_move:9f1f82afdb50fb9c"
+    },
+    {
+      "event_id": "technical:RXRX:price-move:2026-12-17",
+      "ticker": "RXRX",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +10.3%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +10.3% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.551902+00:00",
+      "detected_at": "2026-12-17T17:55:28.551904+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:RXRX:price-move:2026-12-17"
+      ],
+      "dedupe_key": "RXRX:price_move:ed2e3c6dba47d655"
+    },
+    {
+      "event_id": "technical:CIFR:price-move:2026-12-17",
+      "ticker": "CIFR",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +12.1%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +12.1% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.543971+00:00",
+      "detected_at": "2026-12-17T17:55:28.543977+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:CIFR:price-move:2026-12-17"
+      ],
+      "dedupe_key": "CIFR:price_move:a6e00325994e3e78",
+      "technical_score": 57.0,
+      "rsi14": 53.11,
+      "pct_vs_ema20": 7.65,
+      "pct_vs_ema200": -47.29,
+      "volume_ratio20": 1.14,
       "technical_signal": "AVOID / Turnaround only",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
     {
-      "event_id": "technical:OSCR:price-move:2026-12-17",
-      "ticker": "OSCR",
+      "event_id": "technical:PSIX:price-move:2026-12-17",
+      "ticker": "PSIX",
       "event_type": "technical",
       "event_subtype": "price_move",
-      "headline": "Price +5.5%",
+      "headline": "Price +5.7%",
       "summary": "A large daily price move requires context from filings, earnings or other company events.",
-      "why_today": "The stock moved +5.5% today.",
+      "why_today": "The stock moved +5.7% today.",
       "materiality": "medium",
       "urgency": "today",
-      "event_time": "2026-12-17T09:43:31.551092+00:00",
-      "detected_at": "2026-12-17T09:43:31.551096+00:00",
+      "event_time": "2026-12-17T17:55:28.536046+00:00",
+      "detected_at": "2026-12-17T17:55:28.536052+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -83,29 +349,98 @@
       ],
       "secondary_source_count": 1,
       "related_event_ids": [
-        "technical:OSCR:price-move:2026-12-17"
+        "technical:PSIX:price-move:2026-12-17"
       ],
-      "dedupe_key": "OSCR:price_move:aa8ed60e11a91fba",
-      "technical_score": 24.0,
-      "rsi14": 30.08,
-      "pct_vs_ema20": -7.02,
-      "pct_vs_ema200": -3.24,
-      "volume_ratio20": 0.87,
-      "technical_signal": "AVOID / Turnaround only",
-      "technical_metrics_source": "canonical_technical_snapshot"
+      "dedupe_key": "PSIX:price_move:b8769012622bd9fc"
+    },
+    {
+      "event_id": "technical:PLTR:price-move:2026-12-17",
+      "ticker": "PLTR",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +5.3%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +5.3% today.",
+      "materiality": "medium",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.519802+00:00",
+      "detected_at": "2026-12-17T17:55:28.519807+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 75,
+      "priority": "Risk",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:PLTR:price-move:2026-12-17"
+      ],
+      "dedupe_key": "PLTR:price_move:20d1eba0061a2488"
+    },
+    {
+      "event_id": "technical:ORCL:price-move:2026-12-17",
+      "ticker": "ORCL",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +6.5%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +6.5% today.",
+      "materiality": "medium",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.489517+00:00",
+      "detected_at": "2026-12-17T17:55:28.489521+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 75,
+      "priority": "Risk",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:ORCL:price-move:2026-12-17"
+      ],
+      "dedupe_key": "ORCL:price_move:29dca18f72b0d94a"
     },
     {
       "event_id": "technical:AMD:price-move:2026-12-17",
       "ticker": "AMD",
       "event_type": "technical",
       "event_subtype": "price_move",
-      "headline": "Price +9.2%",
+      "headline": "Price +9.3%",
       "summary": "A large daily price move requires context from filings, earnings or other company events.",
-      "why_today": "The stock moved +9.2% today.",
+      "why_today": "The stock moved +9.3% today.",
       "materiality": "high",
       "urgency": "today",
-      "event_time": "2026-12-17T09:43:31.419231+00:00",
-      "detected_at": "2026-12-17T09:43:31.419235+00:00",
+      "event_time": "2026-12-17T17:55:28.481840+00:00",
+      "detected_at": "2026-12-17T17:55:28.481844+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -131,17 +466,17 @@
         "technical:AMD:price-move:2026-12-17"
       ],
       "dedupe_key": "AMD:price_move:e99642a9417a541f",
-      "technical_score": 57.0,
-      "rsi14": 43.04,
-      "pct_vs_ema20": 1.85,
-      "pct_vs_ema200": 7.25,
-      "volume_ratio20": 0.69,
-      "technical_signal": "WEAK / Avoid",
+      "technical_score": 83.0,
+      "rsi14": 55.31,
+      "pct_vs_ema20": 10.1,
+      "pct_vs_ema200": 17.06,
+      "volume_ratio20": 0.42,
+      "technical_signal": "BUY ZONE / Trend Confirmed",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
     {
-      "event_id": "technical:TEM:price-move:2026-12-17",
-      "ticker": "TEM",
+      "event_id": "technical:IONQ:price-move:2026-12-17",
+      "ticker": "IONQ",
       "event_type": "technical",
       "event_subtype": "price_move",
       "headline": "Price +6.3%",
@@ -149,8 +484,8 @@
       "why_today": "The stock moved +6.3% today.",
       "materiality": "medium",
       "urgency": "today",
-      "event_time": "2026-12-17T09:43:31.386580+00:00",
-      "detected_at": "2026-12-17T09:43:31.386584+00:00",
+      "event_time": "2026-12-17T17:55:28.474055+00:00",
+      "detected_at": "2026-12-17T17:55:28.474060+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -173,29 +508,60 @@
       ],
       "secondary_source_count": 1,
       "related_event_ids": [
+        "technical:IONQ:price-move:2026-12-17"
+      ],
+      "dedupe_key": "IONQ:price_move:94e504dff6348b3d"
+    },
+    {
+      "event_id": "technical:TEM:price-move:2026-12-17",
+      "ticker": "TEM",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +10.9%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +10.9% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.458275+00:00",
+      "detected_at": "2026-12-17T17:55:28.458282+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
         "technical:TEM:price-move:2026-12-17"
       ],
-      "dedupe_key": "TEM:price_move:ea5b07fa3bab1b2d",
-      "technical_score": 27.0,
-      "rsi14": 37.55,
-      "pct_vs_ema20": -3.57,
-      "pct_vs_ema200": -3.1,
-      "volume_ratio20": 0.57,
-      "technical_signal": "AVOID / Turnaround only",
-      "technical_metrics_source": "canonical_technical_snapshot"
+      "dedupe_key": "TEM:price_move:ea5b07fa3bab1b2d"
     },
     {
       "event_id": "technical:NBIS:price-move:2026-12-17",
       "ticker": "NBIS",
       "event_type": "technical",
       "event_subtype": "price_move",
-      "headline": "Price +9.1%",
+      "headline": "Price +9.2%",
       "summary": "A large daily price move requires context from filings, earnings or other company events.",
-      "why_today": "The stock moved +9.1% today.",
+      "why_today": "The stock moved +9.2% today.",
       "materiality": "high",
       "urgency": "today",
-      "event_time": "2026-12-17T09:43:31.375654+00:00",
-      "detected_at": "2026-12-17T09:43:31.375659+00:00",
+      "event_time": "2026-12-17T17:55:28.450302+00:00",
+      "detected_at": "2026-12-17T17:55:28.450306+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -221,26 +587,71 @@
         "technical:NBIS:price-move:2026-12-17"
       ],
       "dedupe_key": "NBIS:price_move:5f4f34e6846ae7a3",
-      "technical_score": 17.0,
-      "rsi14": 38.52,
-      "pct_vs_ema20": -7.24,
-      "pct_vs_ema200": -39.47,
-      "volume_ratio20": 0.57,
+      "technical_score": 43.0,
+      "rsi14": 47.44,
+      "pct_vs_ema20": 1.85,
+      "pct_vs_ema200": -33.4,
+      "volume_ratio20": 0.59,
       "technical_signal": "AVOID / Turnaround only",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
     {
-      "event_id": "technical:RKLB:price-drop:2026-12-17",
-      "ticker": "RKLB",
+      "event_id": "technical:BMNR:price-move:2026-12-17",
+      "ticker": "BMNR",
       "event_type": "technical",
-      "event_subtype": "price_drop",
-      "headline": "Price -5.7%",
+      "event_subtype": "price_move",
+      "headline": "Price +14.5%",
       "summary": "A large daily price move requires context from filings, earnings or other company events.",
-      "why_today": "The stock moved -5.7% today.",
+      "why_today": "The stock moved +14.5% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.442743+00:00",
+      "detected_at": "2026-12-17T17:55:28.442749+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:BMNR:price-move:2026-12-17"
+      ],
+      "dedupe_key": "BMNR:price_move:7281e258e1fe6872",
+      "technical_score": 22.0,
+      "rsi14": 39.77,
+      "pct_vs_ema20": -6.72,
+      "pct_vs_ema200": -38.4,
+      "volume_ratio20": 0.55,
+      "technical_signal": "AVOID / Turnaround only",
+      "technical_metrics_source": "canonical_technical_snapshot"
+    },
+    {
+      "event_id": "technical:OKLO:price-move:2026-12-17",
+      "ticker": "OKLO",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +5.6%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +5.6% today.",
       "materiality": "medium",
       "urgency": "today",
-      "event_time": "2026-12-17T09:43:31.264765+00:00",
-      "detected_at": "2026-12-17T09:43:31.264770+00:00",
+      "event_time": "2026-12-17T17:55:28.417500+00:00",
+      "detected_at": "2026-12-17T17:55:28.417505+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -263,29 +674,195 @@
       ],
       "secondary_source_count": 1,
       "related_event_ids": [
-        "technical:RKLB:price-drop:2026-12-17"
+        "technical:OKLO:price-move:2026-12-17"
       ],
-      "dedupe_key": "RKLB:price_drop:f0c5b7c009c95d00",
-      "technical_score": 45.0,
-      "rsi14": 51.7,
-      "pct_vs_ema20": -3.72,
-      "pct_vs_ema200": -24.88,
-      "volume_ratio20": 1.26,
+      "dedupe_key": "OKLO:price_move:19ce52d270dace09"
+    },
+    {
+      "event_id": "technical:ASTS:price-move:2026-12-17",
+      "ticker": "ASTS",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +11.1%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +11.1% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.409646+00:00",
+      "detected_at": "2026-12-17T17:55:28.409652+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:ASTS:price-move:2026-12-17"
+      ],
+      "dedupe_key": "ASTS:price_move:839a7777dc7e4e47",
+      "technical_score": 27.0,
+      "rsi14": 41.71,
+      "pct_vs_ema20": -5.19,
+      "pct_vs_ema200": -58.62,
+      "volume_ratio20": 0.58,
       "technical_signal": "AVOID / Turnaround only",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
     {
-      "event_id": "technical:NVDA:technical_risk:2026-12-16",
+      "event_id": "technical:IREN:price-move:2026-12-17",
+      "ticker": "IREN",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +9.0%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +9.0% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.401711+00:00",
+      "detected_at": "2026-12-17T17:55:28.401717+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:IREN:price-move:2026-12-17"
+      ],
+      "dedupe_key": "IREN:price_move:7662f1a6650da4b7",
+      "technical_score": 27.0,
+      "rsi14": 41.42,
+      "pct_vs_ema20": -7.71,
+      "pct_vs_ema200": -61.99,
+      "volume_ratio20": 0.72,
+      "technical_signal": "AVOID / Turnaround only",
+      "technical_metrics_source": "canonical_technical_snapshot"
+    },
+    {
+      "event_id": "technical:NVDA:price-move:2026-12-17",
       "ticker": "NVDA",
       "event_type": "technical",
-      "event_subtype": "technical_risk",
-      "headline": "Latest technical scan · 9/100",
+      "event_subtype": "price_move",
+      "headline": "Price +10.2%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +10.2% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.393988+00:00",
+      "detected_at": "2026-12-17T17:55:28.393992+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:NVDA:price-move:2026-12-17"
+      ],
+      "dedupe_key": "NVDA:price_move:7b1d06dc6331808a"
+    },
+    {
+      "event_id": "technical:HOOD:price-move:2026-12-17",
+      "ticker": "HOOD",
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "headline": "Price +9.6%",
+      "summary": "A large daily price move requires context from filings, earnings or other company events.",
+      "why_today": "The stock moved +9.6% today.",
+      "materiality": "high",
+      "urgency": "today",
+      "event_time": "2026-12-17T17:55:28.386292+00:00",
+      "detected_at": "2026-12-17T17:55:28.386298+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "priority_score": 99,
+      "priority": "Critical",
+      "attention_policy_decision": "allow_internal_only",
+      "verification_level": "confirmed_internal",
+      "verification_reason": "Derived directly from the repository's latest technical.json row.",
+      "source_chain": [
+        {
+          "type": "technical_json",
+          "quality": "internal",
+          "url": "data/technical.json",
+          "published_at": ""
+        }
+      ],
+      "secondary_source_count": 1,
+      "related_event_ids": [
+        "technical:HOOD:price-move:2026-12-17"
+      ],
+      "dedupe_key": "HOOD:price_move:96ca7f30989501bf",
+      "technical_score": 43.0,
+      "rsi14": 47.11,
+      "pct_vs_ema20": 0.24,
+      "pct_vs_ema200": -20.36,
+      "volume_ratio20": 0.62,
+      "technical_signal": "AVOID / Turnaround only",
+      "technical_metrics_source": "canonical_technical_snapshot"
+    },
+    {
+      "event_id": "technical:ZETA:technical_setup:2026-12-17",
+      "ticker": "ZETA",
+      "event_type": "technical",
+      "event_subtype": "technical_setup",
+      "headline": "Latest technical scan · 93/100",
       "summary": "Technical context from the latest market scan; this is not a recommendation.",
-      "why_today": "Latest technical scan dated 2026-12-16: score 9/100, AVOID / Turnaround only, RSI 29.4, -14.1% vs EMA20, -35.5% vs EMA200, volume 0.91x 20-day average.",
+      "why_today": "Latest technical scan dated 2026-12-17: score 93/100, BUY ZONE / Trend Confirmed, RSI 59.5, +7.5% vs EMA20, +40.2% vs EMA200, volume 0.40x 20-day average.",
       "materiality": "medium",
-      "urgency": "developing",
-      "event_time": "2026-12-16",
-      "detected_at": "2026-12-17T09:46:03+00:00",
+      "urgency": "today",
+      "event_time": "2026-12-17",
+      "detected_at": "2026-12-17T17:57:32+00:00",
       "verification_status": "confirmed",
       "verification_level": "confirmed_internal",
       "verification_reason": "Derived directly from the repository's latest technical.json row.",
@@ -293,34 +870,34 @@
         "type": "technical_json",
         "quality": "internal",
         "url": "data/technical.json",
-        "published_at": "2026-12-16"
+        "published_at": "2026-12-17"
       },
       "source_chain": [
         {
           "type": "technical_json",
           "quality": "internal",
           "url": "data/technical.json",
-          "published_at": "2026-12-16"
+          "published_at": "2026-12-17"
         }
       ],
-      "technical_score": 9.0,
-      "technical_signal": "AVOID / Turnaround only",
-      "scan_age_days": 1,
-      "rsi14": 29.42,
-      "pct_vs_ema20": -14.12,
-      "pct_vs_ema200": -35.51,
-      "volume_ratio20": 0.91,
+      "technical_score": 93.0,
+      "technical_signal": "BUY ZONE / Trend Confirmed",
+      "scan_age_days": 0,
+      "rsi14": 59.47,
+      "pct_vs_ema20": 7.49,
+      "pct_vs_ema200": 40.25,
+      "volume_ratio20": 0.4,
       "secondary_source_count": 1,
       "related_event_ids": [
-        "technical:NVDA:technical_risk:2026-12-16"
+        "technical:ZETA:technical_setup:2026-12-17"
       ],
-      "dedupe_key": "NVDA:technical_risk:a5f6c7272af48763",
-      "priority_score": 48,
-      "priority": "Watch"
+      "dedupe_key": "ZETA:technical_setup:f02d08d7f95bf07a",
+      "priority_score": 75,
+      "priority": "Risk"
     },
     {
-      "event_id": "sec:HOOD:0001870914-26-000033",
-      "ticker": "HOOD",
+      "event_id": "event:GOOGL:c1d225de05b537af",
+      "ticker": "GOOGL",
       "event_type": "sec_filing",
       "event_subtype": "insider_activity",
       "headline": "New Form 4 insider filing",
@@ -328,65 +905,17 @@
       "why_today": "An insider transaction was reported; transaction context still requires document review.",
       "materiality": "low",
       "urgency": "today",
-      "event_time": "2026-12-15T16:59:28-05:00",
-      "detected_at": "2026-12-17T09:43:31.286848+00:00",
+      "event_time": "2026-12-16T19:52:03-05:00",
+      "detected_at": "2026-12-17T17:55:28.434835+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "sec",
         "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1783879/000187091426000033/wk-form4_1797371965.xml",
-        "published_at": "2026-12-15T16:59:28-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500080/ownership.xml",
+        "published_at": "2026-12-16T20:41:14-05:00",
         "form": "4",
         "items": "",
-        "accession_number": "0001870914-26-000033",
-        "report_date": "",
-        "discovered_via": "finnhub_sec_index"
-      },
-      "priority_score": 64,
-      "priority": "Action",
-      "attention_policy_decision": "allow",
-      "verification_level": "confirmed_primary",
-      "verification_reason": "Matched a configured primary source.",
-      "source_chain": [
-        {
-          "type": "sec",
-          "quality": "primary",
-          "url": "https://www.sec.gov/Archives/edgar/data/1783879/000187091426000033/wk-form4_1797371965.xml",
-          "published_at": "2026-12-15T16:59:28-05:00",
-          "form": "4",
-          "items": "",
-          "accession_number": "0001870914-26-000033",
-          "report_date": "",
-          "discovered_via": "finnhub_sec_index"
-        }
-      ],
-      "secondary_source_count": 0,
-      "related_event_ids": [
-        "sec:HOOD:0001870914-26-000033"
-      ],
-      "dedupe_key": "HOOD:insider_activity:3603fcb37989e1ad"
-    },
-    {
-      "event_id": "event:OKLO:02664253daf303f4",
-      "ticker": "OKLO",
-      "event_type": "sec_filing",
-      "event_subtype": "insider_activity",
-      "headline": "New Form 4 insider filing",
-      "summary": "An insider transaction was reported; transaction context still requires document review.",
-      "why_today": "An insider transaction was reported; transaction context still requires document review.",
-      "materiality": "low",
-      "urgency": "today",
-      "event_time": "2026-12-15T16:25:06-05:00",
-      "detected_at": "2026-12-17T09:43:31.330777+00:00",
-      "verification_status": "confirmed",
-      "source": {
-        "type": "sec",
-        "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000026/wk-form4_1797370685.xml",
-        "published_at": "2026-12-15T16:38:08-05:00",
-        "form": "4",
-        "items": "",
-        "accession_number": "0002147680-26-000026",
+        "accession_number": "0001193125-26-500080",
         "report_date": "",
         "discovered_via": "finnhub_sec_index"
       },
@@ -399,42 +928,186 @@
         {
           "type": "sec",
           "quality": "primary",
-          "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000026/wk-form4_1797370685.xml",
-          "published_at": "2026-12-15T16:38:08-05:00",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500080/ownership.xml",
+          "published_at": "2026-12-16T20:41:14-05:00",
           "form": "4",
           "items": "",
-          "accession_number": "0002147680-26-000026",
+          "accession_number": "0001193125-26-500080",
           "report_date": "",
           "discovered_via": "finnhub_sec_index"
         },
         {
           "type": "sec",
           "quality": "primary",
-          "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000018/wk-form4_1797370370.xml",
-          "published_at": "2026-12-15T16:32:52-05:00",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/ownership.xml",
+          "published_at": "2026-12-16T19:52:15-05:00",
           "form": "4",
           "items": "",
-          "accession_number": "0002146828-26-000018",
+          "accession_number": "0001193125-26-499948",
           "report_date": "",
           "discovered_via": "finnhub_sec_index"
         },
         {
           "type": "sec",
           "quality": "primary",
-          "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000024/wk-form4_1797369904.xml",
-          "published_at": "2026-12-15T16:25:06-05:00",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/ownership.xml",
+          "published_at": "2026-12-16T19:52:03-05:00",
           "form": "4",
           "items": "",
-          "accession_number": "0002147680-26-000024",
+          "accession_number": "0001193125-26-499947",
           "report_date": "",
           "discovered_via": "finnhub_sec_index"
         }
       ],
       "secondary_source_count": 0,
       "related_event_ids": [
-        "event:OKLO:02664253daf303f4"
+        "event:GOOGL:c1d225de05b537af"
       ],
-      "dedupe_key": "OKLO:insider_activity:e07920c3af2e0c5c"
+      "dedupe_key": "GOOGL:insider_activity:0685fdeffec45dc1"
+    },
+    {
+      "event_id": "sec:UUUU:0001385849-26-000046",
+      "ticker": "UUUU",
+      "event_type": "sec_filing",
+      "event_subtype": "insider_activity",
+      "headline": "New Form 4 insider filing",
+      "summary": "An insider transaction was reported; transaction context still requires document review.",
+      "why_today": "An insider transaction was reported; transaction context still requires document review.",
+      "materiality": "low",
+      "urgency": "today",
+      "event_time": "2026-12-16T18:48:11-05:00",
+      "detected_at": "2026-12-17T17:55:28.527960+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "sec",
+        "quality": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000046/primary_doc.xml",
+        "published_at": "2026-12-16T18:48:11-05:00",
+        "form": "4",
+        "items": "",
+        "accession_number": "0001385849-26-000046",
+        "report_date": "",
+        "discovered_via": "finnhub_sec_index"
+      },
+      "priority_score": 64,
+      "priority": "Action",
+      "attention_policy_decision": "allow",
+      "verification_level": "confirmed_primary",
+      "verification_reason": "Matched a configured primary source.",
+      "source_chain": [
+        {
+          "type": "sec",
+          "quality": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000046/primary_doc.xml",
+          "published_at": "2026-12-16T18:48:11-05:00",
+          "form": "4",
+          "items": "",
+          "accession_number": "0001385849-26-000046",
+          "report_date": "",
+          "discovered_via": "finnhub_sec_index"
+        }
+      ],
+      "secondary_source_count": 0,
+      "related_event_ids": [
+        "sec:UUUU:0001385849-26-000046"
+      ],
+      "dedupe_key": "UUUU:insider_activity:e0b4d7e346d2452c"
+    },
+    {
+      "event_id": "sec:RXRX:0001601830-26-000161",
+      "ticker": "RXRX",
+      "event_type": "sec_filing",
+      "event_subtype": "insider_activity",
+      "headline": "New Form 4 insider filing",
+      "summary": "An insider transaction was reported; transaction context still requires document review.",
+      "why_today": "An insider transaction was reported; transaction context still requires document review.",
+      "materiality": "low",
+      "urgency": "today",
+      "event_time": "2026-12-16T17:00:12-05:00",
+      "detected_at": "2026-12-17T17:55:28.551878+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "sec",
+        "quality": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000161/wk-form4_1797458403.xml",
+        "published_at": "2026-12-16T17:00:12-05:00",
+        "form": "4",
+        "items": "",
+        "accession_number": "0001601830-26-000161",
+        "report_date": "",
+        "discovered_via": "finnhub_sec_index"
+      },
+      "priority_score": 78,
+      "priority": "Risk",
+      "attention_policy_decision": "allow",
+      "verification_level": "confirmed_primary",
+      "verification_reason": "Matched a configured primary source.",
+      "source_chain": [
+        {
+          "type": "sec",
+          "quality": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000161/wk-form4_1797458403.xml",
+          "published_at": "2026-12-16T17:00:12-05:00",
+          "form": "4",
+          "items": "",
+          "accession_number": "0001601830-26-000161",
+          "report_date": "",
+          "discovered_via": "finnhub_sec_index"
+        }
+      ],
+      "secondary_source_count": 0,
+      "related_event_ids": [
+        "sec:RXRX:0001601830-26-000161"
+      ],
+      "dedupe_key": "RXRX:insider_activity:96bde4f5ea2a9ef1"
+    },
+    {
+      "event_id": "sec:UUUU:0001062993-26-006578",
+      "ticker": "UUUU",
+      "event_type": "sec_filing",
+      "event_subtype": "current_report",
+      "headline": "New 8-K current report",
+      "summary": "A current report was filed and requires item-level review.",
+      "why_today": "A current report was filed and requires item-level review.",
+      "materiality": "low",
+      "urgency": "today",
+      "event_time": "2026-12-16T16:58:02-05:00",
+      "detected_at": "2026-12-17T17:55:28.527982+00:00",
+      "verification_status": "confirmed",
+      "source": {
+        "type": "sec",
+        "quality": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/form8k.htm",
+        "published_at": "2026-12-16T16:58:02-05:00",
+        "form": "8-K",
+        "items": "",
+        "accession_number": "0001062993-26-006578",
+        "report_date": "",
+        "discovered_via": "finnhub_sec_index"
+      },
+      "priority_score": 64,
+      "priority": "Action",
+      "attention_policy_decision": "allow",
+      "verification_level": "confirmed_primary",
+      "verification_reason": "Matched a configured primary source.",
+      "source_chain": [
+        {
+          "type": "sec",
+          "quality": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/form8k.htm",
+          "published_at": "2026-12-16T16:58:02-05:00",
+          "form": "8-K",
+          "items": "",
+          "accession_number": "0001062993-26-006578",
+          "report_date": "",
+          "discovered_via": "finnhub_sec_index"
+        }
+      ],
+      "secondary_source_count": 0,
+      "related_event_ids": [
+        "sec:UUUU:0001062993-26-006578"
+      ],
+      "dedupe_key": "UUUU:current_report:330e7ae2eb15f56f"
     }
   ]
 }
