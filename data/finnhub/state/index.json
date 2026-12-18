@@ -1282,67 +1282,6 @@
   },
   "runs": [
     {
-      "analyst": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "recommendation_trends",
-          "company_profile",
-          "basic_financials"
-        ],
-        "errors": [],
-        "missing_key": false,
-        "refreshed": {
-          "basic_financials": [
-            "AIR",
-            "ALAB",
-            "ALNY",
-            "AMAT",
-            "AMD",
-            "AMGN",
-            "AMPH",
-            "AMSC"
-          ],
-          "company_profile": [
-            "NOC",
-            "NOW",
-            "NTLA",
-            "NTRA"
-          ],
-          "recommendation_trends": [
-            "CAMT",
-            "CBRS",
-            "CCEP",
-            "CDNA",
-            "CDNS",
-            "CEG",
-            "CHTR",
-            "CIFR",
-            "CLFD",
-            "CLPT",
-            "CLSK",
-            "CMCSA",
-            "COHR",
-            "COIN",
-            "COPX",
-            "CORZ",
-            "COST",
-            "CPRT",
-            "CRCL",
-            "CRDO",
-            "CRM",
-            "CRSP",
-            "CRWD",
-            "CRWV"
-          ]
-        },
-        "role": "analyst"
-      },
-      "completed_at": "2026-12-13T22:14:09+00:00",
-      "mode": "analyst",
-      "started_at": "2026-12-13T22:13:23+00:00",
-      "universe_count": 306
-    },
-    {
       "calendar": {
         "calls_used": 1,
         "row_count": 470,
@@ -2520,9 +2459,72 @@
       "mode": "analyst",
       "started_at": "2026-12-18T13:19:28+00:00",
       "universe_count": 306
+    },
+    {
+      "calendar": {
+        "calls_used": 1,
+        "row_count": 501,
+        "status": "ok"
+      },
+      "completed_at": "2026-12-18T19:45:56+00:00",
+      "events": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "company_earnings",
+          "sec_filings"
+        ],
+        "errors": [],
+        "missing_key": false,
+        "refreshed": {
+          "company_earnings": [
+            "ENPH",
+            "EOSE",
+            "EQT",
+            "ETN",
+            "EVTL",
+            "EXC",
+            "FANG",
+            "FAST",
+            "FATE",
+            "FER",
+            "FICO",
+            "FPS",
+            "FROG",
+            "FTNT",
+            "FUTU",
+            "GD",
+            "GEHC",
+            "GEV",
+            "GH",
+            "GILD"
+          ],
+          "sec_filings": [
+            "NOW",
+            "TE",
+            "NASA",
+            "INDI",
+            "RKLB",
+            "AMZN",
+            "HOOD",
+            "NVDA",
+            "IREN",
+            "ASTS",
+            "OKLO",
+            "TSLA",
+            "GOOGL",
+            "BMNR",
+            "NBIS",
+            "TEM"
+          ]
+        },
+        "role": "events"
+      },
+      "mode": "events",
+      "started_at": "2026-12-18T19:45:09+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-18T13:20:21+00:00"
+  "updated_at": "2026-12-18T19:45:57+00:00"
 }
