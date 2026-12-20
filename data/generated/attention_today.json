@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-20T17:20:09+00:00",
+  "updated_at": "2026-12-20T21:34:51+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 17,
+  "total_events": 20,
   "coverage_status": "partial",
   "summary": {
-    "Critical": 0,
+    "Critical": 1,
     "Risk": 0,
     "Action": 0,
     "Watch": 0,
@@ -61,18 +61,18 @@
       "source": "SEC company_tickers.json"
     },
     "news": {
-      "status": "partial",
+      "status": "ok",
       "source": "Verified company IR discovery",
       "checked": 10,
-      "accepted_events": 0
+      "accepted_events": 3
     },
     "ir": {
-      "status": "partial",
+      "status": "ok",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 3,
+      "ok": 10,
       "partial": 0,
-      "errors": 7,
+      "errors": 0,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -99,47 +99,196 @@
       "accepted_events": 0
     }
   },
-  "items": [],
+  "items": [
+    {
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "portfolio_status": "holding",
+      "role": "Energy technology",
+      "priority": "Critical",
+      "priority_score": 100,
+      "why_today": [
+        "A capital raise event was detected and requires source review.",
+        "The stock moved -5.2% today."
+      ],
+      "event_type": "corporate_event",
+      "event_subtype": "capital_raise",
+      "event_time": "2026-12-20T21:32:45+00:00",
+      "verification_status": "confirmed",
+      "source_status": "primary",
+      "source": {
+        "type": "company_ir",
+        "quality": "primary",
+        "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-launch-proposed-public-offering",
+        "published_at": "2026-12-20T21:32:45+00:00",
+        "domain": "ir.t1energy.com"
+      },
+      "price": 0.7377,
+      "day_change_pct": -5.18,
+      "relative_volume": 6.42,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "company_ir:TE:489ab88cae70af7a",
+          "ticker": "TE",
+          "event_type": "corporate_event",
+          "event_subtype": "capital_raise",
+          "headline": "T1 Energy Announces Launch of Proposed Public Offering",
+          "summary": "A capital raise event was detected and requires source review.",
+          "why_today": "A capital raise event was detected and requires source review.",
+          "materiality": "high",
+          "reported_materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-20T21:32:45+00:00",
+          "detected_at": "2026-12-20T21:32:45+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: T1 Energy",
+          "dedupe_key": "TE:capital_raise:2026-12-20:42b20f1cdfed",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-launch-proposed-public-offering",
+            "published_at": "2026-12-20T21:32:45+00:00",
+            "domain": "ir.t1energy.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-launch-proposed-public-offering",
+              "published_at": "2026-12-20T21:32:45+00:00",
+              "domain": "ir.t1energy.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "company_ir:TE:489ab88cae70af7a"
+          ],
+          "priority_score": 100,
+          "priority": "Critical"
+        },
+        {
+          "event_id": "company_ir:TE:991b259ec6f4aed8",
+          "ticker": "TE",
+          "event_type": "corporate_event",
+          "event_subtype": "capital_raise",
+          "headline": "T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering",
+          "summary": "A capital raise event was detected and requires source review.",
+          "why_today": "A capital raise event was detected and requires source review.",
+          "materiality": "high",
+          "reported_materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-20T21:32:45+00:00",
+          "detected_at": "2026-12-20T21:32:45+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: T1 Energy",
+          "dedupe_key": "TE:capital_raise:2026-12-20:8cf86be81a15",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-market-pricing-approximately-8025-million",
+            "published_at": "2026-12-20T21:32:45+00:00",
+            "domain": "ir.t1energy.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-market-pricing-approximately-8025-million",
+              "published_at": "2026-12-20T21:32:45+00:00",
+              "domain": "ir.t1energy.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "company_ir:TE:991b259ec6f4aed8"
+          ],
+          "priority_score": 100,
+          "priority": "Critical"
+        },
+        {
+          "event_id": "technical:TE:price-drop:2026-12-20",
+          "ticker": "TE",
+          "event_type": "technical",
+          "event_subtype": "price_drop",
+          "headline": "Price -5.2%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved -5.2% today.",
+          "materiality": "medium",
+          "urgency": "today",
+          "event_time": "2026-12-20T21:32:45.388955+00:00",
+          "detected_at": "2026-12-20T21:32:45.388960+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 75,
+          "priority": "Risk",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:TE:price-drop:2026-12-20"
+          ],
+          "dedupe_key": "TE:price_drop:7deaafd6ee88d363"
+        }
+      ],
+      "actions": {
+        "primary_source": "https://ir.t1energy.com/news-releases/news-release-details/t1-energy-announces-launch-proposed-public-offering",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-TE/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "capital_raise",
+      "signals": [
+        "A capital raise event was detected and requires source review.",
+        "The stock moved -5.2% today."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-20T21:34:51+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 0.7377,
+        "current_price": 0.7377,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 113,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8",
+        "corporate_event +5"
+      ]
+    }
+  ],
   "errors": [
     {
       "source": "sec",
       "ticker": "*",
       "message": "SEC transport unavailable for 3 applicable tickers"
-    },
-    {
-      "source": "ir",
-      "ticker": "TMDX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "EOSE",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "UUUU",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "PSIX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "CIFR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RXRX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "SYM",
-      "message": "Configured IR sources were unavailable"
     }
   ],
   "data_quality": {
@@ -153,12 +302,12 @@
     "news_policy": "GDELT is discovery-only; unverified reports are capped at Watch",
     "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
     "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
-    "newly_discovered_event_count": 0,
-    "active_discovered_event_count": 1,
+    "newly_discovered_event_count": 3,
+    "active_discovered_event_count": 4,
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
     "technical_fill_count": 1,
-    "technical_metric_repair_count": 7,
+    "technical_metric_repair_count": 6,
     "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
     "technical_watch_minimum": 3,
     "technical_max_age_days": 3,
@@ -178,8 +327,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 16,
-      "accepted_events": 16,
+      "evaluated_events": 19,
+      "accepted_events": 19,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -201,7 +350,7 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 7
+    "total": 6
   },
   "technical_watch": [
     {
@@ -216,7 +365,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.557627+00:00",
+      "event_time": "2026-12-20T21:32:45.166025+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -240,8 +389,8 @@
           "why_today": "The stock moved +8.4% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.557627+00:00",
-          "detected_at": "2026-12-20T17:17:59.557634+00:00",
+          "event_time": "2026-12-20T21:32:45.166025+00:00",
+          "detected_at": "2026-12-20T21:32:45.166030+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -316,7 +465,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.669792+00:00",
+      "event_time": "2026-12-20T21:32:45.270448+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -340,8 +489,8 @@
           "why_today": "The stock moved +14.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.669792+00:00",
-          "detected_at": "2026-12-20T17:17:59.669796+00:00",
+          "event_time": "2026-12-20T21:32:45.270448+00:00",
+          "detected_at": "2026-12-20T21:32:45.270453+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -416,7 +565,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.804016+00:00",
+      "event_time": "2026-12-20T21:32:45.396844+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -440,8 +589,8 @@
           "why_today": "The stock moved +9.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.804016+00:00",
-          "detected_at": "2026-12-20T17:17:59.804021+00:00",
+          "event_time": "2026-12-20T21:32:45.396844+00:00",
+          "detected_at": "2026-12-20T21:32:45.396848+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -516,7 +665,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.626925+00:00",
+      "event_time": "2026-12-20T21:32:45.231177+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -540,8 +689,8 @@
           "why_today": "The stock moved +11.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.626925+00:00",
-          "detected_at": "2026-12-20T17:17:59.626931+00:00",
+          "event_time": "2026-12-20T21:32:45.231177+00:00",
+          "detected_at": "2026-12-20T21:32:45.231181+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -616,7 +765,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.566128+00:00",
+      "event_time": "2026-12-20T21:32:45.174389+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -640,8 +789,8 @@
           "why_today": "The stock moved +8.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.566128+00:00",
-          "detected_at": "2026-12-20T17:17:59.566133+00:00",
+          "event_time": "2026-12-20T21:32:45.174389+00:00",
+          "detected_at": "2026-12-20T21:32:45.174394+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -716,7 +865,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.761917+00:00",
+      "event_time": "2026-12-20T21:32:45.357462+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -740,8 +889,8 @@
           "why_today": "The stock moved +17.0% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.761917+00:00",
-          "detected_at": "2026-12-20T17:17:59.761920+00:00",
+          "event_time": "2026-12-20T21:32:45.357462+00:00",
+          "detected_at": "2026-12-20T21:32:45.357466+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -803,117 +952,25 @@
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
-    },
-    {
-      "ticker": "RR",
-      "name": "Richtech Robotics Inc.",
-      "portfolio_status": "holding",
-      "role": "Robotics",
-      "priority": "Critical",
-      "priority_score": 99,
-      "why_today": [
-        "The stock moved +20.9% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_move",
-      "event_time": "2026-12-20T17:17:59.745289+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 0.6949,
-      "day_change_pct": 20.8522,
-      "relative_volume": 2.7,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:RR:price-move:2026-12-20",
-          "ticker": "RR",
-          "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +20.9%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +20.9% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-12-20T17:17:59.745289+00:00",
-          "detected_at": "2026-12-20T17:17:59.745293+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
-          "priority": "Critical",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:RR:price-move:2026-12-20"
-          ],
-          "dedupe_key": "RR:price_move:eaa8404ce1195cd0",
-          "technical_score": 50.0,
-          "rsi14": 49.86,
-          "pct_vs_ema20": 6.91,
-          "pct_vs_ema200": -61.18,
-          "volume_ratio20": 2.7,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RR/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_move",
-      "signals": [
-        "The stock moved +20.9% today."
-      ],
-      "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Critical",
-        "first_seen_at": "2026-12-20T12:07:19+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 0.6949,
-        "current_price": 0.6949,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
     }
   ],
   "changes_summary": {
-    "new": 0,
+    "new": 1,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 7,
+    "ongoing": 6,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "technical:RR:price-move:2026-12-20",
+      "ticker": "RR",
+      "event_subtype": "price_move",
+      "priority": "Critical",
+      "resolved_at": "2026-12-20T21:34:51+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:ASTS:price-move:2026-12-19",
       "ticker": "ASTS",
@@ -984,14 +1041,6 @@
       "event_subtype": "price_move",
       "priority": "Critical",
       "resolved_at": "2026-12-19T19:09:37+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:ASTS:price-move:2026-12-18",
-      "ticker": "ASTS",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-12-19T09:09:44+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
   ],
