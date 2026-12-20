@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-19T23:54:41+00:00",
+  "updated_at": "2026-12-20T04:55:57+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 18,
+  "total_events": 17,
   "coverage_status": "partial",
   "summary": {
-    "Critical": 1,
+    "Critical": 0,
     "Risk": 0,
     "Action": 0,
     "Watch": 0,
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 3,
+      "ok": 6,
       "partial": 0,
-      "errors": 7,
+      "errors": 4,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -99,7 +99,96 @@
       "accepted_events": 0
     }
   },
-  "items": [
+  "items": [],
+  "errors": [
+    {
+      "source": "sec",
+      "ticker": "*",
+      "message": "SEC transport unavailable for 3 applicable tickers"
+    },
+    {
+      "source": "ir",
+      "ticker": "BEAM",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "TE",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "RKLB",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "HOOD",
+      "message": "Configured IR sources were unavailable"
+    }
+  ],
+  "data_quality": {
+    "free_sources_only": true,
+    "sec_cursor": "accession-number based; multiple same-day filings are preserved",
+    "sec_transport_policy": "SEC EDGAR preferred; bounded Finnhub discovery accepted only for syntactically valid accession numbers with official sec.gov filing URLs",
+    "earnings_source": "confirmed/estimated curated primary-source calendar; no Finnhub dependency",
+    "technical_policy": "technical-only rows remain in technical_watch and never fill the main catalyst list",
+    "max_attention_items": 7,
+    "news_contract": "additive fields only; legacy P0 fields preserved",
+    "news_policy": "GDELT is discovery-only; unverified reports are capped at Watch",
+    "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
+    "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
+    "newly_discovered_event_count": 0,
+    "active_discovered_event_count": 1,
+    "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
+    "attention_policy": "company catalysts remain above technical-only context",
+    "technical_fill_count": 1,
+    "technical_metric_repair_count": 7,
+    "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
+    "technical_watch_minimum": 3,
+    "technical_max_age_days": 3,
+    "earnings_contract_read": {
+      "phase": "P5",
+      "read_order": "canonical_only",
+      "policy_enforced": true,
+      "legacy_fallback_retired": true,
+      "rows": 293,
+      "canonical_rows": 293,
+      "legacy_fallback_rows": 0,
+      "policy_reject_rows": 292,
+      "allowed_rows": 1,
+      "rejected_rows": 292
+    },
+    "attention_policy_gate": {
+      "phase": "P5",
+      "owner": "scripts/contracts/attention_policy.py",
+      "policy_enforced": true,
+      "evaluated_events": 16,
+      "accepted_events": 16,
+      "rejected_events": 0,
+      "reject_reasons": []
+    }
+  },
+  "contract_version": "3.0-attention-workflow",
+  "features": {
+    "free_news_discovery": true,
+    "official_regulator_sources": true,
+    "discovered_event_retention": true,
+    "technical_watch": true,
+    "technical_scan_fill": true,
+    "technical_metric_hydration": true,
+    "thai_friendly_ui": true,
+    "what_changed": true,
+    "historical_impact": true,
+    "local_review_actions": true,
+    "personal_priority": true
+  },
+  "technical_summary": {
+    "risk": 0,
+    "setup": 0,
+    "total": 7
+  },
+  "technical_watch": [
     {
       "ticker": "ASTS",
       "name": "AST SpaceMobile, Inc.",
@@ -108,12 +197,11 @@
       "priority": "Critical",
       "priority_score": 99,
       "why_today": [
-        "The stock moved +8.4% today.",
-        "A current report was filed and requires item-level review."
+        "The stock moved +8.4% today."
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:09.809412+00:00",
+      "event_time": "2026-12-20T04:53:57.497069+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -137,8 +225,8 @@
           "why_today": "The stock moved +8.4% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:09.809412+00:00",
-          "detected_at": "2026-12-19T23:53:09.809414+00:00",
+          "event_time": "2026-12-20T04:53:57.497069+00:00",
+          "detected_at": "2026-12-20T04:53:57.497071+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -163,55 +251,14 @@
           "related_event_ids": [
             "technical:ASTS:price-move:2026-12-19"
           ],
-          "dedupe_key": "ASTS:price_move:f39b09430d88295b"
-        },
-        {
-          "event_id": "sec:ASTS:0001493152-26-057290",
-          "ticker": "ASTS",
-          "event_type": "sec_filing",
-          "event_subtype": "current_report",
-          "headline": "New 8-K current report",
-          "summary": "A current report was filed and requires item-level review.",
-          "why_today": "A current report was filed and requires item-level review.",
-          "materiality": "low",
-          "urgency": "today",
-          "event_time": "2026-12-18T07:30:14-05:00",
-          "detected_at": "2026-12-19T23:53:09.809394+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "sec",
-            "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm",
-            "published_at": "2026-12-18T07:30:14-05:00",
-            "form": "8-K",
-            "items": "",
-            "accession_number": "0001493152-26-057290",
-            "report_date": "",
-            "discovered_via": "finnhub_sec_index"
-          },
-          "priority_score": 78,
-          "priority": "Risk",
-          "attention_policy_decision": "allow",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "source_chain": [
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm",
-              "published_at": "2026-12-18T07:30:14-05:00",
-              "form": "8-K",
-              "items": "",
-              "accession_number": "0001493152-26-057290",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            }
-          ],
-          "secondary_source_count": 0,
-          "related_event_ids": [
-            "sec:ASTS:0001493152-26-057290"
-          ],
-          "dedupe_key": "ASTS:current_report:4505036950232694"
+          "dedupe_key": "ASTS:price_move:f39b09430d88295b",
+          "technical_score": 47.0,
+          "rsi14": 48.81,
+          "pct_vs_ema20": 3.72,
+          "pct_vs_ema200": -54.42,
+          "volume_ratio20": 1.18,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
         }
       ],
       "actions": {
@@ -222,15 +269,14 @@
       "severity": "high",
       "primary_trigger": "price_move",
       "signals": [
-        "The stock moved +8.4% today.",
-        "A current report was filed and requires item-level review."
+        "The stock moved +8.4% today."
       ],
       "change": {
-        "status": "updated",
-        "label_th": "มีข้อมูลใหม่เพิ่ม",
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T09:09:44+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 28.13,
@@ -242,112 +288,7 @@
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
-    }
-  ],
-  "errors": [
-    {
-      "source": "sec",
-      "ticker": "*",
-      "message": "SEC transport unavailable for 3 applicable tickers"
     },
-    {
-      "source": "ir",
-      "ticker": "UUUU",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "PSIX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "CIFR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RXRX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "SYM",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "OPEN",
-      "message": "Configured IR sources were unavailable"
-    }
-  ],
-  "data_quality": {
-    "free_sources_only": true,
-    "sec_cursor": "accession-number based; multiple same-day filings are preserved",
-    "sec_transport_policy": "SEC EDGAR preferred; bounded Finnhub discovery accepted only for syntactically valid accession numbers with official sec.gov filing URLs",
-    "earnings_source": "confirmed/estimated curated primary-source calendar; no Finnhub dependency",
-    "technical_policy": "technical-only rows remain in technical_watch and never fill the main catalyst list",
-    "max_attention_items": 7,
-    "news_contract": "additive fields only; legacy P0 fields preserved",
-    "news_policy": "GDELT is discovery-only; unverified reports are capped at Watch",
-    "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
-    "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
-    "newly_discovered_event_count": 0,
-    "active_discovered_event_count": 1,
-    "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
-    "attention_policy": "company catalysts remain above technical-only context",
-    "technical_fill_count": 1,
-    "technical_metric_repair_count": 6,
-    "technical_metrics_source": "canonical technical.json row fills incomplete legacy Attention events",
-    "technical_watch_minimum": 3,
-    "technical_max_age_days": 3,
-    "earnings_contract_read": {
-      "phase": "P5",
-      "read_order": "canonical_only",
-      "policy_enforced": true,
-      "legacy_fallback_retired": true,
-      "rows": 293,
-      "canonical_rows": 293,
-      "legacy_fallback_rows": 0,
-      "policy_reject_rows": 292,
-      "allowed_rows": 1,
-      "rejected_rows": 292
-    },
-    "attention_policy_gate": {
-      "phase": "P5",
-      "owner": "scripts/contracts/attention_policy.py",
-      "policy_enforced": true,
-      "evaluated_events": 17,
-      "accepted_events": 17,
-      "rejected_events": 0,
-      "reject_reasons": []
-    }
-  },
-  "contract_version": "3.0-attention-workflow",
-  "features": {
-    "free_news_discovery": true,
-    "official_regulator_sources": true,
-    "discovered_event_retention": true,
-    "technical_watch": true,
-    "technical_scan_fill": true,
-    "technical_metric_hydration": true,
-    "thai_friendly_ui": true,
-    "what_changed": true,
-    "historical_impact": true,
-    "local_review_actions": true,
-    "personal_priority": true
-  },
-  "technical_summary": {
-    "risk": 0,
-    "setup": 0,
-    "total": 6
-  },
-  "technical_watch": [
     {
       "ticker": "EOSE",
       "name": "Eos Energy Enterprises, Inc.",
@@ -360,7 +301,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:09.919248+00:00",
+      "event_time": "2026-12-20T04:53:57.592166+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -384,8 +325,8 @@
           "why_today": "The stock moved +14.3% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:09.919248+00:00",
-          "detected_at": "2026-12-19T23:53:09.919252+00:00",
+          "event_time": "2026-12-20T04:53:57.592166+00:00",
+          "detected_at": "2026-12-20T04:53:57.592169+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -435,7 +376,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T09:09:44+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.475,
@@ -460,7 +401,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:10.053166+00:00",
+      "event_time": "2026-12-20T04:53:57.708764+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -484,8 +425,8 @@
           "why_today": "The stock moved +9.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:10.053166+00:00",
-          "detected_at": "2026-12-19T23:53:10.053171+00:00",
+          "event_time": "2026-12-20T04:53:57.708764+00:00",
+          "detected_at": "2026-12-20T04:53:57.708767+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -535,7 +476,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T09:09:44+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.745,
@@ -560,7 +501,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:09.877444+00:00",
+      "event_time": "2026-12-20T04:53:57.555867+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -584,8 +525,8 @@
           "why_today": "The stock moved +11.1% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:09.877444+00:00",
-          "detected_at": "2026-12-19T23:53:09.877448+00:00",
+          "event_time": "2026-12-20T04:53:57.555867+00:00",
+          "detected_at": "2026-12-20T04:53:57.555869+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -635,7 +576,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T09:09:44+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 36.715,
@@ -660,7 +601,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:09.817822+00:00",
+      "event_time": "2026-12-20T04:53:57.504292+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -684,8 +625,8 @@
           "why_today": "The stock moved +8.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:09.817822+00:00",
-          "detected_at": "2026-12-19T23:53:09.817825+00:00",
+          "event_time": "2026-12-20T04:53:57.504292+00:00",
+          "detected_at": "2026-12-20T04:53:57.504294+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -735,7 +676,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T09:09:44+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 21.88,
@@ -760,7 +701,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:10.011196+00:00",
+      "event_time": "2026-12-20T04:53:57.672566+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -784,8 +725,8 @@
           "why_today": "The stock moved +17.0% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:10.011196+00:00",
-          "detected_at": "2026-12-19T23:53:10.011200+00:00",
+          "event_time": "2026-12-20T04:53:57.672566+00:00",
+          "detected_at": "2026-12-20T04:53:57.672568+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -835,7 +776,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T09:09:44+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 1.17,
@@ -860,7 +801,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-19T23:53:09.994268+00:00",
+      "event_time": "2026-12-20T04:53:57.658060+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -884,8 +825,8 @@
           "why_today": "The stock moved +20.9% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-19T23:53:09.994268+00:00",
-          "detected_at": "2026-12-19T23:53:09.994272+00:00",
+          "event_time": "2026-12-20T04:53:57.658060+00:00",
+          "detected_at": "2026-12-20T04:53:57.658062+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -931,11 +872,11 @@
         "The stock moved +20.9% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
         "first_seen_at": "2026-12-19T23:54:41+00:00",
-        "active_days": 0
+        "active_days": 1
       },
       "impact": {
         "baseline_price": 0.6949,
@@ -950,10 +891,10 @@
     }
   ],
   "changes_summary": {
-    "new": 1,
+    "new": 0,
     "escalated": 0,
-    "updated": 1,
-    "ongoing": 5,
+    "updated": 0,
+    "ongoing": 7,
     "eased": 0,
     "resolved": 20
   },
