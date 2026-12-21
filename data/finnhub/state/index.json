@@ -1282,67 +1282,6 @@
   },
   "runs": [
     {
-      "analyst": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "recommendation_trends",
-          "company_profile",
-          "basic_financials"
-        ],
-        "errors": [],
-        "missing_key": false,
-        "refreshed": {
-          "basic_financials": [
-            "DASH",
-            "DDD",
-            "DDOG",
-            "DE",
-            "DELL",
-            "DKNG",
-            "DLO",
-            "DNA"
-          ],
-          "company_profile": [
-            "RACE",
-            "RBLX",
-            "RBRK",
-            "RDW"
-          ],
-          "recommendation_trends": [
-            "TSAT",
-            "TSEM",
-            "TSLA",
-            "TSM",
-            "TTWO",
-            "TWLO",
-            "TWST",
-            "TXG",
-            "TXN",
-            "TXT",
-            "U",
-            "UFO",
-            "SATS",
-            "UNH",
-            "UUUU",
-            "VCYT",
-            "VICR",
-            "VRSK",
-            "VRT",
-            "VRTX",
-            "VSAT",
-            "VST",
-            "WBD",
-            "WDAY"
-          ]
-        },
-        "role": "analyst"
-      },
-      "completed_at": "2026-12-18T13:20:20+00:00",
-      "mode": "analyst",
-      "started_at": "2026-12-18T13:19:28+00:00",
-      "universe_count": 306
-    },
-    {
       "calendar": {
         "calls_used": 1,
         "row_count": 501,
@@ -2523,9 +2462,79 @@
       "mode": "analyst",
       "started_at": "2026-12-21T06:16:00+00:00",
       "universe_count": 306
+    },
+    {
+      "calendar": {
+        "calls_used": 1,
+        "error": "HTTPSConnectionPool(host='api.finnhub.io', port=443): Read timed out. (read timeout=10)",
+        "error_type": "timeout",
+        "status": "error"
+      },
+      "completed_at": "2026-12-21T15:03:03+00:00",
+      "events": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "company_earnings",
+          "sec_filings"
+        ],
+        "errors": [
+          {
+            "endpoint": "company_earnings",
+            "message": "HTTPSConnectionPool(host='api.finnhub.io', port=443): Read timed out. (read timeout=10)",
+            "ticker": "ALNY",
+            "type": "timeout"
+          }
+        ],
+        "missing_key": false,
+        "refreshed": {
+          "company_earnings": [
+            "AMAT",
+            "AMD",
+            "AMGN",
+            "AMPH",
+            "AMSC",
+            "AMZN",
+            "ANET",
+            "APLD",
+            "APP",
+            "ARKF",
+            "ARKG",
+            "ARKK",
+            "ARKQ",
+            "ARKW",
+            "ARKX",
+            "ARM",
+            "ASML",
+            "ASTS",
+            "AVAV"
+          ],
+          "sec_filings": [
+            "UUUU",
+            "PSIX",
+            "CIFR",
+            "RXRX",
+            "JEPQ",
+            "SYM",
+            "TMC",
+            "OSCR",
+            "COPX",
+            "RR",
+            "ZETA",
+            "OPEN",
+            "COST",
+            "BEAM",
+            "NOW",
+            "TE"
+          ]
+        },
+        "role": "events"
+      },
+      "mode": "events",
+      "started_at": "2026-12-21T15:01:49+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-21T06:16:51+00:00"
+  "updated_at": "2026-12-21T15:03:04+00:00"
 }
