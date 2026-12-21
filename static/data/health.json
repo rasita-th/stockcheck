@@ -1,17 +1,17 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-20T21:58:36.426615+00:00",
+  "generated_at": "2026-12-21T05:34:00.038325+00:00",
   "market_session": {
     "timezone": "America/New_York",
-    "phase": "weekend",
+    "phase": "pre-market",
     "market_open": false,
-    "local_date": "2026-12-20",
+    "local_date": "2026-12-21",
     "latest_completed_session": "2026-12-18"
   },
   "layers": {
     "quote": {
       "status": "latest-completed-session",
-      "age_minutes": 2703.3,
+      "age_minutes": 3158.7,
       "stale_after_minutes": 30,
       "timestamp": "2026-12-19T00:55:20+00:00",
       "row_count": 406,
@@ -19,15 +19,15 @@
       "fallback_count": 0,
       "session": {
         "timezone": "America/New_York",
-        "phase": "weekend",
+        "phase": "pre-market",
         "market_open": false,
-        "local_date": "2026-12-20",
+        "local_date": "2026-12-21",
         "latest_completed_session": "2026-12-18"
       }
     },
     "technical": {
       "status": "stale",
-      "age_minutes": 2703.1,
+      "age_minutes": 3158.5,
       "stale_after_minutes": 1440,
       "timestamp": "2026-12-19T00:55:29+00:00",
       "row_count": 405,
@@ -40,9 +40,9 @@
     },
     "attention": {
       "status": "partial",
-      "age_minutes": 23.8,
+      "age_minutes": 1.5,
       "stale_after_minutes": 90,
-      "timestamp": "2026-12-20T21:34:51+00:00",
+      "timestamp": "2026-12-21T05:32:32+00:00",
       "row_count": 1,
       "source": null,
       "coverage_status": "partial",
@@ -69,18 +69,18 @@
         },
         "earnings": {
           "status": "partial",
-          "rows": 293,
+          "rows": 300,
           "source": "Company/SEC-confirmed curated calendar",
           "note": "IR auto-discovery is scheduled for PR2; unconfirmed dates remain estimated.",
           "phase": "P5",
           "read_order": "canonical_only",
           "policy_enforced": true,
           "legacy_fallback_retired": true,
-          "canonical_rows": 293,
+          "canonical_rows": 300,
           "legacy_fallback_rows": 0,
-          "policy_reject_rows": 292,
+          "policy_reject_rows": 299,
           "allowed_rows": 1,
-          "rejected_rows": 292
+          "rejected_rows": 299
         },
         "market_data": {
           "status": "ok",
@@ -93,18 +93,18 @@
           "source": "SEC company_tickers.json"
         },
         "news": {
-          "status": "ok",
+          "status": "partial",
           "source": "Verified company IR discovery",
           "checked": 10,
-          "accepted_events": 3
+          "accepted_events": 0
         },
         "ir": {
-          "status": "ok",
+          "status": "partial",
           "source": "Company IR/RSS",
           "checked": 10,
-          "ok": 10,
+          "ok": 7,
           "partial": 0,
-          "errors": 0,
+          "errors": 3,
           "registry": {
             "applicable": 35,
             "configured": 35,
@@ -113,12 +113,12 @@
           }
         },
         "gdelt": {
-          "status": "optional_unavailable",
+          "status": "partial",
           "source": "GDELT DOC 2.0",
           "role": "discovery_only",
           "checked": 10,
-          "ok": 0,
-          "unavailable": 10,
+          "ok": 1,
+          "unavailable": 9,
           "note": "Optional secondary discovery does not downgrade verified-source coverage."
         },
         "regulators": {
@@ -134,15 +134,15 @@
     },
     "events": {
       "status": "ok",
-      "age_minutes": 23.8,
+      "age_minutes": 1.5,
       "stale_after_minutes": 90,
-      "timestamp": "2026-12-20T21:34:51+00:00",
+      "timestamp": "2026-12-21T05:32:32+00:00",
       "row_count": 20,
       "source": null
     },
     "consensus": {
       "status": "ok",
-      "age_minutes": 2.5,
+      "age_minutes": 457.9,
       "stale_after_minutes": 1440,
       "timestamp": "2026-12-20T21:56:07+00:00",
       "row_count": null,
@@ -150,7 +150,7 @@
     },
     "fundamental": {
       "status": "ok",
-      "age_minutes": 1.4,
+      "age_minutes": 456.8,
       "stale_after_minutes": 50400,
       "timestamp": "2026-12-20 21:57:14 UTC",
       "row_count": 406,
@@ -158,7 +158,7 @@
     },
     "market_pulse": {
       "status": "ok",
-      "age_minutes": 262.9,
+      "age_minutes": 718.3,
       "stale_after_minutes": 780,
       "timestamp": "2026-12-20T17:35:39.765233+00:00",
       "row_count": null,
