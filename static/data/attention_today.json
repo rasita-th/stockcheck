@@ -123,9 +123,9 @@
         "published_at": "2026-12-20T21:32:45+00:00",
         "domain": "ir.t1energy.com"
       },
-      "price": 0.6196,
-      "day_change_pct": -15.7007,
-      "relative_volume": 3.53,
+      "price": 0.5801,
+      "day_change_pct": -6.7363,
+      "relative_volume": 0.21,
       "trigger_level": null,
       "events": [
         {
@@ -273,9 +273,9 @@
       },
       "impact": {
         "baseline_price": 0.7377,
-        "current_price": 0.6196,
-        "change_pct": -16.01,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 16.0%"
+        "current_price": 0.5801,
+        "change_pct": -21.36,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 21.4%"
       },
       "personal_priority_score": 113,
       "personalization_reasons": [
@@ -305,9 +305,9 @@
         "published_at": "2026-12-20T21:32:45+00:00",
         "domain": "investors.beamtx.com"
       },
-      "price": 26.87,
-      "day_change_pct": -1.8089,
-      "relative_volume": 0.72,
+      "price": 26.41,
+      "day_change_pct": -1.785,
+      "relative_volume": 0.01,
       "trigger_level": null,
       "events": [
         {
@@ -373,9 +373,9 @@
       },
       "impact": {
         "baseline_price": 26.87,
-        "current_price": 26.87,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+        "current_price": 26.41,
+        "change_pct": -1.71,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 1.7%"
       },
       "personal_priority_score": 77,
       "personalization_reasons": [
@@ -470,7 +470,7 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 5
+    "total": 2
   },
   "technical_watch": [
     {
@@ -478,13 +478,13 @@
       "name": "AST SpaceMobile, Inc.",
       "portfolio_status": "holding",
       "role": "Space communications",
-      "priority": "Critical",
-      "priority_score": 99,
+      "priority": "Risk",
+      "priority_score": 75,
       "why_today": [
-        "The stock moved +16.7% today."
+        "The stock moved -5.3% today."
       ],
       "event_type": "technical",
-      "event_subtype": "price_move",
+      "event_subtype": "price_drop",
       "event_time": "2026-12-22T06:40:42.844378+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
@@ -494,20 +494,20 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 32.83,
-      "day_change_pct": 16.7496,
-      "relative_volume": 3.17,
+      "price": 31.095,
+      "day_change_pct": -5.2848,
+      "relative_volume": 0.14,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:ASTS:price-move:2026-12-22",
+          "event_id": "technical:ASTS:price-drop:2026-12-22",
           "ticker": "ASTS",
           "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +16.7%",
+          "event_subtype": "price_drop",
+          "headline": "Price -5.3%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +16.7% today.",
-          "materiality": "high",
+          "why_today": "The stock moved -5.3% today.",
+          "materiality": "medium",
           "urgency": "today",
           "event_time": "2026-12-22T06:40:42.844378+00:00",
           "detected_at": "2026-12-22T06:40:42.844382+00:00",
@@ -518,107 +518,7 @@
             "url": "data/technical.json",
             "published_at": ""
           },
-          "priority_score": 99,
-          "priority": "Critical",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:ASTS:price-move:2026-12-22"
-          ],
-          "dedupe_key": "ASTS:price_move:ac3838a71a0428d0",
-          "technical_score": 60.0,
-          "rsi14": 58.82,
-          "pct_vs_ema20": 18.69,
-          "pct_vs_ema200": -46.63,
-          "volume_ratio20": 3.17,
-          "technical_signal": "NEUTRAL / Wait",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-ASTS/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_move",
-      "signals": [
-        "The stock moved +16.7% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-22T06:42:54+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 32.83,
-        "current_price": 32.83,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "TMC",
-      "name": "TMC the metals company Inc.",
-      "portfolio_status": "holding",
-      "role": "Critical minerals",
-      "priority": "Risk",
-      "priority_score": 99,
-      "why_today": [
-        "The stock moved -8.0% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_drop",
-      "event_time": "2026-12-22T06:40:43.010097+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 2.005,
-      "day_change_pct": -8.0275,
-      "relative_volume": 1.33,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:TMC:price-drop:2026-12-22",
-          "ticker": "TMC",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -8.0%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -8.0% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-12-22T06:40:43.010097+00:00",
-          "detected_at": "2026-12-22T06:40:43.010101+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
+          "priority_score": 75,
           "priority": "Risk",
           "attention_policy_decision": "allow_internal_only",
           "verification_level": "confirmed_internal",
@@ -633,27 +533,26 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TMC:price-drop:2026-12-22"
+            "technical:ASTS:price-drop:2026-12-22"
           ],
-          "dedupe_key": "TMC:price_drop:65b62ba9922f1883",
-          "technical_score": 35.0,
-          "rsi14": 46.84,
-          "pct_vs_ema20": -2.67,
-          "pct_vs_ema200": -50.49,
-          "volume_ratio20": 1.33,
+          "technical_score": 53.0,
+          "rsi14": 54.53,
+          "pct_vs_ema20": 11.09,
+          "pct_vs_ema200": -49.2,
+          "volume_ratio20": 0.14,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
         }
       ],
       "actions": {
         "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TMC/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-ASTS/",
         "raw_data": "data/technical.json"
       },
       "severity": "high",
       "primary_trigger": "price_drop",
       "signals": [
-        "The stock moved -8.0% today."
+        "The stock moved -5.3% today."
       ],
       "change": {
         "status": "new",
@@ -663,12 +562,12 @@
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 2.005,
-        "current_price": 2.005,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+        "baseline_price": 32.83,
+        "current_price": 31.095,
+        "change_pct": -5.28,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 5.3%"
       },
-      "personal_priority_score": 107,
+      "personal_priority_score": 83,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
@@ -681,7 +580,7 @@
       "priority": "Risk",
       "priority_score": 75,
       "why_today": [
-        "The stock moved -6.4% today."
+        "The stock moved -5.9% today."
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
@@ -694,9 +593,9 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 7.335,
-      "day_change_pct": -6.4413,
-      "relative_volume": 0.71,
+      "price": 6.915,
+      "day_change_pct": -5.9184,
+      "relative_volume": 0.06,
       "trigger_level": null,
       "events": [
         {
@@ -704,9 +603,9 @@
           "ticker": "CIFR",
           "event_type": "technical",
           "event_subtype": "price_drop",
-          "headline": "Price -6.4%",
+          "headline": "Price -5.9%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -6.4% today.",
+          "why_today": "The stock moved -5.9% today.",
           "materiality": "medium",
           "urgency": "today",
           "event_time": "2026-12-22T06:40:42.985312+00:00",
@@ -736,11 +635,11 @@
             "technical:CIFR:price-drop:2026-12-22"
           ],
           "dedupe_key": "CIFR:price_drop:fca4f0b64a2a7c43",
-          "technical_score": 53.0,
-          "rsi14": 51.65,
-          "pct_vs_ema20": 4.94,
-          "pct_vs_ema200": -47.42,
-          "volume_ratio20": 0.71,
+          "technical_score": 33.0,
+          "rsi14": 47.98,
+          "pct_vs_ema20": -0.93,
+          "pct_vs_ema200": -50.18,
+          "volume_ratio20": 0.06,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
         }
@@ -753,7 +652,7 @@
       "severity": "high",
       "primary_trigger": "price_drop",
       "signals": [
-        "The stock moved -6.4% today."
+        "The stock moved -5.9% today."
       ],
       "change": {
         "status": "new",
@@ -764,209 +663,9 @@
       },
       "impact": {
         "baseline_price": 7.335,
-        "current_price": 7.335,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 83,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "portfolio_status": "holding",
-      "role": "AI infrastructure",
-      "priority": "Risk",
-      "priority_score": 75,
-      "why_today": [
-        "The stock moved -6.4% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_drop",
-      "event_time": "2026-12-22T06:40:42.886915+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 99.4,
-      "day_change_pct": -6.3766,
-      "relative_volume": 0.72,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:NBIS:price-drop:2026-12-22",
-          "ticker": "NBIS",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -6.4%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -6.4% today.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-22T06:40:42.886915+00:00",
-          "detected_at": "2026-12-22T06:40:42.886920+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 75,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:NBIS:price-drop:2026-12-22"
-          ],
-          "dedupe_key": "NBIS:price_drop:bd5533fa3a2d4de6",
-          "technical_score": 33.0,
-          "rsi14": 46.43,
-          "pct_vs_ema20": -1.23,
-          "pct_vs_ema200": -34.76,
-          "volume_ratio20": 0.72,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-NBIS/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_drop",
-      "signals": [
-        "The stock moved -6.4% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-22T06:42:54+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 99.4,
-        "current_price": 99.4,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 83,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "TEM",
-      "name": "Tempus AI, Inc.",
-      "portfolio_status": "holding",
-      "role": "Healthcare AI",
-      "priority": "Risk",
-      "priority_score": 75,
-      "why_today": [
-        "The stock moved +5.2% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_move",
-      "event_time": "2026-12-22T06:40:42.895089+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 71.2,
-      "day_change_pct": 5.1543,
-      "relative_volume": 0.95,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:TEM:price-move:2026-12-22",
-          "ticker": "TEM",
-          "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +5.2%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +5.2% today.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-22T06:40:42.895089+00:00",
-          "detected_at": "2026-12-22T06:40:42.895093+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 75,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:TEM:price-move:2026-12-22"
-          ],
-          "dedupe_key": "TEM:price_move:0bc24a62dd1273b1",
-          "technical_score": 83.0,
-          "rsi14": 61.81,
-          "pct_vs_ema20": 14.03,
-          "pct_vs_ema200": 18.1,
-          "volume_ratio20": 0.95,
-          "technical_signal": "BUY ZONE / Trend Confirmed",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TEM/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_move",
-      "signals": [
-        "The stock moved +5.2% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-22T06:42:54+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 71.2,
-        "current_price": 71.2,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+        "current_price": 6.915,
+        "change_pct": -5.73,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 5.7%"
       },
       "personal_priority_score": 83,
       "personalization_reasons": [
