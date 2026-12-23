@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-23T05:57:38+00:00",
+  "updated_at": "2026-12-23T13:43:03+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 20,
+  "total_events": 19,
   "coverage_status": "partial",
   "summary": {
     "Critical": 1,
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 3,
+      "ok": 6,
       "partial": 0,
-      "errors": 7,
+      "errors": 4,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,12 +81,12 @@
       }
     },
     "gdelt": {
-      "status": "optional_unavailable",
+      "status": "partial",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 0,
-      "unavailable": 10,
+      "ok": 1,
+      "unavailable": 9,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
@@ -224,8 +224,8 @@
           "why_today": "The stock moved -9.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:34.164368+00:00",
-          "detected_at": "2026-12-23T05:55:34.164382+00:00",
+          "event_time": "2026-12-23T13:40:53.005091+00:00",
+          "detected_at": "2026-12-23T13:40:53.005097+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -292,37 +292,22 @@
     },
     {
       "source": "ir",
-      "ticker": "TMDX",
+      "ticker": "RR",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "EOSE",
+      "ticker": "OPEN",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "UUUU",
+      "ticker": "BEAM",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "PSIX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "CIFR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RXRX",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "SYM",
+      "ticker": "TE",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -362,8 +347,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 19,
-      "accepted_events": 19,
+      "evaluated_events": 18,
+      "accepted_events": 18,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -400,7 +385,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-23T05:55:33.887691+00:00",
+      "event_time": "2026-12-23T13:40:52.786171+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -424,8 +409,8 @@
           "why_today": "The stock moved +14.0% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:33.887691+00:00",
-          "detected_at": "2026-12-23T05:55:33.887703+00:00",
+          "event_time": "2026-12-23T13:40:52.786171+00:00",
+          "detected_at": "2026-12-23T13:40:52.786176+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -471,9 +456,9 @@
         "The stock moved +14.0% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
         "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
@@ -500,7 +485,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-23T05:55:33.796090+00:00",
+      "event_time": "2026-12-23T13:40:52.713020+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -524,8 +509,8 @@
           "why_today": "The stock moved -8.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:33.796090+00:00",
-          "detected_at": "2026-12-23T05:55:33.796106+00:00",
+          "event_time": "2026-12-23T13:40:52.713020+00:00",
+          "detected_at": "2026-12-23T13:40:52.713025+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -571,9 +556,9 @@
         "The stock moved -8.2% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
@@ -600,7 +585,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-23T05:55:34.015603+00:00",
+      "event_time": "2026-12-23T13:40:52.892879+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -624,8 +609,8 @@
           "why_today": "The stock moved -9.5% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:34.015603+00:00",
-          "detected_at": "2026-12-23T05:55:34.015617+00:00",
+          "event_time": "2026-12-23T13:40:52.892879+00:00",
+          "detected_at": "2026-12-23T13:40:52.892884+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -671,9 +656,9 @@
         "The stock moved -9.5% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
@@ -700,7 +685,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-23T05:55:33.901050+00:00",
+      "event_time": "2026-12-23T13:40:52.796413+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -724,8 +709,8 @@
           "why_today": "The stock moved -9.7% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:33.901050+00:00",
-          "detected_at": "2026-12-23T05:55:33.901063+00:00",
+          "event_time": "2026-12-23T13:40:52.796413+00:00",
+          "detected_at": "2026-12-23T13:40:52.796418+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -771,9 +756,9 @@
         "The stock moved -9.7% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
@@ -800,7 +785,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-23T05:55:33.781699+00:00",
+      "event_time": "2026-12-23T13:40:52.702737+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -824,8 +809,8 @@
           "why_today": "The stock moved -8.7% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:33.781699+00:00",
-          "detected_at": "2026-12-23T05:55:33.781710+00:00",
+          "event_time": "2026-12-23T13:40:52.702737+00:00",
+          "detected_at": "2026-12-23T13:40:52.702743+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -871,9 +856,9 @@
         "The stock moved -8.7% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
@@ -900,7 +885,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-23T05:55:33.913914+00:00",
+      "event_time": "2026-12-23T13:40:52.807154+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -924,8 +909,8 @@
           "why_today": "The stock moved -5.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-23T05:55:33.913914+00:00",
-          "detected_at": "2026-12-23T05:55:33.913924+00:00",
+          "event_time": "2026-12-23T13:40:52.807154+00:00",
+          "detected_at": "2026-12-23T13:40:52.807160+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -972,9 +957,9 @@
         "The stock moved -5.8% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
@@ -991,10 +976,10 @@
     }
   ],
   "changes_summary": {
-    "new": 6,
+    "new": 0,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 1,
+    "ongoing": 7,
     "eased": 0,
     "resolved": 20
   },
