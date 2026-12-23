@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-22T23:04:12+00:00",
+  "updated_at": "2026-12-23T05:57:38+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 19,
+  "total_events": 20,
   "coverage_status": "partial",
   "summary": {
     "Critical": 1,
@@ -20,9 +20,9 @@
       "checked": 38,
       "applicable": 35,
       "not_applicable": 3,
-      "ok": 32,
+      "ok": 31,
       "partial": 0,
-      "errors": 3,
+      "errors": 4,
       "source": "SEC EDGAR",
       "identity": {
         "status": "complete",
@@ -31,24 +31,24 @@
       },
       "transport": {
         "status": "partial",
-        "ok": 32,
-        "errors": 3
+        "ok": 31,
+        "errors": 4
       }
     },
     "earnings": {
       "status": "partial",
-      "rows": 314,
+      "rows": 324,
       "source": "Company/SEC-confirmed curated calendar",
       "note": "IR auto-discovery is scheduled for PR2; unconfirmed dates remain estimated.",
       "phase": "P5",
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "canonical_rows": 314,
+      "canonical_rows": 324,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 313,
+      "policy_reject_rows": 323,
       "allowed_rows": 1,
-      "rejected_rows": 313
+      "rejected_rows": 323
     },
     "market_data": {
       "status": "ok",
@@ -70,9 +70,9 @@
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 8,
+      "ok": 3,
       "partial": 0,
-      "errors": 2,
+      "errors": 7,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,12 +81,12 @@
       }
     },
     "gdelt": {
-      "status": "partial",
+      "status": "optional_unavailable",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 2,
-      "unavailable": 8,
+      "ok": 0,
+      "unavailable": 10,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
@@ -215,7 +215,7 @@
           "priority": "Critical"
         },
         {
-          "event_id": "technical:TE:price-drop:2026-12-22",
+          "event_id": "technical:TE:price-drop:2026-12-23",
           "ticker": "TE",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -224,8 +224,8 @@
           "why_today": "The stock moved -9.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.713899+00:00",
-          "detected_at": "2026-12-22T23:01:44.713907+00:00",
+          "event_time": "2026-12-23T05:55:34.164368+00:00",
+          "detected_at": "2026-12-23T05:55:34.164382+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -248,9 +248,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TE:price-drop:2026-12-22"
+            "technical:TE:price-drop:2026-12-23"
           ],
-          "dedupe_key": "TE:price_drop:6f421ecb4210c9d7"
+          "dedupe_key": "TE:price_drop:946735ff01b94ae4"
         }
       ],
       "actions": {
@@ -269,7 +269,7 @@
         "label_th": "ยังต้องติดตามต่อ",
         "previous_priority": "Critical",
         "first_seen_at": "2026-12-20T21:34:51+00:00",
-        "active_days": 2
+        "active_days": 3
       },
       "impact": {
         "baseline_price": 0.7377,
@@ -288,16 +288,41 @@
     {
       "source": "sec",
       "ticker": "*",
-      "message": "SEC transport unavailable for 3 applicable tickers"
+      "message": "SEC transport unavailable for 4 applicable tickers"
     },
     {
       "source": "ir",
-      "ticker": "TSLA",
+      "ticker": "TMDX",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "TEM",
+      "ticker": "EOSE",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "UUUU",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "PSIX",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "CIFR",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "RXRX",
+      "message": "Configured IR sources were unavailable"
+    },
+    {
+      "source": "ir",
+      "ticker": "SYM",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -326,19 +351,19 @@
       "read_order": "canonical_only",
       "policy_enforced": true,
       "legacy_fallback_retired": true,
-      "rows": 314,
-      "canonical_rows": 314,
+      "rows": 324,
+      "canonical_rows": 324,
       "legacy_fallback_rows": 0,
-      "policy_reject_rows": 313,
+      "policy_reject_rows": 323,
       "allowed_rows": 1,
-      "rejected_rows": 313
+      "rejected_rows": 323
     },
     "attention_policy_gate": {
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 18,
-      "accepted_events": 18,
+      "evaluated_events": 19,
+      "accepted_events": 19,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -375,7 +400,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-22T23:01:44.497562+00:00",
+      "event_time": "2026-12-23T05:55:33.887691+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -390,7 +415,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:MP:price-move:2026-12-22",
+          "event_id": "technical:MP:price-move:2026-12-23",
           "ticker": "MP",
           "event_type": "technical",
           "event_subtype": "price_move",
@@ -399,8 +424,8 @@
           "why_today": "The stock moved +14.0% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.497562+00:00",
-          "detected_at": "2026-12-22T23:01:44.497568+00:00",
+          "event_time": "2026-12-23T05:55:33.887691+00:00",
+          "detected_at": "2026-12-23T05:55:33.887703+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -423,9 +448,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:MP:price-move:2026-12-22"
+            "technical:MP:price-move:2026-12-23"
           ],
-          "dedupe_key": "MP:price_move:6d2eaf1cb8af458b",
+          "dedupe_key": "MP:price_move:fe3c5361b2992e27",
           "technical_score": 47.0,
           "rsi14": 48.0,
           "pct_vs_ema20": 13.48,
@@ -449,7 +474,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-22T23:04:12+00:00",
+        "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
       "impact": {
@@ -475,7 +500,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-22T23:01:44.423365+00:00",
+      "event_time": "2026-12-23T05:55:33.796090+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -490,7 +515,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:ASTS:price-drop:2026-12-22",
+          "event_id": "technical:ASTS:price-drop:2026-12-23",
           "ticker": "ASTS",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -499,8 +524,8 @@
           "why_today": "The stock moved -8.2% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.423365+00:00",
-          "detected_at": "2026-12-22T23:01:44.423372+00:00",
+          "event_time": "2026-12-23T05:55:33.796090+00:00",
+          "detected_at": "2026-12-23T05:55:33.796106+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -523,9 +548,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:ASTS:price-drop:2026-12-22"
+            "technical:ASTS:price-drop:2026-12-23"
           ],
-          "dedupe_key": "ASTS:price_drop:bd63a2cb2c654d8f",
+          "dedupe_key": "ASTS:price_drop:ca3a2b061036e74f",
           "technical_score": 60.0,
           "rsi14": 58.82,
           "pct_vs_ema20": 8.93,
@@ -549,7 +574,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-22T23:04:12+00:00",
+        "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
       "impact": {
@@ -575,7 +600,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-22T23:01:44.600194+00:00",
+      "event_time": "2026-12-23T05:55:34.015603+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -590,7 +615,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:CIFR:price-drop:2026-12-22",
+          "event_id": "technical:CIFR:price-drop:2026-12-23",
           "ticker": "CIFR",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -599,8 +624,8 @@
           "why_today": "The stock moved -9.5% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.600194+00:00",
-          "detected_at": "2026-12-22T23:01:44.600200+00:00",
+          "event_time": "2026-12-23T05:55:34.015603+00:00",
+          "detected_at": "2026-12-23T05:55:34.015617+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -623,9 +648,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:CIFR:price-drop:2026-12-22"
+            "technical:CIFR:price-drop:2026-12-23"
           ],
-          "dedupe_key": "CIFR:price_drop:fca4f0b64a2a7c43",
+          "dedupe_key": "CIFR:price_drop:abf8f0916b330ac1",
           "technical_score": 38.0,
           "rsi14": 51.65,
           "pct_vs_ema20": -4.79,
@@ -646,17 +671,17 @@
         "The stock moved -9.5% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-22T06:42:54+00:00",
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 7.335,
+        "baseline_price": 6.655,
         "current_price": 6.655,
-        "change_pct": -9.27,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 9.3%"
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 107,
       "personalization_reasons": [
@@ -675,7 +700,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-22T23:01:44.507765+00:00",
+      "event_time": "2026-12-23T05:55:33.901050+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -690,7 +715,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:IONQ:price-drop:2026-12-22",
+          "event_id": "technical:IONQ:price-drop:2026-12-23",
           "ticker": "IONQ",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -699,8 +724,8 @@
           "why_today": "The stock moved -9.7% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.507765+00:00",
-          "detected_at": "2026-12-22T23:01:44.507771+00:00",
+          "event_time": "2026-12-23T05:55:33.901050+00:00",
+          "detected_at": "2026-12-23T05:55:33.901063+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -723,9 +748,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:IONQ:price-drop:2026-12-22"
+            "technical:IONQ:price-drop:2026-12-23"
           ],
-          "dedupe_key": "IONQ:price_drop:8a800aac82b97f64",
+          "dedupe_key": "IONQ:price_drop:c6c2a516983725c0",
           "technical_score": 48.0,
           "rsi14": 62.9,
           "pct_vs_ema20": 6.06,
@@ -749,7 +774,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-22T23:04:12+00:00",
+        "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
       "impact": {
@@ -775,7 +800,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-22T23:01:44.412982+00:00",
+      "event_time": "2026-12-23T05:55:33.781699+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -790,7 +815,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:IREN:price-drop:2026-12-22",
+          "event_id": "technical:IREN:price-drop:2026-12-23",
           "ticker": "IREN",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -799,8 +824,8 @@
           "why_today": "The stock moved -8.7% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.412982+00:00",
-          "detected_at": "2026-12-22T23:01:44.412989+00:00",
+          "event_time": "2026-12-23T05:55:33.781699+00:00",
+          "detected_at": "2026-12-23T05:55:33.781710+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -823,9 +848,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:IREN:price-drop:2026-12-22"
+            "technical:IREN:price-drop:2026-12-23"
           ],
-          "dedupe_key": "IREN:price_drop:3b6083f1aa45ce9c",
+          "dedupe_key": "IREN:price_drop:d082d6165adf206e",
           "technical_score": 22.0,
           "rsi14": 42.18,
           "pct_vs_ema20": -14.2,
@@ -849,7 +874,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-22T23:04:12+00:00",
+        "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
       "impact": {
@@ -875,7 +900,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-22T23:01:44.517974+00:00",
+      "event_time": "2026-12-23T05:55:33.913914+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -890,7 +915,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:AMD:price-drop:2026-12-22",
+          "event_id": "technical:AMD:price-drop:2026-12-23",
           "ticker": "AMD",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -899,8 +924,8 @@
           "why_today": "The stock moved -5.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-22T23:01:44.517974+00:00",
-          "detected_at": "2026-12-22T23:01:44.517981+00:00",
+          "event_time": "2026-12-23T05:55:33.913914+00:00",
+          "detected_at": "2026-12-23T05:55:33.913924+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -923,9 +948,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:AMD:price-drop:2026-12-22"
+            "technical:AMD:price-drop:2026-12-23"
           ],
-          "dedupe_key": "AMD:price_drop:3282926ee453ea4b",
+          "dedupe_key": "AMD:price_drop:44385f7c7670a8c0",
           "technical_score": 73.0,
           "rsi14": 56.25,
           "pct_vs_ema20": 2.81,
@@ -950,7 +975,7 @@
         "status": "new",
         "label_th": "เพิ่มเข้ามาวันนี้",
         "previous_priority": null,
-        "first_seen_at": "2026-12-22T23:04:12+00:00",
+        "first_seen_at": "2026-12-23T05:57:38+00:00",
         "active_days": 0
       },
       "impact": {
@@ -966,14 +991,62 @@
     }
   ],
   "changes_summary": {
-    "new": 5,
+    "new": 6,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 2,
+    "ongoing": 1,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "technical:MP:price-move:2026-12-22",
+      "ticker": "MP",
+      "event_subtype": "price_move",
+      "priority": "Critical",
+      "resolved_at": "2026-12-23T05:57:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:ASTS:price-drop:2026-12-22",
+      "ticker": "ASTS",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-23T05:57:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:CIFR:price-drop:2026-12-22",
+      "ticker": "CIFR",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-23T05:57:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:IONQ:price-drop:2026-12-22",
+      "ticker": "IONQ",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-23T05:57:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:IREN:price-drop:2026-12-22",
+      "ticker": "IREN",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-23T05:57:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:AMD:price-drop:2026-12-22",
+      "ticker": "AMD",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-23T05:57:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "company_ir:BEAM:5a414bb504f19c2a",
       "ticker": "BEAM",
@@ -1004,54 +1077,6 @@
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-22T23:04:12+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TEM:price-move:2026-12-22",
-      "ticker": "TEM",
-      "event_subtype": "price_move",
-      "priority": "Risk",
-      "resolved_at": "2026-12-22T23:04:12+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:ASTS:price-move:2026-12-21",
-      "ticker": "ASTS",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-12-22T06:42:54+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TMC:price-drop:2026-12-21",
-      "ticker": "TMC",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-22T06:42:54+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:CIFR:price-drop:2026-12-21",
-      "ticker": "CIFR",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-22T06:42:54+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:NBIS:price-drop:2026-12-21",
-      "ticker": "NBIS",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-22T06:42:54+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TEM:price-move:2026-12-21",
-      "ticker": "TEM",
-      "event_subtype": "price_move",
-      "priority": "Risk",
-      "resolved_at": "2026-12-22T06:42:54+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
   ],
