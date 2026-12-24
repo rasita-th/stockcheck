@@ -122,9 +122,9 @@
         "published_at": "2026-12-20T21:32:45+00:00",
         "domain": "ir.t1energy.com"
       },
-      "price": 0.5592,
-      "day_change_pct": -1.5493,
-      "relative_volume": 2.36,
+      "price": 0.5056,
+      "day_change_pct": -9.3835,
+      "relative_volume": 0.17,
       "trigger_level": null,
       "events": [
         {
@@ -233,9 +233,9 @@
       },
       "impact": {
         "baseline_price": 0.7377,
-        "current_price": 0.5592,
-        "change_pct": -24.2,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 24.2%"
+        "current_price": 0.5056,
+        "change_pct": -31.46,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 31.5%"
       },
       "personal_priority_score": 113,
       "personalization_reasons": [
@@ -265,9 +265,9 @@
         "published_at": "2026-12-20T21:32:45+00:00",
         "domain": "investors.beamtx.com"
       },
-      "price": 26.23,
-      "day_change_pct": 0.191,
-      "relative_volume": 0.63,
+      "price": 26.36,
+      "day_change_pct": 0.4956,
+      "relative_volume": 0.03,
       "trigger_level": null,
       "events": [
         {
@@ -333,9 +333,9 @@
       },
       "impact": {
         "baseline_price": 26.23,
-        "current_price": 26.23,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+        "current_price": 26.36,
+        "change_pct": 0.5,
+        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 0.5%"
       },
       "personal_priority_score": 77,
       "personalization_reasons": [
@@ -425,18 +425,117 @@
   "technical_summary": {
     "risk": 0,
     "setup": 0,
-    "total": 5
+    "total": 2
   },
   "technical_watch": [
+    {
+      "ticker": "RR",
+      "name": "Richtech Robotics Inc.",
+      "portfolio_status": "holding",
+      "role": "Robotics",
+      "priority": "Critical",
+      "priority_score": 99,
+      "why_today": [
+        "The stock moved +11.0% today."
+      ],
+      "event_type": "technical",
+      "event_subtype": "price_move",
+      "event_time": "2026-12-24T10:14:39.866528+00:00",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": ""
+      },
+      "price": 0.7316,
+      "day_change_pct": 11.0208,
+      "relative_volume": 0.14,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:RR:price-move:2026-12-24",
+          "ticker": "RR",
+          "event_type": "technical",
+          "event_subtype": "price_move",
+          "headline": "Price +11.0%",
+          "summary": "A large daily price move requires context from filings, earnings or other company events.",
+          "why_today": "The stock moved +11.0% today.",
+          "materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-24T10:14:39.866528+00:00",
+          "detected_at": "2026-12-24T10:14:39.866533+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": ""
+          },
+          "priority_score": 99,
+          "priority": "Critical",
+          "attention_policy_decision": "allow_internal_only",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": ""
+            }
+          ],
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:RR:price-move:2026-12-24"
+          ],
+          "technical_score": 53.0,
+          "rsi14": 52.78,
+          "pct_vs_ema20": 10.85,
+          "pct_vs_ema200": -57.95,
+          "volume_ratio20": 0.14,
+          "technical_signal": "AVOID / Turnaround only",
+          "technical_metrics_source": "canonical_technical_snapshot"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RR/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "high",
+      "primary_trigger": "price_move",
+      "signals": [
+        "The stock moved +11.0% today."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-24T10:17:01+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 0.6589,
+        "current_price": 0.7316,
+        "change_pct": 11.03,
+        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 11.0%"
+      },
+      "personal_priority_score": 107,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
+    },
     {
       "ticker": "EOSE",
       "name": "Eos Energy Enterprises, Inc.",
       "portfolio_status": "holding",
       "role": "Energy storage",
-      "priority": "Critical",
-      "priority_score": 99,
+      "priority": "Risk",
+      "priority_score": 75,
       "why_today": [
-        "The stock moved +11.8% today."
+        "The stock moved +6.1% today."
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
@@ -449,9 +548,9 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 1.465,
-      "day_change_pct": 11.8321,
-      "relative_volume": 1.26,
+      "price": 1.56,
+      "day_change_pct": 6.1224,
+      "relative_volume": 0.18,
       "trigger_level": null,
       "events": [
         {
@@ -459,10 +558,10 @@
           "ticker": "EOSE",
           "event_type": "technical",
           "event_subtype": "price_move",
-          "headline": "Price +11.8%",
+          "headline": "Price +6.1%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +11.8% today.",
-          "materiality": "high",
+          "why_today": "The stock moved +6.1% today.",
+          "materiality": "medium",
           "urgency": "today",
           "event_time": "2026-12-24T10:14:39.792307+00:00",
           "detected_at": "2026-12-24T10:14:39.792312+00:00",
@@ -473,8 +572,8 @@
             "url": "data/technical.json",
             "published_at": ""
           },
-          "priority_score": 99,
-          "priority": "Critical",
+          "priority_score": 75,
+          "priority": "Risk",
           "attention_policy_decision": "allow_internal_only",
           "verification_level": "confirmed_internal",
           "verification_reason": "Derived directly from the repository's latest technical.json row.",
@@ -491,11 +590,11 @@
             "technical:EOSE:price-move:2026-12-24"
           ],
           "dedupe_key": "EOSE:price_move:5de2f90d3930799e",
-          "technical_score": 39.0,
-          "rsi14": 42.45,
-          "pct_vs_ema20": 1.03,
-          "pct_vs_ema200": -70.28,
-          "volume_ratio20": 1.26,
+          "technical_score": 43.0,
+          "rsi14": 51.63,
+          "pct_vs_ema20": 6.85,
+          "pct_vs_ema200": -67.97,
+          "volume_ratio20": 0.18,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
         }
@@ -508,7 +607,7 @@
       "severity": "high",
       "primary_trigger": "price_move",
       "signals": [
-        "The stock moved +11.8% today."
+        "The stock moved +6.1% today."
       ],
       "change": {
         "status": "new",
@@ -519,409 +618,9 @@
       },
       "impact": {
         "baseline_price": 1.465,
-        "current_price": 1.465,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "PSIX",
-      "name": "Power Solutions International, Inc.",
-      "portfolio_status": "holding",
-      "role": "Industrial power",
-      "priority": "Critical",
-      "priority_score": 99,
-      "why_today": [
-        "The stock moved +13.0% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_move",
-      "event_time": "2026-12-24T10:14:39.817142+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 39.005,
-      "day_change_pct": 12.9925,
-      "relative_volume": 0.45,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:PSIX:price-move:2026-12-24",
-          "ticker": "PSIX",
-          "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +13.0%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +13.0% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-12-24T10:14:39.817142+00:00",
-          "detected_at": "2026-12-24T10:14:39.817147+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
-          "priority": "Critical",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:PSIX:price-move:2026-12-24"
-          ],
-          "dedupe_key": "PSIX:price_move:a0a31ab15e86b516",
-          "technical_score": 38.0,
-          "rsi14": 46.45,
-          "pct_vs_ema20": 10.43,
-          "pct_vs_ema200": -18.94,
-          "volume_ratio20": 0.45,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-PSIX/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_move",
-      "signals": [
-        "The stock moved +13.0% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-24T10:17:01+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 39.005,
-        "current_price": 39.005,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "ASTS",
-      "name": "AST SpaceMobile, Inc.",
-      "portfolio_status": "holding",
-      "role": "Space communications",
-      "priority": "Risk",
-      "priority_score": 75,
-      "why_today": [
-        "The stock moved -5.2% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_drop",
-      "event_time": "2026-12-24T10:14:39.683313+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 28.565,
-      "day_change_pct": -5.1627,
-      "relative_volume": 1.13,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:ASTS:price-drop:2026-12-24",
-          "ticker": "ASTS",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -5.2%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -5.2% today.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-24T10:14:39.683313+00:00",
-          "detected_at": "2026-12-24T10:14:39.683318+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 75,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:ASTS:price-drop:2026-12-24"
-          ],
-          "dedupe_key": "ASTS:price_drop:f79a96805b5e5412",
-          "technical_score": 52.0,
-          "rsi14": 52.46,
-          "pct_vs_ema20": 2.38,
-          "pct_vs_ema200": -53.43,
-          "volume_ratio20": 1.13,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-ASTS/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_drop",
-      "signals": [
-        "The stock moved -5.2% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-24T10:17:01+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 28.565,
-        "current_price": 28.565,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 83,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "RR",
-      "name": "Richtech Robotics Inc.",
-      "portfolio_status": "holding",
-      "role": "Robotics",
-      "priority": "Risk",
-      "priority_score": 75,
-      "why_today": [
-        "The stock moved -5.6% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_drop",
-      "event_time": "2026-12-24T10:14:39.866528+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 0.6589,
-      "day_change_pct": -5.6017,
-      "relative_volume": 0.98,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:RR:price-drop:2026-12-24",
-          "ticker": "RR",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -5.6%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -5.6% today.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-24T10:14:39.866528+00:00",
-          "detected_at": "2026-12-24T10:14:39.866533+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 75,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:RR:price-drop:2026-12-24"
-          ],
-          "dedupe_key": "RR:price_drop:5203ac69a9839ede",
-          "technical_score": 33.0,
-          "rsi14": 50.15,
-          "pct_vs_ema20": -0.17,
-          "pct_vs_ema200": -62.56,
-          "volume_ratio20": 0.98,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RR/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_drop",
-      "signals": [
-        "The stock moved -5.6% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-24T10:17:01+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 0.6589,
-        "current_price": 0.6589,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 83,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "UUUU",
-      "name": "Energy Fuels Inc.",
-      "portfolio_status": "holding",
-      "role": "Uranium and rare earths",
-      "priority": "Risk",
-      "priority_score": 75,
-      "why_today": [
-        "The stock moved +7.2% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_move",
-      "event_time": "2026-12-24T10:14:39.808847+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 6.53,
-      "day_change_pct": 7.225,
-      "relative_volume": 1.91,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:UUUU:price-move:2026-12-24",
-          "ticker": "UUUU",
-          "event_type": "technical",
-          "event_subtype": "price_move",
-          "headline": "Price +7.2%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +7.2% today.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-24T10:14:39.808847+00:00",
-          "detected_at": "2026-12-24T10:14:39.808852+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 75,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:UUUU:price-move:2026-12-24"
-          ],
-          "dedupe_key": "UUUU:price_move:ae88ebfcfe384423",
-          "technical_score": 50.0,
-          "rsi14": 51.37,
-          "pct_vs_ema20": 12.59,
-          "pct_vs_ema200": -49.22,
-          "volume_ratio20": 1.91,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/AMEX-UUUU/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_move",
-      "signals": [
-        "The stock moved +7.2% today."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-24T10:17:01+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 6.53,
-        "current_price": 6.53,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+        "current_price": 1.56,
+        "change_pct": 6.48,
+        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 6.5%"
       },
       "personal_priority_score": 83,
       "personalization_reasons": [
