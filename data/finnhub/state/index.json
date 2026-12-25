@@ -1282,76 +1282,6 @@
   },
   "runs": [
     {
-      "calendar": {
-        "calls_used": 1,
-        "error": "HTTPSConnectionPool(host='api.finnhub.io', port=443): Read timed out. (read timeout=10)",
-        "error_type": "timeout",
-        "status": "error"
-      },
-      "completed_at": "2026-12-21T15:03:03+00:00",
-      "events": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "company_earnings",
-          "sec_filings"
-        ],
-        "errors": [
-          {
-            "endpoint": "company_earnings",
-            "message": "HTTPSConnectionPool(host='api.finnhub.io', port=443): Read timed out. (read timeout=10)",
-            "ticker": "ALNY",
-            "type": "timeout"
-          }
-        ],
-        "missing_key": false,
-        "refreshed": {
-          "company_earnings": [
-            "AMAT",
-            "AMD",
-            "AMGN",
-            "AMPH",
-            "AMSC",
-            "AMZN",
-            "ANET",
-            "APLD",
-            "APP",
-            "ARKF",
-            "ARKG",
-            "ARKK",
-            "ARKQ",
-            "ARKW",
-            "ARKX",
-            "ARM",
-            "ASML",
-            "ASTS",
-            "AVAV"
-          ],
-          "sec_filings": [
-            "UUUU",
-            "PSIX",
-            "CIFR",
-            "RXRX",
-            "JEPQ",
-            "SYM",
-            "TMC",
-            "OSCR",
-            "COPX",
-            "RR",
-            "ZETA",
-            "OPEN",
-            "COST",
-            "BEAM",
-            "NOW",
-            "TE"
-          ]
-        },
-        "role": "events"
-      },
-      "mode": "events",
-      "started_at": "2026-12-21T15:01:49+00:00",
-      "universe_count": 306
-    },
-    {
       "analyst": {
         "calls_used": 36,
         "enabled_endpoints": [
@@ -2527,9 +2457,72 @@
       "mode": "analyst",
       "started_at": "2026-12-25T06:56:33+00:00",
       "universe_count": 306
+    },
+    {
+      "calendar": {
+        "calls_used": 1,
+        "row_count": 962,
+        "status": "ok"
+      },
+      "completed_at": "2026-12-25T10:23:26+00:00",
+      "events": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "company_earnings",
+          "sec_filings"
+        ],
+        "errors": [],
+        "missing_key": false,
+        "refreshed": {
+          "company_earnings": [
+            "PRME",
+            "PRNT",
+            "PSIX",
+            "PUMP",
+            "PWR",
+            "PYPL",
+            "QCOM",
+            "QQQI",
+            "RACE",
+            "RBLX",
+            "RBRK",
+            "RDW",
+            "REGN",
+            "RGNX",
+            "RIOT",
+            "RKLB",
+            "ROKU",
+            "ROP",
+            "ROST",
+            "RR"
+          ],
+          "sec_filings": [
+            "COPX",
+            "RR",
+            "ZETA",
+            "OPEN",
+            "COST",
+            "BEAM",
+            "NOW",
+            "TE",
+            "NASA",
+            "INDI",
+            "RKLB",
+            "AMZN",
+            "HOOD",
+            "NVDA",
+            "IREN",
+            "ASTS"
+          ]
+        },
+        "role": "events"
+      },
+      "mode": "events",
+      "started_at": "2026-12-25T10:22:39+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-25T06:57:19+00:00"
+  "updated_at": "2026-12-25T10:23:27+00:00"
 }
