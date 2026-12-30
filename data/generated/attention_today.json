@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-30T06:14:19+00:00",
+  "updated_at": "2026-12-30T14:16:11+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
@@ -10,7 +10,7 @@
   "summary": {
     "Critical": 0,
     "Risk": 0,
-    "Action": 1,
+    "Action": 0,
     "Watch": 0,
     "Developing": 0
   },
@@ -64,15 +64,15 @@
       "status": "partial",
       "source": "Verified company IR discovery",
       "checked": 10,
-      "accepted_events": 0
+      "accepted_events": 1
     },
     "ir": {
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 6,
+      "ok": 8,
       "partial": 0,
-      "errors": 4,
+      "errors": 2,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -81,12 +81,12 @@
       }
     },
     "gdelt": {
-      "status": "optional_unavailable",
+      "status": "partial",
       "source": "GDELT DOC 2.0",
       "role": "discovery_only",
       "checked": 10,
-      "ok": 0,
-      "unavailable": 10,
+      "ok": 1,
+      "unavailable": 9,
       "note": "Optional secondary discovery does not downgrade verified-source coverage."
     },
     "regulators": {
@@ -99,117 +99,7 @@
       "accepted_events": 0
     }
   },
-  "items": [
-    {
-      "ticker": "BMNR",
-      "name": "BitMine Immersion Technologies, Inc.",
-      "portfolio_status": "holding",
-      "role": "Digital assets",
-      "priority": "Action",
-      "priority_score": 64,
-      "why_today": [
-        "A current report was filed and requires item-level review."
-      ],
-      "event_type": "sec_filing",
-      "event_subtype": "current_report",
-      "event_time": "2026-12-28T08:45:19-05:00",
-      "verification_status": "confirmed",
-      "source_status": "primary",
-      "source": {
-        "type": "sec",
-        "quality": "primary",
-        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/form8-k.htm",
-        "published_at": "2026-12-28T08:45:19-05:00",
-        "form": "8-K",
-        "items": "",
-        "accession_number": "0001493152-26-058342",
-        "report_date": "",
-        "discovered_via": "finnhub_sec_index"
-      },
-      "price": 12.755,
-      "day_change_pct": -4.0256,
-      "relative_volume": 0.65,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "sec:BMNR:0001493152-26-058342",
-          "ticker": "BMNR",
-          "event_type": "sec_filing",
-          "event_subtype": "current_report",
-          "headline": "New 8-K current report",
-          "summary": "A current report was filed and requires item-level review.",
-          "why_today": "A current report was filed and requires item-level review.",
-          "materiality": "low",
-          "urgency": "today",
-          "event_time": "2026-12-28T08:45:19-05:00",
-          "detected_at": "2026-12-30T06:12:13.737568+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "sec",
-            "quality": "primary",
-            "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/form8-k.htm",
-            "published_at": "2026-12-28T08:45:19-05:00",
-            "form": "8-K",
-            "items": "",
-            "accession_number": "0001493152-26-058342",
-            "report_date": "",
-            "discovered_via": "finnhub_sec_index"
-          },
-          "priority_score": 64,
-          "priority": "Action",
-          "attention_policy_decision": "allow",
-          "verification_level": "confirmed_primary",
-          "verification_reason": "Matched a configured primary source.",
-          "source_chain": [
-            {
-              "type": "sec",
-              "quality": "primary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/form8-k.htm",
-              "published_at": "2026-12-28T08:45:19-05:00",
-              "form": "8-K",
-              "items": "",
-              "accession_number": "0001493152-26-058342",
-              "report_date": "",
-              "discovered_via": "finnhub_sec_index"
-            }
-          ],
-          "secondary_source_count": 0,
-          "related_event_ids": [
-            "sec:BMNR:0001493152-26-058342"
-          ],
-          "dedupe_key": "BMNR:current_report:03bd7ca62c16c33b"
-        }
-      ],
-      "actions": {
-        "primary_source": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/form8-k.htm",
-        "tradingview": "https://www.tradingview.com/symbols/AMEX-BMNR/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "medium",
-      "primary_trigger": "current_report",
-      "signals": [
-        "A current report was filed and requires item-level review."
-      ],
-      "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
-        "first_seen_at": "2026-12-30T06:14:19+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 12.755,
-        "current_price": 12.755,
-        "change_pct": 0.0,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 78,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8",
-        "sec_filing +6"
-      ]
-    }
-  ],
+  "items": [],
   "errors": [
     {
       "source": "sec",
@@ -218,22 +108,12 @@
     },
     {
       "source": "ir",
-      "ticker": "BEAM",
+      "ticker": "TSLA",
       "message": "Configured IR sources were unavailable"
     },
     {
       "source": "ir",
-      "ticker": "TE",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "RKLB",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "HOOD",
+      "ticker": "TEM",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -248,8 +128,8 @@
     "news_policy": "GDELT is discovery-only; unverified reports are capped at Watch",
     "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
     "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
-    "newly_discovered_event_count": 0,
-    "active_discovered_event_count": 5,
+    "newly_discovered_event_count": 1,
+    "active_discovered_event_count": 6,
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
     "technical_fill_count": 1,
@@ -295,8 +175,8 @@
   },
   "technical_summary": {
     "risk": 0,
-    "setup": 0,
-    "total": 6
+    "setup": 1,
+    "total": 7
   },
   "technical_watch": [
     {
@@ -311,7 +191,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-30T06:12:13.777226+00:00",
+      "event_time": "2026-12-30T14:13:52.970477+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -335,8 +215,8 @@
           "why_today": "The stock moved +8.5% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-30T06:12:13.777226+00:00",
-          "detected_at": "2026-12-30T06:12:13.777232+00:00",
+          "event_time": "2026-12-30T14:13:52.970477+00:00",
+          "detected_at": "2026-12-30T14:13:52.970482+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -382,9 +262,9 @@
         "The stock moved +8.5% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
         "first_seen_at": "2026-12-30T06:14:19+00:00",
         "active_days": 0
       },
@@ -411,7 +291,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-30T06:12:13.977796+00:00",
+      "event_time": "2026-12-30T14:13:53.122201+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -435,8 +315,8 @@
           "why_today": "The stock moved +10.0% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-30T06:12:13.977796+00:00",
-          "detected_at": "2026-12-30T06:12:13.977801+00:00",
+          "event_time": "2026-12-30T14:13:53.122201+00:00",
+          "detected_at": "2026-12-30T14:13:53.122205+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -482,9 +362,9 @@
         "The stock moved +10.0% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Critical",
         "first_seen_at": "2026-12-30T06:14:19+00:00",
         "active_days": 0
       },
@@ -511,7 +391,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-30T06:12:13.868541+00:00",
+      "event_time": "2026-12-30T14:13:53.039105+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -535,8 +415,8 @@
           "why_today": "The stock moved -5.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-30T06:12:13.868541+00:00",
-          "detected_at": "2026-12-30T06:12:13.868548+00:00",
+          "event_time": "2026-12-30T14:13:53.039105+00:00",
+          "detected_at": "2026-12-30T14:13:53.039109+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -582,9 +462,9 @@
         "The stock moved -5.8% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-30T06:14:19+00:00",
         "active_days": 0
       },
@@ -611,7 +491,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-30T06:12:13.878752+00:00",
+      "event_time": "2026-12-30T14:13:53.046786+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -635,8 +515,8 @@
           "why_today": "The stock moved +5.6% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-30T06:12:13.878752+00:00",
-          "detected_at": "2026-12-30T06:12:13.878759+00:00",
+          "event_time": "2026-12-30T14:13:53.046786+00:00",
+          "detected_at": "2026-12-30T14:13:53.046790+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -682,9 +562,9 @@
         "The stock moved +5.6% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-30T06:14:19+00:00",
         "active_days": 0
       },
@@ -711,7 +591,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-30T06:12:13.898604+00:00",
+      "event_time": "2026-12-30T14:13:53.061877+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -735,8 +615,8 @@
           "why_today": "The stock moved -6.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-30T06:12:13.898604+00:00",
-          "detected_at": "2026-12-30T06:12:13.898610+00:00",
+          "event_time": "2026-12-30T14:13:53.061877+00:00",
+          "detected_at": "2026-12-30T14:13:53.061881+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -782,9 +662,9 @@
         "The stock moved -6.8% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-30T06:14:19+00:00",
         "active_days": 0
       },
@@ -811,7 +691,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-30T06:12:13.848423+00:00",
+      "event_time": "2026-12-30T14:13:53.023131+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -835,8 +715,8 @@
           "why_today": "The stock moved -6.3% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-30T06:12:13.848423+00:00",
-          "detected_at": "2026-12-30T06:12:13.848430+00:00",
+          "event_time": "2026-12-30T14:13:53.023131+00:00",
+          "detected_at": "2026-12-30T14:13:53.023136+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -882,9 +762,9 @@
         "The stock moved -6.3% today."
       ],
       "change": {
-        "status": "new",
-        "label_th": "เพิ่มเข้ามาวันนี้",
-        "previous_priority": null,
+        "status": "ongoing",
+        "label_th": "ยังต้องติดตามต่อ",
+        "previous_priority": "Risk",
         "first_seen_at": "2026-12-30T06:14:19+00:00",
         "active_days": 0
       },
@@ -898,17 +778,125 @@
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "portfolio_status": "holding",
+      "role": "Core growth",
+      "priority": "Watch",
+      "priority_score": 48,
+      "why_today": [
+        "Latest technical scan dated 2026-12-29: score 93/100, BUY ZONE / Trend Confirmed, RSI 63.5, +4.2% vs EMA20, +10.1% vs EMA200, volume 0.54x 20-day average."
+      ],
+      "event_type": "technical",
+      "event_subtype": "technical_setup",
+      "event_time": "2026-12-29",
+      "verification_status": "confirmed",
+      "source_status": "internal",
+      "source": {
+        "type": "technical_json",
+        "quality": "internal",
+        "url": "data/technical.json",
+        "published_at": "2026-12-29"
+      },
+      "price": 274.01,
+      "day_change_pct": -0.0109,
+      "relative_volume": 0.54,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "technical:AMZN:technical_setup:2026-12-29",
+          "ticker": "AMZN",
+          "event_type": "technical",
+          "event_subtype": "technical_setup",
+          "headline": "Latest technical scan · 93/100",
+          "summary": "Technical context from the latest market scan; this is not a recommendation.",
+          "why_today": "Latest technical scan dated 2026-12-29: score 93/100, BUY ZONE / Trend Confirmed, RSI 63.5, +4.2% vs EMA20, +10.1% vs EMA200, volume 0.54x 20-day average.",
+          "materiality": "medium",
+          "urgency": "developing",
+          "event_time": "2026-12-29",
+          "detected_at": "2026-12-30T14:16:11+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_internal",
+          "verification_reason": "Derived directly from the repository's latest technical.json row.",
+          "source": {
+            "type": "technical_json",
+            "quality": "internal",
+            "url": "data/technical.json",
+            "published_at": "2026-12-29"
+          },
+          "source_chain": [
+            {
+              "type": "technical_json",
+              "quality": "internal",
+              "url": "data/technical.json",
+              "published_at": "2026-12-29"
+            }
+          ],
+          "technical_score": 93.0,
+          "technical_signal": "BUY ZONE / Trend Confirmed",
+          "scan_age_days": 1,
+          "rsi14": 63.48,
+          "pct_vs_ema20": 4.25,
+          "pct_vs_ema200": 10.09,
+          "volume_ratio20": 0.54,
+          "secondary_source_count": 1,
+          "related_event_ids": [
+            "technical:AMZN:technical_setup:2026-12-29"
+          ],
+          "dedupe_key": "AMZN:technical_setup:5723e4a9fff862a7",
+          "priority_score": 48,
+          "priority": "Watch"
+        }
+      ],
+      "actions": {
+        "primary_source": "data/technical.json",
+        "company_ir": "https://ir.aboutamazon.com/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-AMZN/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "medium",
+      "primary_trigger": "technical_setup",
+      "signals": [
+        "Latest technical scan dated 2026-12-29: score 93/100, BUY ZONE / Trend Confirmed, RSI 63.5, +4.2% vs EMA20, +10.1% vs EMA200, volume 0.54x 20-day average."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-30T14:16:11+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 274.01,
+        "current_price": 274.01,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 56,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8"
+      ]
     }
   ],
   "changes_summary": {
-    "new": 7,
+    "new": 1,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 0,
+    "ongoing": 6,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "sec:BMNR:0001493152-26-058342",
+      "ticker": "BMNR",
+      "event_subtype": "current_report",
+      "priority": "Action",
+      "resolved_at": "2026-12-30T14:16:11+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:IONQ:price-move:2026-12-29",
       "ticker": "IONQ",
@@ -978,14 +966,6 @@
       "ticker": "TMC",
       "event_subtype": "price_move",
       "priority": "Critical",
-      "resolved_at": "2026-12-29T23:34:26+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:RR:price-drop:2026-12-29",
-      "ticker": "RR",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
       "resolved_at": "2026-12-29T23:34:26+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
