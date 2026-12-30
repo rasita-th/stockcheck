@@ -1282,67 +1282,6 @@
   },
   "runs": [
     {
-      "analyst": {
-        "calls_used": 36,
-        "enabled_endpoints": [
-          "recommendation_trends",
-          "company_profile",
-          "basic_financials"
-        ],
-        "errors": [],
-        "missing_key": false,
-        "refreshed": {
-          "basic_financials": [
-            "TE",
-            "TEM",
-            "TER",
-            "TGT",
-            "TMC",
-            "TMDX",
-            "TMUS",
-            "TOST"
-          ],
-          "company_profile": [
-            "ADBE",
-            "ADI",
-            "ADP",
-            "ADSK"
-          ],
-          "recommendation_trends": [
-            "NOW",
-            "NTLA",
-            "NTRA",
-            "NU",
-            "NVDA",
-            "NVTS",
-            "NXPI",
-            "ODFL",
-            "OKLO",
-            "ONDS",
-            "OPEN",
-            "ORCL",
-            "ORLY",
-            "OSCR",
-            "OSS",
-            "PACB",
-            "PANW",
-            "PATH",
-            "PAYX",
-            "PCAR",
-            "PDD",
-            "PEP",
-            "PERI",
-            "PINS"
-          ]
-        },
-        "role": "analyst"
-      },
-      "completed_at": "2026-12-26T22:25:23+00:00",
-      "mode": "analyst",
-      "started_at": "2026-12-26T22:24:35+00:00",
-      "universe_count": 306
-    },
-    {
       "calendar": {
         "calls_used": 1,
         "row_count": 936,
@@ -2520,9 +2459,72 @@
       "mode": "analyst",
       "started_at": "2026-12-30T19:53:40+00:00",
       "universe_count": 306
+    },
+    {
+      "calendar": {
+        "calls_used": 1,
+        "row_count": 1310,
+        "status": "ok"
+      },
+      "completed_at": "2026-12-30T21:19:18+00:00",
+      "events": {
+        "calls_used": 36,
+        "enabled_endpoints": [
+          "company_earnings",
+          "sec_filings"
+        ],
+        "errors": [],
+        "missing_key": false,
+        "refreshed": {
+          "company_earnings": [
+            "PEP",
+            "PERI",
+            "PINS",
+            "PL",
+            "PLTR",
+            "PRCT",
+            "PRME",
+            "PRNT",
+            "PSIX",
+            "PUMP",
+            "PWR",
+            "PYPL",
+            "QCOM",
+            "QQQI",
+            "RACE",
+            "RBLX",
+            "RBRK",
+            "RDW",
+            "REGN",
+            "RGNX"
+          ],
+          "sec_filings": [
+            "HOOD",
+            "NVDA",
+            "IREN",
+            "ASTS",
+            "OKLO",
+            "TSLA",
+            "GOOGL",
+            "BMNR",
+            "NBIS",
+            "TEM",
+            "MP",
+            "IONQ",
+            "AMD",
+            "ORCL",
+            "EQT",
+            "TMDX"
+          ]
+        },
+        "role": "events"
+      },
+      "mode": "events",
+      "started_at": "2026-12-30T21:18:31+00:00",
+      "universe_count": 306
     }
   ],
   "schema_version": "2.0.0",
   "state_schema_version": "1.0.0",
-  "updated_at": "2026-12-30T19:54:29+00:00"
+  "updated_at": "2026-12-30T21:19:19+00:00"
 }
