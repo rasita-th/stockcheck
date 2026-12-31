@@ -123,8 +123,8 @@
         "published_at": "2026-12-31T10:45:03+00:00",
         "domain": "investors.rocketlabcorp.com"
       },
-      "price": 51.605,
-      "day_change_pct": -3.4699,
+      "price": 51.93,
+      "day_change_pct": -2.862,
       "relative_volume": 0.63,
       "trigger_level": null,
       "events": [
@@ -379,9 +379,9 @@
       },
       "impact": {
         "baseline_price": 53.41,
-        "current_price": 51.605,
-        "change_pct": -3.38,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 3.4%"
+        "current_price": 51.93,
+        "change_pct": -2.77,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 2.8%"
       },
       "personal_priority_score": 110,
       "personalization_reasons": [
@@ -471,7 +471,7 @@
   "technical_summary": {
     "risk": 1,
     "setup": 0,
-    "total": 5
+    "total": 4
   },
   "technical_watch": [
     {
@@ -482,7 +482,7 @@
       "priority": "Critical",
       "priority_score": 99,
       "why_today": [
-        "The stock moved +10.8% today."
+        "The stock moved +10.2% today."
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
@@ -495,8 +495,8 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 1.7388,
-      "day_change_pct": 10.7516,
+      "price": 1.73,
+      "day_change_pct": 10.1911,
       "relative_volume": 1.03,
       "trigger_level": null,
       "events": [
@@ -505,9 +505,9 @@
           "ticker": "INDI",
           "event_type": "technical",
           "event_subtype": "price_move",
-          "headline": "Price +10.8%",
+          "headline": "Price +10.2%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved +10.8% today.",
+          "why_today": "The stock moved +10.2% today.",
           "materiality": "high",
           "urgency": "today",
           "event_time": "2026-12-31T19:49:48.800406+00:00",
@@ -539,8 +539,8 @@
           "dedupe_key": "INDI:price_move:43a3c5706ec98955",
           "technical_score": 47.0,
           "rsi14": 52.76,
-          "pct_vs_ema20": 5.38,
-          "pct_vs_ema200": -39.41,
+          "pct_vs_ema20": 4.85,
+          "pct_vs_ema200": -39.72,
           "volume_ratio20": 1.03,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
@@ -554,7 +554,7 @@
       "severity": "high",
       "primary_trigger": "price_move",
       "signals": [
-        "The stock moved +10.8% today."
+        "The stock moved +10.2% today."
       ],
       "change": {
         "status": "new",
@@ -565,109 +565,9 @@
       },
       "impact": {
         "baseline_price": 1.655,
-        "current_price": 1.7388,
-        "change_pct": 5.06,
-        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 5.1%"
-      },
-      "personal_priority_score": 107,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
-    },
-    {
-      "ticker": "TE",
-      "name": "T1 Energy Inc.",
-      "portfolio_status": "holding",
-      "role": "Energy technology",
-      "priority": "Risk",
-      "priority_score": 99,
-      "why_today": [
-        "The stock moved -8.4% today."
-      ],
-      "event_type": "technical",
-      "event_subtype": "price_drop",
-      "event_time": "2026-12-31T19:49:48.790616+00:00",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": ""
-      },
-      "price": 0.5072,
-      "day_change_pct": -8.4477,
-      "relative_volume": 1.12,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:TE:price-drop:2026-12-31",
-          "ticker": "TE",
-          "event_type": "technical",
-          "event_subtype": "price_drop",
-          "headline": "Price -8.4%",
-          "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -8.4% today.",
-          "materiality": "high",
-          "urgency": "today",
-          "event_time": "2026-12-31T19:49:48.790616+00:00",
-          "detected_at": "2026-12-31T19:49:48.790624+00:00",
-          "verification_status": "confirmed",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": ""
-          },
-          "priority_score": 99,
-          "priority": "Risk",
-          "attention_policy_decision": "allow_internal_only",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": ""
-            }
-          ],
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:TE:price-drop:2026-12-31"
-          ],
-          "dedupe_key": "TE:price_drop:9bb194ef04687409",
-          "technical_score": 13.0,
-          "rsi14": 25.79,
-          "pct_vs_ema20": -41.02,
-          "pct_vs_ema200": -88.34,
-          "volume_ratio20": 1.12,
-          "technical_signal": "AVOID / Turnaround only",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NYSE-TE/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "high",
-      "primary_trigger": "price_drop",
-      "signals": [
-        "The stock moved -8.4% today."
-      ],
-      "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-31T10:47:13+00:00",
-        "active_days": 0
-      },
-      "impact": {
-        "baseline_price": 0.5551,
-        "current_price": 0.5072,
-        "change_pct": -8.63,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 8.6%"
+        "current_price": 1.73,
+        "change_pct": 4.53,
+        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 4.5%"
       },
       "personal_priority_score": 107,
       "personalization_reasons": [
@@ -695,8 +595,8 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 62.885,
-      "day_change_pct": 7.3123,
+      "price": 62.865,
+      "day_change_pct": 7.2782,
       "relative_volume": 2.42,
       "trigger_level": null,
       "events": [
@@ -739,8 +639,8 @@
           "dedupe_key": "COPX:price_move:e7deff31c0161a86",
           "technical_score": 50.0,
           "rsi14": 51.48,
-          "pct_vs_ema20": 2.35,
-          "pct_vs_ema200": -17.4,
+          "pct_vs_ema20": 2.32,
+          "pct_vs_ema200": -17.42,
           "volume_ratio20": 2.42,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
@@ -765,8 +665,8 @@
       },
       "impact": {
         "baseline_price": 63.05,
-        "current_price": 62.885,
-        "change_pct": -0.26,
+        "current_price": 62.865,
+        "change_pct": -0.29,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 83,
@@ -775,18 +675,18 @@
       ]
     },
     {
-      "ticker": "EOSE",
-      "name": "Eos Energy Enterprises, Inc.",
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
       "portfolio_status": "holding",
-      "role": "Energy storage",
+      "role": "Energy technology",
       "priority": "Risk",
       "priority_score": 75,
       "why_today": [
-        "The stock moved -5.1% today."
+        "The stock moved -7.7% today."
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-31T19:49:48.650532+00:00",
+      "event_time": "2026-12-31T19:49:48.790616+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -795,23 +695,23 @@
         "url": "data/technical.json",
         "published_at": ""
       },
-      "price": 1.5853,
-      "day_change_pct": -5.0719,
-      "relative_volume": 1.09,
+      "price": 0.5112,
+      "day_change_pct": -7.7256,
+      "relative_volume": 1.12,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:EOSE:price-drop:2026-12-31",
-          "ticker": "EOSE",
+          "event_id": "technical:TE:price-drop:2026-12-31",
+          "ticker": "TE",
           "event_type": "technical",
           "event_subtype": "price_drop",
-          "headline": "Price -5.1%",
+          "headline": "Price -7.7%",
           "summary": "A large daily price move requires context from filings, earnings or other company events.",
-          "why_today": "The stock moved -5.1% today.",
+          "why_today": "The stock moved -7.7% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-31T19:49:48.650532+00:00",
-          "detected_at": "2026-12-31T19:49:48.650539+00:00",
+          "event_time": "2026-12-31T19:49:48.790616+00:00",
+          "detected_at": "2026-12-31T19:49:48.790624+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -834,27 +734,27 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:EOSE:price-drop:2026-12-31"
+            "technical:TE:price-drop:2026-12-31"
           ],
-          "dedupe_key": "EOSE:price_drop:a6aaaebe9d9cd05b",
-          "technical_score": 47.0,
-          "rsi14": 50.31,
-          "pct_vs_ema20": 2.28,
-          "pct_vs_ema200": -66.63,
-          "volume_ratio20": 1.09,
+          "dedupe_key": "TE:price_drop:9bb194ef04687409",
+          "technical_score": 13.0,
+          "rsi14": 25.79,
+          "pct_vs_ema20": -40.56,
+          "pct_vs_ema200": -88.25,
+          "volume_ratio20": 1.12,
           "technical_signal": "AVOID / Turnaround only",
           "technical_metrics_source": "canonical_technical_snapshot"
         }
       ],
       "actions": {
         "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-EOSE/",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-TE/",
         "raw_data": "data/technical.json"
       },
       "severity": "high",
       "primary_trigger": "price_drop",
       "signals": [
-        "The stock moved -5.1% today."
+        "The stock moved -7.7% today."
       ],
       "change": {
         "status": "ongoing",
@@ -864,10 +764,10 @@
         "active_days": 0
       },
       "impact": {
-        "baseline_price": 1.66,
-        "current_price": 1.5853,
-        "change_pct": -4.5,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 4.5%"
+        "baseline_price": 0.5551,
+        "current_price": 0.5112,
+        "change_pct": -7.91,
+        "label_th": "ราคาหลังเริ่มติดตามปรับลง 7.9%"
       },
       "personal_priority_score": 83,
       "personalization_reasons": [
@@ -895,8 +795,8 @@
         "url": "data/technical.json",
         "published_at": "2026-12-31"
       },
-      "price": 85.38,
-      "day_change_pct": -3.1973,
+      "price": 85.91,
+      "day_change_pct": -2.5964,
       "relative_volume": 0.6,
       "trigger_level": null,
       "events": [
@@ -933,8 +833,8 @@
           "technical_signal": "AVOID / Turnaround only",
           "scan_age_days": 0,
           "rsi14": 39.51,
-          "pct_vs_ema20": -10.9,
-          "pct_vs_ema200": -42.81,
+          "pct_vs_ema20": -10.35,
+          "pct_vs_ema200": -42.46,
           "volume_ratio20": 0.6,
           "secondary_source_count": 1,
           "related_event_ids": [
@@ -965,9 +865,9 @@
       },
       "impact": {
         "baseline_price": 85.195,
-        "current_price": 85.38,
-        "change_pct": 0.22,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+        "current_price": 85.91,
+        "change_pct": 0.84,
+        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 0.8%"
       },
       "personal_priority_score": 76,
       "personalization_reasons": [
