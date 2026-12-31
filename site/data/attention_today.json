@@ -1,17 +1,17 @@
 {
   "schema_version": "2.0-p0",
-  "updated_at": "2026-12-31T01:48:22+00:00",
+  "updated_at": "2026-12-31T10:47:13+00:00",
   "market_timezone": "America/New_York",
   "display_timezone": "Asia/Bangkok",
   "stale_after_minutes": 90,
   "total_monitored": 38,
-  "total_events": 11,
+  "total_events": 17,
   "coverage_status": "partial",
   "summary": {
-    "Critical": 0,
+    "Critical": 1,
     "Risk": 0,
-    "Action": 0,
-    "Watch": 1,
+    "Action": 1,
+    "Watch": 0,
     "Developing": 0
   },
   "source_health": {
@@ -64,15 +64,15 @@
       "status": "partial",
       "source": "Verified company IR discovery",
       "checked": 10,
-      "accepted_events": 0
+      "accepted_events": 7
     },
     "ir": {
       "status": "partial",
       "source": "Company IR/RSS",
       "checked": 10,
-      "ok": 6,
+      "ok": 9,
       "partial": 0,
-      "errors": 4,
+      "errors": 1,
       "registry": {
         "applicable": 35,
         "configured": 35,
@@ -101,239 +101,401 @@
   },
   "items": [
     {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
+      "ticker": "RKLB",
+      "name": "Rocket Lab USA, Inc.",
       "portfolio_status": "holding",
-      "role": "Enterprise software",
-      "priority": "Watch",
-      "priority_score": 32,
+      "role": "Space growth",
+      "priority": "Critical",
+      "priority_score": 97,
       "why_today": [
-        "A potentially material public-news report was detected. Primary-source verification is pending."
+        "A transaction event was detected and requires source review.",
+        "A earnings reported event was detected and requires source review."
       ],
-      "event_type": "litigation",
-      "event_subtype": "litigation",
-      "event_time": "2026-12-28T00:30:00+00:00",
-      "verification_status": "unverified",
-      "source_status": "secondary",
+      "event_type": "corporate_event",
+      "event_subtype": "transaction",
+      "event_time": "2026-12-31T10:45:03+00:00",
+      "verification_status": "confirmed",
+      "source_status": "primary",
       "source": {
-        "type": "gdelt",
-        "quality": "secondary",
-        "url": "https://www.pr-inside.com/class-action-lawsuit-alert-levi-korsinsky-reminds-servicenow-inc-r5257611.htm",
-        "published_at": "2026-12-28T00:30:00+00:00",
-        "domain": "www.pr-inside.com"
+        "type": "company_ir",
+        "quality": "primary",
+        "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "published_at": "2026-12-31T10:45:03+00:00",
+        "domain": "investors.rocketlabcorp.com"
       },
-      "price": 81.0,
-      "day_change_pct": 0.9346,
-      "relative_volume": 0.66,
+      "price": 53.41,
+      "day_change_pct": -0.4844,
+      "relative_volume": 0.79,
       "trigger_level": null,
       "events": [
         {
-          "event_id": "event:NOW:7916039cceadc8e2",
-          "ticker": "NOW",
-          "event_type": "litigation",
-          "event_subtype": "litigation",
-          "headline": "Class Action Lawsuit Alert : Levi & Korsinsky Reminds ServiceNow , Inc . ...",
-          "summary": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "why_today": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "materiality": "low",
-          "reported_materiality": "medium",
-          "urgency": "developing",
-          "event_time": "2026-12-28T00:30:00+00:00",
-          "detected_at": "2026-12-28T11:18:05+00:00",
-          "verification_status": "unverified",
-          "verification_level": "unverified_report",
-          "verification_reason": "Primary source not yet located.",
+          "event_id": "company_ir:RKLB:91a3dfc60bc4cfd4",
+          "ticker": "RKLB",
+          "event_type": "corporate_event",
+          "event_subtype": "transaction",
+          "headline": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+          "summary": "A transaction event was detected and requires source review.",
+          "why_today": "A transaction event was detected and requires source review.",
+          "materiality": "high",
+          "reported_materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-31T10:45:03+00:00",
+          "detected_at": "2026-12-31T10:45:03+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
           "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: ServiceNow, Inc.",
-          "dedupe_key": "NOW:litigation:2026-12-28:a29d011c0e3d",
+          "entity_confidence_reason": "headline contains alias: Rocket Lab",
+          "dedupe_key": "RKLB:transaction:2026-12-31:fb6265735f92",
           "source": {
-            "type": "gdelt",
-            "quality": "secondary",
-            "url": "https://www.pr-inside.com/class-action-lawsuit-alert-levi-korsinsky-reminds-servicenow-inc-r5257611.htm",
-            "published_at": "2026-12-28T00:30:00+00:00",
-            "domain": "www.pr-inside.com"
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+            "published_at": "2026-12-31T10:45:03+00:00",
+            "domain": "investors.rocketlabcorp.com"
           },
           "source_chain": [
             {
-              "type": "gdelt",
-              "quality": "secondary",
-              "url": "https://www.pr-inside.com/class-action-lawsuit-alert-levi-korsinsky-reminds-servicenow-inc-r5257611.htm",
-              "published_at": "2026-12-28T00:30:00+00:00",
-              "domain": "www.pr-inside.com"
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabcorp.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "company_ir:RKLB:91a3dfc60bc4cfd4"
+          ],
+          "priority_score": 97,
+          "priority": "Critical"
+        },
+        {
+          "event_id": "company_ir:RKLB:eb1b5c7818a3fa97",
+          "ticker": "RKLB",
+          "event_type": "corporate_event",
+          "event_subtype": "transaction",
+          "headline": "FCC Approves Rocket Lab’s Acquisition of Iridium Communications",
+          "summary": "A transaction event was detected and requires source review.",
+          "why_today": "A transaction event was detected and requires source review.",
+          "materiality": "high",
+          "reported_materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-31T10:45:03+00:00",
+          "detected_at": "2026-12-31T10:45:03+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: Rocket Lab",
+          "dedupe_key": "RKLB:transaction:2026-12-31:68fd50971b07",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications",
+            "published_at": "2026-12-31T10:45:03+00:00",
+            "domain": "investors.rocketlabcorp.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabcorp.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "company_ir:RKLB:eb1b5c7818a3fa97"
+          ],
+          "priority_score": 97,
+          "priority": "Critical"
+        },
+        {
+          "event_id": "company_ir:RKLB:f2f16195f7f65966",
+          "ticker": "RKLB",
+          "event_type": "earnings",
+          "event_subtype": "earnings_reported",
+          "headline": "Third Quarter 2026 Financial Results Update and Conference Call",
+          "summary": "A earnings reported event was detected and requires source review.",
+          "why_today": "A earnings reported event was detected and requires source review.",
+          "materiality": "high",
+          "reported_materiality": "high",
+          "urgency": "today",
+          "event_time": "2026-12-31T10:45:03+00:00",
+          "detected_at": "2026-12-31T10:45:03+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "entity_confidence": "medium",
+          "entity_confidence_reason": "article domain matches configured company domain",
+          "dedupe_key": "RKLB:earnings_reported:2026-12-31:681f2b6aba01",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.rocketlabusa.com/events/event-details/third-quarter-2026-financial-results-update-and-conference-call",
+            "published_at": "2026-12-31T10:45:03+00:00",
+            "domain": "investors.rocketlabusa.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabusa.com/events/event-details/third-quarter-2026-financial-results-update-and-conference-call",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabusa.com"
+            }
+          ],
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
+          "related_event_ids": [
+            "company_ir:RKLB:f2f16195f7f65966"
+          ],
+          "priority_score": 97,
+          "priority": "Critical"
+        },
+        {
+          "event_id": "event:RKLB:853ccc0c926c3aa8",
+          "ticker": "RKLB",
+          "event_type": "corporate_event",
+          "event_subtype": "product",
+          "headline": "Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force",
+          "summary": "A product event was detected and requires source review.",
+          "why_today": "A product event was detected and requires source review.",
+          "materiality": "low",
+          "reported_materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-12-31T10:45:03+00:00",
+          "detected_at": "2026-12-31T10:45:03+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "corroborated",
+          "verification_reason": "Matched a configured primary source and additional coverage.",
+          "entity_confidence": "high",
+          "entity_confidence_reason": "headline contains alias: Rocket Lab",
+          "dedupe_key": "RKLB:product:2026-12-31:0d55fbb110f9",
+          "source": {
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us",
+            "published_at": "2026-12-31T10:45:03+00:00",
+            "domain": "investors.rocketlabcorp.com"
+          },
+          "source_chain": [
+            {
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabcorp.com"
             },
             {
-              "type": "gdelt",
-              "quality": "secondary",
-              "url": "https://www.pr-inside.com/now-investor-alert-servicenow-inc-securities-class-action-notice-r5257660.htm",
-              "published_at": "2026-12-28T10:15:00+00:00",
-              "domain": "www.pr-inside.com"
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabusa.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabusa.com"
             }
           ],
-          "secondary_source_count": 2,
-          "attention_policy_decision": "allow_unverified",
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
           "related_event_ids": [
-            "event:NOW:7916039cceadc8e2"
+            "event:RKLB:853ccc0c926c3aa8"
           ],
-          "priority_score": 32,
-          "priority": "Watch"
+          "priority_score": 64,
+          "priority": "Action"
         },
         {
-          "event_id": "gdelt:NOW:46b3787b4bef58f3",
-          "ticker": "NOW",
-          "event_type": "litigation",
-          "event_subtype": "litigation",
-          "headline": "NOW Investors Have Opportunity to Lead ServiceNow , Inc . Securities Fraud Lawsuit with SBS Law",
-          "summary": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "why_today": "A potentially material public-news report was detected. Primary-source verification is pending.",
+          "event_id": "event:RKLB:8eb44940a8c78eed",
+          "ticker": "RKLB",
+          "event_type": "corporate_event",
+          "event_subtype": "product",
+          "headline": "MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission",
+          "summary": "A product event was detected and requires source review.",
+          "why_today": "A product event was detected and requires source review.",
           "materiality": "low",
-          "reported_materiality": "medium",
-          "urgency": "developing",
-          "event_time": "2026-12-28T10:15:00+00:00",
-          "detected_at": "2026-12-28T11:18:05+00:00",
-          "verification_status": "unverified",
-          "verification_level": "unverified_report",
-          "verification_reason": "Primary source not yet located.",
+          "reported_materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-12-31T10:45:03+00:00",
+          "detected_at": "2026-12-31T10:45:03+00:00",
+          "verification_status": "confirmed",
+          "verification_level": "corroborated",
+          "verification_reason": "Matched a configured primary source and additional coverage.",
           "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: ServiceNow, Inc.",
-          "dedupe_key": "NOW:litigation:2026-12-28:02634bdb42eb",
+          "entity_confidence_reason": "headline contains alias: Rocket Lab",
+          "dedupe_key": "RKLB:product:2026-12-31:cc8e25dd58af",
           "source": {
-            "type": "gdelt",
-            "quality": "secondary",
-            "url": "https://www.prnewswire.com/news-releases/now-investors-have-opportunity-to-lead-servicenow-inc-securities-fraud-lawsuit-with-sbs-law-302975165.html",
-            "published_at": "2026-12-28T10:15:00+00:00",
-            "domain": "www.prnewswire.com"
+            "type": "company_ir",
+            "quality": "primary",
+            "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission",
+            "published_at": "2026-12-31T10:45:03+00:00",
+            "domain": "investors.rocketlabcorp.com"
           },
           "source_chain": [
             {
-              "type": "gdelt",
-              "quality": "secondary",
-              "url": "https://www.prnewswire.com/news-releases/now-investors-have-opportunity-to-lead-servicenow-inc-securities-fraud-lawsuit-with-sbs-law-302975165.html",
-              "published_at": "2026-12-28T10:15:00+00:00",
-              "domain": "www.prnewswire.com"
-            }
-          ],
-          "secondary_source_count": 1,
-          "attention_policy_decision": "allow_unverified",
-          "related_event_ids": [
-            "gdelt:NOW:46b3787b4bef58f3"
-          ],
-          "priority_score": 32,
-          "priority": "Watch"
-        },
-        {
-          "event_id": "gdelt:NOW:8878dd6936aa90ff",
-          "ticker": "NOW",
-          "event_type": "litigation",
-          "event_subtype": "litigation",
-          "headline": "Class Action Filed Against ServiceNow , Inc . ( NOW ) Alleging Securities ...",
-          "summary": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "why_today": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "materiality": "low",
-          "reported_materiality": "medium",
-          "urgency": "developing",
-          "event_time": "2026-12-21T23:15:00+00:00",
-          "detected_at": "2026-12-22T06:40:43+00:00",
-          "verification_status": "unverified",
-          "verification_level": "unverified_report",
-          "verification_reason": "Primary source not yet located.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: ServiceNow, Inc.",
-          "dedupe_key": "NOW:litigation:2026-12-21:010f9415e8ff",
-          "source": {
-            "type": "gdelt",
-            "quality": "secondary",
-            "url": "https://www.pr-inside.com/class-action-filed-against-servicenow-inc-now-alleging-securities-r5255919.htm",
-            "published_at": "2026-12-21T23:15:00+00:00",
-            "domain": "www.pr-inside.com"
-          },
-          "source_chain": [
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabcorp.com"
+            },
             {
-              "type": "gdelt",
-              "quality": "secondary",
-              "url": "https://www.pr-inside.com/class-action-filed-against-servicenow-inc-now-alleging-securities-r5255919.htm",
-              "published_at": "2026-12-21T23:15:00+00:00",
-              "domain": "www.pr-inside.com"
+              "type": "company_ir",
+              "quality": "primary",
+              "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and",
+              "published_at": "2026-12-31T10:45:03+00:00",
+              "domain": "investors.rocketlabcorp.com"
             }
           ],
-          "secondary_source_count": 1,
-          "attention_policy_decision": "allow_unverified",
+          "secondary_source_count": 0,
+          "attention_policy_decision": "allow",
           "related_event_ids": [
-            "gdelt:NOW:8878dd6936aa90ff"
+            "event:RKLB:8eb44940a8c78eed"
           ],
-          "priority_score": 32,
-          "priority": "Watch"
-        },
-        {
-          "event_id": "gdelt:NOW:f6f313a77d90d9a1",
-          "ticker": "NOW",
-          "event_type": "litigation",
-          "event_subtype": "litigation",
-          "headline": "NOW LAWSUIT ALERT : Levi & Korsinsky Notifies ServiceNow , Inc . Investors ...",
-          "summary": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "why_today": "A potentially material public-news report was detected. Primary-source verification is pending.",
-          "materiality": "low",
-          "reported_materiality": "medium",
-          "urgency": "developing",
-          "event_time": "2026-12-22T01:15:00+00:00",
-          "detected_at": "2026-12-22T06:40:43+00:00",
-          "verification_status": "unverified",
-          "verification_level": "unverified_report",
-          "verification_reason": "Primary source not yet located.",
-          "entity_confidence": "high",
-          "entity_confidence_reason": "headline contains alias: ServiceNow, Inc.",
-          "dedupe_key": "NOW:litigation:2026-12-22:afc16e0c40d8",
-          "source": {
-            "type": "gdelt",
-            "quality": "secondary",
-            "url": "https://www.pr-inside.com/now-lawsuit-alert-levi-korsinsky-notifies-servicenow-inc-investors-r5255986.htm",
-            "published_at": "2026-12-22T01:15:00+00:00",
-            "domain": "www.pr-inside.com"
-          },
-          "source_chain": [
-            {
-              "type": "gdelt",
-              "quality": "secondary",
-              "url": "https://www.pr-inside.com/now-lawsuit-alert-levi-korsinsky-notifies-servicenow-inc-investors-r5255986.htm",
-              "published_at": "2026-12-22T01:15:00+00:00",
-              "domain": "www.pr-inside.com"
-            }
-          ],
-          "secondary_source_count": 1,
-          "attention_policy_decision": "allow_unverified",
-          "related_event_ids": [
-            "gdelt:NOW:f6f313a77d90d9a1"
-          ],
-          "priority_score": 32,
-          "priority": "Watch"
+          "priority_score": 64,
+          "priority": "Action"
         }
       ],
       "actions": {
-        "primary_source": "https://www.pr-inside.com/class-action-lawsuit-alert-levi-korsinsky-reminds-servicenow-inc-r5257611.htm",
-        "tradingview": "https://www.tradingview.com/symbols/NYSE-NOW/",
+        "primary_source": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "company_ir": "https://investors.rocketlabusa.com/",
+        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-RKLB/",
         "raw_data": "data/technical.json"
       },
-      "severity": "medium",
-      "primary_trigger": "litigation",
+      "severity": "high",
+      "primary_trigger": "transaction",
       "signals": [
-        "A potentially material public-news report was detected. Primary-source verification is pending."
+        "A transaction event was detected and requires source review.",
+        "A earnings reported event was detected and requires source review."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Watch",
-        "first_seen_at": "2026-12-30T21:21:33+00:00",
-        "active_days": 1
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
       },
       "impact": {
-        "baseline_price": 81.0,
-        "current_price": 81.0,
+        "baseline_price": 53.41,
+        "current_price": 53.41,
         "change_pct": 0.0,
         "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
-      "personal_priority_score": 44,
+      "personal_priority_score": 110,
       "personalization_reasons": [
         "หุ้นในพอร์ต +8",
-        "litigation +4"
+        "corporate_event +5"
+      ]
+    },
+    {
+      "ticker": "OKLO",
+      "name": "Oklo Inc.",
+      "portfolio_status": "holding",
+      "role": "Advanced nuclear",
+      "priority": "Action",
+      "priority_score": 64,
+      "why_today": [
+        "An insider transaction was reported; transaction context still requires document review."
+      ],
+      "event_type": "sec_filing",
+      "event_subtype": "insider_activity",
+      "event_time": "2026-12-30T16:15:56-05:00",
+      "verification_status": "confirmed",
+      "source_status": "primary",
+      "source": {
+        "type": "sec",
+        "quality": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000027/wk-form4a_1798665354.xml",
+        "published_at": "2026-12-30T16:15:56-05:00",
+        "form": "4/A",
+        "items": "",
+        "accession_number": "0001855623-26-000027",
+        "report_date": "",
+        "discovered_via": "finnhub_sec_index"
+      },
+      "price": 19.43,
+      "day_change_pct": -3.9545,
+      "relative_volume": 0.93,
+      "trigger_level": null,
+      "events": [
+        {
+          "event_id": "sec:OKLO:0001855623-26-000027",
+          "ticker": "OKLO",
+          "event_type": "sec_filing",
+          "event_subtype": "insider_activity",
+          "headline": "New Form 4 insider filing",
+          "summary": "An insider transaction was reported; transaction context still requires document review.",
+          "why_today": "An insider transaction was reported; transaction context still requires document review.",
+          "materiality": "low",
+          "urgency": "today",
+          "event_time": "2026-12-30T16:15:56-05:00",
+          "detected_at": "2026-12-31T10:45:02.969187+00:00",
+          "verification_status": "confirmed",
+          "source": {
+            "type": "sec",
+            "quality": "primary",
+            "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000027/wk-form4a_1798665354.xml",
+            "published_at": "2026-12-30T16:15:56-05:00",
+            "form": "4/A",
+            "items": "",
+            "accession_number": "0001855623-26-000027",
+            "report_date": "",
+            "discovered_via": "finnhub_sec_index"
+          },
+          "priority_score": 64,
+          "priority": "Action",
+          "attention_policy_decision": "allow",
+          "verification_level": "confirmed_primary",
+          "verification_reason": "Matched a configured primary source.",
+          "source_chain": [
+            {
+              "type": "sec",
+              "quality": "primary",
+              "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000027/wk-form4a_1798665354.xml",
+              "published_at": "2026-12-30T16:15:56-05:00",
+              "form": "4/A",
+              "items": "",
+              "accession_number": "0001855623-26-000027",
+              "report_date": "",
+              "discovered_via": "finnhub_sec_index"
+            }
+          ],
+          "secondary_source_count": 0,
+          "related_event_ids": [
+            "sec:OKLO:0001855623-26-000027"
+          ],
+          "dedupe_key": "OKLO:insider_activity:c6b41159c5ed1c5d"
+        }
+      ],
+      "actions": {
+        "primary_source": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000027/wk-form4a_1798665354.xml",
+        "tradingview": "https://www.tradingview.com/symbols/NYSE-OKLO/",
+        "raw_data": "data/technical.json"
+      },
+      "severity": "medium",
+      "primary_trigger": "insider_activity",
+      "signals": [
+        "An insider transaction was reported; transaction context still requires document review."
+      ],
+      "change": {
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
+      },
+      "impact": {
+        "baseline_price": 19.43,
+        "current_price": 19.43,
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
+      },
+      "personal_priority_score": 78,
+      "personalization_reasons": [
+        "หุ้นในพอร์ต +8",
+        "sec_filing +6"
       ]
     }
   ],
@@ -345,22 +507,7 @@
     },
     {
       "source": "ir",
-      "ticker": "RR",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "OPEN",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "BEAM",
-      "message": "Configured IR sources were unavailable"
-    },
-    {
-      "source": "ir",
-      "ticker": "TE",
+      "ticker": "TSLA",
       "message": "Configured IR sources were unavailable"
     }
   ],
@@ -375,8 +522,8 @@
     "news_policy": "GDELT is discovery-only; unverified reports are capped at Watch",
     "regulator_policy": "official regulator pages are primary discovery sources and still require confident company matching",
     "discovered_event_retention": "active news and regulator events persist across refreshes until explicit resolution or event-type TTL expiry",
-    "newly_discovered_event_count": 0,
-    "active_discovered_event_count": 6,
+    "newly_discovered_event_count": 7,
+    "active_discovered_event_count": 13,
     "event_deduplication": "ticker + normalized subtype + time window + headline similarity",
     "attention_policy": "company catalysts remain above technical-only context",
     "technical_fill_count": 1,
@@ -400,8 +547,8 @@
       "phase": "P5",
       "owner": "scripts/contracts/attention_policy.py",
       "policy_enforced": true,
-      "evaluated_events": 11,
-      "accepted_events": 11,
+      "evaluated_events": 19,
+      "accepted_events": 19,
       "rejected_events": 0,
       "reject_reasons": []
     }
@@ -421,9 +568,9 @@
     "personal_priority": true
   },
   "technical_summary": {
-    "risk": 1,
+    "risk": 0,
     "setup": 0,
-    "total": 6
+    "total": 5
   },
   "technical_watch": [
     {
@@ -438,7 +585,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-31T01:46:04.831333+00:00",
+      "event_time": "2026-12-31T10:45:03.175070+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -453,7 +600,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:TE:price-drop:2026-12-30",
+          "event_id": "technical:TE:price-drop:2026-12-31",
           "ticker": "TE",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -462,8 +609,8 @@
           "why_today": "The stock moved -8.7% today.",
           "materiality": "high",
           "urgency": "today",
-          "event_time": "2026-12-31T01:46:04.831333+00:00",
-          "detected_at": "2026-12-31T01:46:04.831339+00:00",
+          "event_time": "2026-12-31T10:45:03.175070+00:00",
+          "detected_at": "2026-12-31T10:45:03.175075+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -486,9 +633,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:TE:price-drop:2026-12-30"
+            "technical:TE:price-drop:2026-12-31"
           ],
-          "dedupe_key": "TE:price_drop:ff29932aa311f185",
+          "dedupe_key": "TE:price_drop:9bb194ef04687409",
           "technical_score": 16.0,
           "rsi14": 28.2,
           "pct_vs_ema20": -40.32,
@@ -509,11 +656,11 @@
         "The stock moved -8.7% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-30T21:21:33+00:00",
-        "active_days": 1
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
       },
       "impact": {
         "baseline_price": 0.5551,
@@ -538,7 +685,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-31T01:46:04.720886+00:00",
+      "event_time": "2026-12-31T10:45:03.092019+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -553,7 +700,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:CIFR:price-drop:2026-12-30",
+          "event_id": "technical:CIFR:price-drop:2026-12-31",
           "ticker": "CIFR",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -562,8 +709,8 @@
           "why_today": "The stock moved -6.2% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-31T01:46:04.720886+00:00",
-          "detected_at": "2026-12-31T01:46:04.720892+00:00",
+          "event_time": "2026-12-31T10:45:03.092019+00:00",
+          "detected_at": "2026-12-31T10:45:03.092023+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -586,9 +733,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:CIFR:price-drop:2026-12-30"
+            "technical:CIFR:price-drop:2026-12-31"
           ],
-          "dedupe_key": "CIFR:price_drop:cc0b5a1233b2d1a3",
+          "dedupe_key": "CIFR:price_drop:49616687c28b9d57",
           "technical_score": 33.0,
           "rsi14": 47.86,
           "pct_vs_ema20": -7.69,
@@ -609,17 +756,17 @@
         "The stock moved -6.2% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-30T06:14:19+00:00",
-        "active_days": 1
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
       },
       "impact": {
-        "baseline_price": 6.855,
+        "baseline_price": 6.425,
         "current_price": 6.425,
-        "change_pct": -6.27,
-        "label_th": "ราคาหลังเริ่มติดตามปรับลง 6.3%"
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 83,
       "personalization_reasons": [
@@ -638,7 +785,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-31T01:46:04.675537+00:00",
+      "event_time": "2026-12-31T10:45:03.061815+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -653,7 +800,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:EOSE:price-drop:2026-12-30",
+          "event_id": "technical:EOSE:price-drop:2026-12-31",
           "ticker": "EOSE",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -662,8 +809,8 @@
           "why_today": "The stock moved -6.7% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-31T01:46:04.675537+00:00",
-          "detected_at": "2026-12-31T01:46:04.675544+00:00",
+          "event_time": "2026-12-31T10:45:03.061815+00:00",
+          "detected_at": "2026-12-31T10:45:03.061820+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -686,9 +833,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:EOSE:price-drop:2026-12-30"
+            "technical:EOSE:price-drop:2026-12-31"
           ],
-          "dedupe_key": "EOSE:price_drop:113596af575308b1",
+          "dedupe_key": "EOSE:price_drop:a6aaaebe9d9cd05b",
           "technical_score": 55.0,
           "rsi14": 57.58,
           "pct_vs_ema20": 8.5,
@@ -709,11 +856,11 @@
         "The stock moved -6.7% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-30T21:21:33+00:00",
-        "active_days": 1
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
       },
       "impact": {
         "baseline_price": 1.66,
@@ -738,7 +885,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_move",
-      "event_time": "2026-12-31T01:46:04.625121+00:00",
+      "event_time": "2026-12-31T10:45:03.023762+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -753,7 +900,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:IONQ:price-move:2026-12-30",
+          "event_id": "technical:IONQ:price-move:2026-12-31",
           "ticker": "IONQ",
           "event_type": "technical",
           "event_subtype": "price_move",
@@ -762,8 +909,8 @@
           "why_today": "The stock moved +5.8% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-31T01:46:04.625121+00:00",
-          "detected_at": "2026-12-31T01:46:04.625127+00:00",
+          "event_time": "2026-12-31T10:45:03.023762+00:00",
+          "detected_at": "2026-12-31T10:45:03.023767+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -786,9 +933,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:IONQ:price-move:2026-12-30"
+            "technical:IONQ:price-move:2026-12-31"
           ],
-          "dedupe_key": "IONQ:price_move:621697dbf66ed5cc",
+          "dedupe_key": "IONQ:price_move:f075fd2251b2676c",
           "technical_score": 65.0,
           "rsi14": 52.76,
           "pct_vs_ema20": 9.38,
@@ -809,17 +956,17 @@
         "The stock moved +5.8% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-30T06:14:19+00:00",
-        "active_days": 1
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
       },
       "impact": {
-        "baseline_price": 32.09,
+        "baseline_price": 33.92,
         "current_price": 33.92,
-        "change_pct": 5.7,
-        "label_th": "ราคาหลังเริ่มติดตามปรับขึ้น 5.7%"
+        "change_pct": 0.0,
+        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
       },
       "personal_priority_score": 83,
       "personalization_reasons": [
@@ -838,7 +985,7 @@
       ],
       "event_type": "technical",
       "event_subtype": "price_drop",
-      "event_time": "2026-12-31T01:46:04.533669+00:00",
+      "event_time": "2026-12-31T10:45:02.954036+00:00",
       "verification_status": "confirmed",
       "source_status": "internal",
       "source": {
@@ -853,7 +1000,7 @@
       "trigger_level": null,
       "events": [
         {
-          "event_id": "technical:IREN:price-drop:2026-12-30",
+          "event_id": "technical:IREN:price-drop:2026-12-31",
           "ticker": "IREN",
           "event_type": "technical",
           "event_subtype": "price_drop",
@@ -862,8 +1009,8 @@
           "why_today": "The stock moved -7.6% today.",
           "materiality": "medium",
           "urgency": "today",
-          "event_time": "2026-12-31T01:46:04.533669+00:00",
-          "detected_at": "2026-12-31T01:46:04.533675+00:00",
+          "event_time": "2026-12-31T10:45:02.954036+00:00",
+          "detected_at": "2026-12-31T10:45:02.954041+00:00",
           "verification_status": "confirmed",
           "source": {
             "type": "technical_json",
@@ -886,9 +1033,9 @@
           ],
           "secondary_source_count": 1,
           "related_event_ids": [
-            "technical:IREN:price-drop:2026-12-30"
+            "technical:IREN:price-drop:2026-12-31"
           ],
-          "dedupe_key": "IREN:price_drop:aff086b4add9c5e4",
+          "dedupe_key": "IREN:price_drop:a3ac4de6a0733230",
           "technical_score": 28.0,
           "rsi14": 46.58,
           "pct_vs_ema20": -6.85,
@@ -909,11 +1056,11 @@
         "The stock moved -7.6% today."
       ],
       "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Risk",
-        "first_seen_at": "2026-12-30T21:21:33+00:00",
-        "active_days": 1
+        "status": "new",
+        "label_th": "เพิ่มเข้ามาวันนี้",
+        "previous_priority": null,
+        "first_seen_at": "2026-12-31T10:47:13+00:00",
+        "active_days": 0
       },
       "impact": {
         "baseline_price": 13.05,
@@ -925,117 +1072,73 @@
       "personalization_reasons": [
         "หุ้นในพอร์ต +8"
       ]
-    },
-    {
-      "ticker": "COPX",
-      "name": "Global X Copper Miners ETF",
-      "portfolio_status": "holding",
-      "role": "Copper ETF",
-      "priority": "Action",
-      "priority_score": 68,
-      "why_today": [
-        "Latest technical scan dated 2026-12-30: score 12/100, AVOID / Turnaround only, RSI 37.3, -4.3% vs EMA20, -23.1% vs EMA200, volume 0.53x 20-day average."
-      ],
-      "event_type": "technical",
-      "event_subtype": "technical_risk",
-      "event_time": "2026-12-30",
-      "verification_status": "confirmed",
-      "source_status": "internal",
-      "source": {
-        "type": "technical_json",
-        "quality": "internal",
-        "url": "data/technical.json",
-        "published_at": "2026-12-30"
-      },
-      "price": 58.63,
-      "day_change_pct": -1.9565,
-      "relative_volume": 1.32,
-      "trigger_level": null,
-      "events": [
-        {
-          "event_id": "technical:COPX:technical_risk:2026-12-30",
-          "ticker": "COPX",
-          "event_type": "technical",
-          "event_subtype": "technical_risk",
-          "headline": "Latest technical scan · 12/100",
-          "summary": "Technical context from the latest market scan; this is not a recommendation.",
-          "why_today": "Latest technical scan dated 2026-12-30: score 12/100, AVOID / Turnaround only, RSI 37.3, -4.3% vs EMA20, -23.1% vs EMA200, volume 0.53x 20-day average.",
-          "materiality": "medium",
-          "urgency": "today",
-          "event_time": "2026-12-30",
-          "detected_at": "2026-12-31T01:48:22+00:00",
-          "verification_status": "confirmed",
-          "verification_level": "confirmed_internal",
-          "verification_reason": "Derived directly from the repository's latest technical.json row.",
-          "source": {
-            "type": "technical_json",
-            "quality": "internal",
-            "url": "data/technical.json",
-            "published_at": "2026-12-30"
-          },
-          "source_chain": [
-            {
-              "type": "technical_json",
-              "quality": "internal",
-              "url": "data/technical.json",
-              "published_at": "2026-12-30"
-            }
-          ],
-          "technical_score": 24.0,
-          "technical_signal": "AVOID / Turnaround only",
-          "scan_age_days": 0,
-          "rsi14": 40.42,
-          "pct_vs_ema20": -4.78,
-          "pct_vs_ema200": -23.3,
-          "volume_ratio20": 1.32,
-          "secondary_source_count": 1,
-          "related_event_ids": [
-            "technical:COPX:technical_risk:2026-12-30"
-          ],
-          "dedupe_key": "COPX:technical_risk:49f5180ceb1fed6a",
-          "priority_score": 68,
-          "priority": "Action",
-          "technical_metrics_source": "canonical_technical_snapshot"
-        }
-      ],
-      "actions": {
-        "primary_source": "data/technical.json",
-        "tradingview": "https://www.tradingview.com/symbols/NASDAQ-COPX/",
-        "raw_data": "data/technical.json"
-      },
-      "severity": "medium",
-      "primary_trigger": "technical_risk",
-      "signals": [
-        "Latest technical scan dated 2026-12-30: score 12/100, AVOID / Turnaround only, RSI 37.3, -4.3% vs EMA20, -23.1% vs EMA200, volume 0.53x 20-day average."
-      ],
-      "change": {
-        "status": "ongoing",
-        "label_th": "ยังต้องติดตามต่อ",
-        "previous_priority": "Action",
-        "first_seen_at": "2026-12-30T21:21:33+00:00",
-        "active_days": 1
-      },
-      "impact": {
-        "baseline_price": 58.635,
-        "current_price": 58.63,
-        "change_pct": -0.01,
-        "label_th": "ราคายังเปลี่ยนแปลงไม่มาก"
-      },
-      "personal_priority_score": 76,
-      "personalization_reasons": [
-        "หุ้นในพอร์ต +8"
-      ]
     }
   ],
   "changes_summary": {
-    "new": 0,
+    "new": 7,
     "escalated": 0,
     "updated": 0,
-    "ongoing": 7,
+    "ongoing": 0,
     "eased": 0,
     "resolved": 20
   },
   "recently_resolved": [
+    {
+      "history_key": "event:NOW:7916039cceadc8e2",
+      "ticker": "NOW",
+      "event_subtype": "litigation",
+      "priority": "Watch",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TE:price-drop:2026-12-30",
+      "ticker": "TE",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:CIFR:price-drop:2026-12-30",
+      "ticker": "CIFR",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:EOSE:price-drop:2026-12-30",
+      "ticker": "EOSE",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:IONQ:price-move:2026-12-30",
+      "ticker": "IONQ",
+      "event_subtype": "price_move",
+      "priority": "Risk",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:IREN:price-drop:2026-12-30",
+      "ticker": "IREN",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:COPX:technical_risk:2026-12-30",
+      "ticker": "COPX",
+      "event_subtype": "technical_risk",
+      "priority": "Action",
+      "resolved_at": "2026-12-31T10:47:13+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:TE:price-move:2026-12-30",
       "ticker": "TE",
@@ -1058,62 +1161,6 @@
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-30T21:21:33+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:UUUU:price-drop:2026-12-30",
-      "ticker": "UUUU",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-30T21:21:33+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:AMZN:technical_setup:2026-12-29",
-      "ticker": "AMZN",
-      "event_subtype": "technical_setup",
-      "priority": "Watch",
-      "resolved_at": "2026-12-30T21:21:33+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "sec:BMNR:0001493152-26-058342",
-      "ticker": "BMNR",
-      "event_subtype": "current_report",
-      "priority": "Action",
-      "resolved_at": "2026-12-30T14:16:11+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:IONQ:price-move:2026-12-29",
-      "ticker": "IONQ",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-12-30T06:14:19+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TE:price-move:2026-12-29",
-      "ticker": "TE",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-12-30T06:14:19+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:CIFR:price-drop:2026-12-29",
-      "ticker": "CIFR",
-      "event_subtype": "price_drop",
-      "priority": "Risk",
-      "resolved_at": "2026-12-30T06:14:19+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:RXRX:price-move:2026-12-29",
-      "ticker": "RXRX",
-      "event_subtype": "price_move",
-      "priority": "Risk",
-      "resolved_at": "2026-12-30T06:14:19+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
   ],
