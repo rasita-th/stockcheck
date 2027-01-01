@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2027-01-01T07:50:50.643151+00:00",
+  "generated_at": "2027-01-01T11:02:25.592282+00:00",
   "market_session": {
     "timezone": "America/New_York",
     "phase": "market-holiday",
@@ -11,7 +11,7 @@
   "layers": {
     "quote": {
       "status": "latest-completed-session",
-      "age_minutes": 339.9,
+      "age_minutes": 531.5,
       "stale_after_minutes": 30,
       "timestamp": "2027-01-01T02:10:54+00:00",
       "row_count": 405,
@@ -27,7 +27,7 @@
     },
     "technical": {
       "status": "ok",
-      "age_minutes": 339.7,
+      "age_minutes": 531.3,
       "stale_after_minutes": 1440,
       "timestamp": "2027-01-01T02:11:06+00:00",
       "row_count": 405,
@@ -39,10 +39,10 @@
       "stale_after_minutes": 30
     },
     "attention": {
-      "status": "stale",
-      "age_minutes": 352.9,
+      "status": "partial",
+      "age_minutes": 1.6,
       "stale_after_minutes": 90,
-      "timestamp": "2027-01-01T01:57:54+00:00",
+      "timestamp": "2027-01-01T11:00:49+00:00",
       "row_count": 3,
       "source": null,
       "coverage_status": "partial",
@@ -52,9 +52,9 @@
           "checked": 38,
           "applicable": 35,
           "not_applicable": 3,
-          "ok": 32,
+          "ok": 33,
           "partial": 0,
-          "errors": 3,
+          "errors": 2,
           "source": "SEC EDGAR",
           "identity": {
             "status": "complete",
@@ -63,8 +63,8 @@
           },
           "transport": {
             "status": "partial",
-            "ok": 32,
-            "errors": 3
+            "ok": 33,
+            "errors": 2
           }
         },
         "earnings": {
@@ -102,9 +102,9 @@
           "status": "partial",
           "source": "Company IR/RSS",
           "checked": 10,
-          "ok": 3,
+          "ok": 6,
           "partial": 0,
-          "errors": 7,
+          "errors": 4,
           "registry": {
             "applicable": 35,
             "configured": 35,
@@ -113,12 +113,12 @@
           }
         },
         "gdelt": {
-          "status": "optional_unavailable",
+          "status": "partial",
           "source": "GDELT DOC 2.0",
           "role": "discovery_only",
           "checked": 10,
-          "ok": 0,
-          "unavailable": 10,
+          "ok": 2,
+          "unavailable": 8,
           "note": "Optional secondary discovery does not downgrade verified-source coverage."
         },
         "regulators": {
@@ -133,16 +133,16 @@
       }
     },
     "events": {
-      "status": "stale",
-      "age_minutes": 352.9,
+      "status": "ok",
+      "age_minutes": 1.6,
       "stale_after_minutes": 90,
-      "timestamp": "2027-01-01T01:57:54+00:00",
+      "timestamp": "2027-01-01T11:00:49+00:00",
       "row_count": 14,
       "source": null
     },
     "consensus": {
       "status": "ok",
-      "age_minutes": 12.6,
+      "age_minutes": 204.2,
       "stale_after_minutes": 1440,
       "timestamp": "2027-01-01T07:38:12+00:00",
       "row_count": null,
@@ -150,7 +150,7 @@
     },
     "fundamental": {
       "status": "ok",
-      "age_minutes": 4849.7,
+      "age_minutes": 5041.3,
       "stale_after_minutes": 50400,
       "timestamp": "2026-12-28 23:01:09 UTC",
       "row_count": 406,
@@ -158,12 +158,12 @@
     },
     "market_pulse": {
       "status": "ok",
-      "age_minutes": 1.8,
+      "age_minutes": 193.4,
       "stale_after_minutes": 780,
       "timestamp": "2027-01-01T07:49:01.611383+00:00",
       "row_count": null,
       "source": "Yahoo Finance via yfinance; indices and ETF proxies"
     }
   },
-  "status": "stale"
+  "status": "partial"
 }
