@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "contract_version": "1.3-pr3",
-  "generated_at": "2027-01-01T11:00:49+00:00",
+  "generated_at": "2027-01-02T02:02:43+00:00",
   "row_count": 14,
   "events": [
     {
@@ -14,8 +14,8 @@
       "why_today": "The stock moved +10.2% today.",
       "materiality": "high",
       "urgency": "today",
-      "event_time": "2027-01-01T10:58:37.032189+00:00",
-      "detected_at": "2027-01-01T10:58:37.032191+00:00",
+      "event_time": "2027-01-02T02:00:02.752031+00:00",
+      "detected_at": "2027-01-02T02:00:02.752037+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -41,11 +41,11 @@
         "technical:INDI:price-move:2027-01-01"
       ],
       "dedupe_key": "INDI:price_move:21a36e49fad161b7",
-      "technical_score": 32.0,
-      "rsi14": 44.47,
-      "pct_vs_ema20": 5.49,
-      "pct_vs_ema200": -40.14,
-      "volume_ratio20": 0.64,
+      "technical_score": 47.0,
+      "rsi14": 52.35,
+      "pct_vs_ema20": 4.85,
+      "pct_vs_ema200": -39.72,
+      "volume_ratio20": 1.21,
       "technical_signal": "AVOID / Turnaround only",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
@@ -59,8 +59,8 @@
       "why_today": "The stock moved -7.7% today.",
       "materiality": "medium",
       "urgency": "today",
-      "event_time": "2027-01-01T10:58:37.024364+00:00",
-      "detected_at": "2027-01-01T10:58:37.024367+00:00",
+      "event_time": "2027-01-02T02:00:02.742002+00:00",
+      "detected_at": "2027-01-02T02:00:02.742008+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -86,11 +86,11 @@
         "technical:TE:price-drop:2027-01-01"
       ],
       "dedupe_key": "TE:price_drop:862767b6fcc7ae7a",
-      "technical_score": 16.0,
-      "rsi14": 26.9,
-      "pct_vs_ema20": -43.21,
-      "pct_vs_ema200": -88.38,
-      "volume_ratio20": 1.31,
+      "technical_score": 13.0,
+      "rsi14": 25.94,
+      "pct_vs_ema20": -40.56,
+      "pct_vs_ema200": -88.28,
+      "volume_ratio20": 1.18,
       "technical_signal": "AVOID / Turnaround only",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
@@ -104,8 +104,8 @@
       "why_today": "The stock moved +7.3% today.",
       "materiality": "medium",
       "urgency": "today",
-      "event_time": "2027-01-01T10:58:36.968659+00:00",
-      "detected_at": "2027-01-01T10:58:36.968662+00:00",
+      "event_time": "2027-01-02T02:00:02.671399+00:00",
+      "detected_at": "2027-01-02T02:00:02.671404+00:00",
       "verification_status": "confirmed",
       "source": {
         "type": "technical_json",
@@ -131,11 +131,11 @@
         "technical:COPX:price-move:2027-01-01"
       ],
       "dedupe_key": "COPX:price_move:799fa1ae2e7f5226",
-      "technical_score": 27.0,
-      "rsi14": 37.35,
-      "pct_vs_ema20": 2.57,
-      "pct_vs_ema200": -17.62,
-      "volume_ratio20": 0.7,
+      "technical_score": 50.0,
+      "rsi14": 51.47,
+      "pct_vs_ema20": 2.32,
+      "pct_vs_ema200": -17.48,
+      "volume_ratio20": 2.71,
       "technical_signal": "AVOID / Turnaround only",
       "technical_metrics_source": "canonical_technical_snapshot"
     },
@@ -369,17 +369,17 @@
       "priority": "Critical"
     },
     {
-      "event_id": "technical:IREN:technical_risk:2026-12-31",
-      "ticker": "IREN",
+      "event_id": "technical:NBIS:technical_risk:2026-12-31",
+      "ticker": "NBIS",
       "event_type": "technical",
       "event_subtype": "technical_risk",
-      "headline": "Latest technical scan · 17/100",
+      "headline": "Latest technical scan · 12/100",
       "summary": "Technical context from the latest market scan; this is not a recommendation.",
-      "why_today": "Latest technical scan dated 2026-12-31: score 17/100, AVOID / Turnaround only, RSI 42.5, -9.1% vs EMA20, -62.9% vs EMA200, volume 0.98x 20-day average.",
+      "why_today": "Latest technical scan dated 2026-12-31: score 12/100, AVOID / Turnaround only, RSI 39.8, -10.4% vs EMA20, -42.6% vs EMA200, volume 0.69x 20-day average.",
       "materiality": "medium",
       "urgency": "developing",
       "event_time": "2026-12-31",
-      "detected_at": "2027-01-01T11:00:49+00:00",
+      "detected_at": "2027-01-02T02:02:43+00:00",
       "verification_status": "confirmed",
       "verification_level": "confirmed_internal",
       "verification_reason": "Derived directly from the repository's latest technical.json row.",
@@ -397,18 +397,18 @@
           "published_at": "2026-12-31"
         }
       ],
-      "technical_score": 17.0,
+      "technical_score": 12.0,
       "technical_signal": "AVOID / Turnaround only",
       "scan_age_days": 1,
-      "rsi14": 42.5,
-      "pct_vs_ema20": -9.05,
-      "pct_vs_ema200": -62.88,
-      "volume_ratio20": 0.98,
+      "rsi14": 39.83,
+      "pct_vs_ema20": -10.41,
+      "pct_vs_ema200": -42.57,
+      "volume_ratio20": 0.69,
       "secondary_source_count": 1,
       "related_event_ids": [
-        "technical:IREN:technical_risk:2026-12-31"
+        "technical:NBIS:technical_risk:2026-12-31"
       ],
-      "dedupe_key": "IREN:technical_risk:3ff9257f3c90a5b1",
+      "dedupe_key": "NBIS:technical_risk:db28cf6295ed6852",
       "priority_score": 48,
       "priority": "Watch"
     },
