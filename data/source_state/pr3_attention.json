@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-02T02:02:43+00:00",
+  "updated_at": "2027-01-02T10:18:38+00:00",
   "items": {
     "company_ir:RKLB:91a3dfc60bc4cfd4": {
       "ticker": "RKLB",
@@ -9,7 +9,7 @@
       "priority_score": 97,
       "personal_priority_score": 110,
       "first_seen_at": "2026-12-31T10:47:13+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 5,
       "baseline_price": 53.41,
       "current_price": 51.93
@@ -21,7 +21,7 @@
       "priority_score": 32,
       "personal_priority_score": 48,
       "first_seen_at": "2027-01-01T01:57:54+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 1,
       "baseline_price": 24.81,
       "current_price": 24.81
@@ -33,43 +33,43 @@
       "priority_score": 32,
       "personal_priority_score": 44,
       "first_seen_at": "2027-01-01T01:57:54+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 4,
       "baseline_price": 81.635,
       "current_price": 81.62
     },
-    "technical:INDI:price-move:2027-01-01": {
+    "technical:INDI:price-move:2027-01-02": {
       "ticker": "INDI",
       "event_subtype": "price_move",
       "priority": "Critical",
       "priority_score": 99,
       "personal_priority_score": 107,
-      "first_seen_at": "2027-01-01T11:00:49+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "first_seen_at": "2027-01-02T10:18:38+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 1,
       "baseline_price": 1.73,
       "current_price": 1.73
     },
-    "technical:COPX:price-move:2027-01-01": {
+    "technical:COPX:price-move:2027-01-02": {
       "ticker": "COPX",
       "event_subtype": "price_move",
       "priority": "Risk",
       "priority_score": 75,
       "personal_priority_score": 83,
-      "first_seen_at": "2027-01-01T11:00:49+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "first_seen_at": "2027-01-02T10:18:38+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 1,
       "baseline_price": 62.865,
       "current_price": 62.865
     },
-    "technical:TE:price-drop:2027-01-01": {
+    "technical:TE:price-drop:2027-01-02": {
       "ticker": "TE",
       "event_subtype": "price_drop",
       "priority": "Risk",
       "priority_score": 75,
       "personal_priority_score": 83,
-      "first_seen_at": "2027-01-01T11:00:49+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "first_seen_at": "2027-01-02T10:18:38+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 1,
       "baseline_price": 0.5112,
       "current_price": 0.5112
@@ -81,13 +81,37 @@
       "priority_score": 48,
       "personal_priority_score": 56,
       "first_seen_at": "2027-01-02T02:02:43+00:00",
-      "last_seen_at": "2027-01-02T02:02:43+00:00",
+      "last_seen_at": "2027-01-02T10:18:38+00:00",
       "event_count": 1,
       "baseline_price": 85.91,
       "current_price": 85.91
     }
   },
   "resolved": [
+    {
+      "history_key": "technical:INDI:price-move:2027-01-01",
+      "ticker": "INDI",
+      "event_subtype": "price_move",
+      "priority": "Critical",
+      "resolved_at": "2027-01-02T10:18:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:COPX:price-move:2027-01-01",
+      "ticker": "COPX",
+      "event_subtype": "price_move",
+      "priority": "Risk",
+      "resolved_at": "2027-01-02T10:18:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
+    {
+      "history_key": "technical:TE:price-drop:2027-01-01",
+      "ticker": "TE",
+      "event_subtype": "price_drop",
+      "priority": "Risk",
+      "resolved_at": "2027-01-02T10:18:38+00:00",
+      "label_th": "ออกจากรายการแล้ว"
+    },
     {
       "history_key": "technical:IREN:technical_risk:2026-12-31",
       "ticker": "IREN",
@@ -222,30 +246,6 @@
       "event_subtype": "price_drop",
       "priority": "Risk",
       "resolved_at": "2026-12-31T10:47:13+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:COPX:technical_risk:2026-12-30",
-      "ticker": "COPX",
-      "event_subtype": "technical_risk",
-      "priority": "Action",
-      "resolved_at": "2026-12-31T10:47:13+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:TE:price-move:2026-12-30",
-      "ticker": "TE",
-      "event_subtype": "price_move",
-      "priority": "Critical",
-      "resolved_at": "2026-12-30T21:21:33+00:00",
-      "label_th": "ออกจากรายการแล้ว"
-    },
-    {
-      "history_key": "technical:RXRX:price-move:2026-12-30",
-      "ticker": "RXRX",
-      "event_subtype": "price_move",
-      "priority": "Risk",
-      "resolved_at": "2026-12-30T21:21:33+00:00",
       "label_th": "ออกจากรายการแล้ว"
     }
   ]
